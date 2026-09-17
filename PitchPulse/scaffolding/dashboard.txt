@@ -1,0 +1,28 @@
+football-dashboard/
+├── assets/
+│   ├── images/
+│   │   ├── hero_cutouts/            # Transparent full-body player cutouts
+│   │   │   ├── chalobah_27.png
+│   │   │   └── default_hero.png
+│   │   ├── team_badges/             # High-res club crests (Chelsea, Palace, Fulham)
+│   │   │   ├── chelsea.png
+│   │   │   ├── palace.png
+│   │   │   └── fulham.png
+│   │   ├── avatars/                 # Navigation profile avatars
+│   │   └── icons/                   # Custom UI icons (sidebar menu items)
+│   └── css/
+│       └── glassmorphism.css        # CSS for floating translucent panels & blur
+├── src/
+│   ├── components/
+│   │   ├── icon_sidebar.py          # Left vertical navigation bar (6 icon buttons)
+│   │   ├── player_hero.py           # Oversized name banner, squad number, background image
+│   │   ├── stat_badge.py            # Floating green KPI card ("Transmission accuracy")
+│   │   └── match_feed.py            # Floating right glass feed ("Premier League" match list)
+│   ├── tabs/
+│   │   ├── tab_all_players.py       # Current UI (Single player spotlight)
+│   │   ├── tab_matches.py           # Match overview tab
+│   │   └── tab_analytics.py         # Deep analytics & stats tab
+│   └── utils/
+│       └── data_loader.py           # Match ratings & transmission accuracy calculators
+├── app.py
+└── requirements.txt
