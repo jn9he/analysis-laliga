@@ -1,0 +1,88 @@
+root/
+├── ⚽ tab_1_match_center/
+│   ├── 📌 1.1_top_fixture_selector/
+│   │   ├── component: CompetitionDropdown (Selects League / Tournament)
+│   │   ├── component: SeasonSelector (e.g., 2025/2026)
+│   │   ├── component: MatchdayCarousel (Scrollable matchday picker with live score badges)
+│   │   └── component: MatchHeaderBanner (Teams, Scores, Stadium, Referee, Kick-off Time)
+│   ├── 📌 1.2_match_overview_hero/
+│   │   ├── component: WinProbabilityGauge (Pre-match vs Live xG Model Win %)
+│   │   ├── component: DynamicxGTimeline (Cumulative xG step-plot over 90 minutes)
+│   │   └── component: MatchMomentumBar (Rolling 5-min threat/possession index)
+│   ├── 📌 1.3_tactical_lineups_pitch/
+│   │   ├── component: PitchFormationGrid (Visual 11-v-11 starting XI layout)
+│   │   │   ├── asset_node: HomePlayerNode (Full-body cutout/headshot, rating badge, position)
+│   │   │   └── asset_node: AwayPlayerNode (Full-body cutout/headshot, rating badge, position)
+│   │   └── component: SubstitutionsTimeline (Bench player logs & tactical shifts)
+│   └── 📌 1.4_match_stat_comparison/
+│       ├── component: StatComparisonBars (Possession %, xG, Shots on Target, PPDA, Field Tilt)
+│       └── component: PassNetworkGraph (Nodes = Players, Edges = Pass Volume & xT Flow)
+│
+├── 🛡️ tab_2_team_analytics/
+│   ├── 📌 2.1_team_filter_bar/
+│   │   ├── component: TeamSelector (e.g., Chelsea, Real Madrid, Arsenal)
+│   │   └── component: TimeframeToggle (Full Season | Last 5 Matches | Custom Date)
+│   ├── 📌 2.2_season_kpi_cards/
+│   │   ├── metric_card: ExpectedPoints (xPTS vs Actual Points)
+│   │   ├── metric_card: xGForVsAgainst (xG Generated vs xG Conceded)
+│   │   ├── metric_card: PressingIntensity (PPDA & Opposition High-Turnovers)
+│   │   └── metric_card: BuildUpEfficiency (Passes per Possession & Direct Speed)
+│   ├── 📌 2.3_team_style_profile/
+│   │   ├── component: TacticalRadarChart (Pressing, Possession, Directness, Box Entries)
+│   │   └── component: ShotMapSpatialPitch (All season shots scaled by xG & shot type)
+│   └── 📌 2.4_phase_of_play_breakdown/
+│       ├── component: BuildupVsCounterChart (xG generated via Open Play, Set Pieces, Counters)
+│       └── component: DefensiveTerritoryHeatmap (Defensive actions location density)
+│
+├── 👥 tab_3_player_spotlight/
+│   ├── 📌 3.1_player_search_header/
+│   │   ├── component: PlayerSearchDropdown (Autocompletes all squad players)
+│   │   ├── component: PositionGroupFilter (All | Attackers | Midfielders | Defenders | Goalkeepers)
+│   │   └── component: QuickPaginationControls ("< Previous Player" | "Next Player >")
+│   ├── 📌 3.2_player_hero_banner/
+│   │   ├── asset_node: HeroCutoutGraphic (Full-body transparent action photo)
+│   │   ├── component: OversizedNameHeader (Player Name + Squad Number + Inline Club Crest)
+│   │   └── component: Per90QuickStats (Non-Penalty xG/90, xA/90, Progressive Carries/90)
+│   ├── 📌 3.3_performance_analytics/
+│   │   ├── component: PercentileRadarChart (Rankings compared to positional peers in top leagues)
+│   │   └── component: FormTrendLine (Match rating & xG contribution progression across the season)
+│   └── 📌 3.4_spatial_action_maps/
+│       ├── component: TouchHeatmap (Field presence & spatial density)
+│       ├── component: PassSonar (Passing direction, distance distribution, and accuracy %)
+│       └── component: ShotExecutionMap (Shot locations, end locations on goal frame, xG)
+│
+├── 🏆 tab_4_league_intelligence/
+│   ├── 📌 4.1_league_header/
+│   │   ├── component: LeagueSelector (Premier League, La Liga, Serie A, Champions League)
+│   │   └── component: SeasonYearSelector
+│   ├── 📌 4.2_expected_standings_table/
+│   │   └── component: InteractivexPTable
+│   │       ├── columns: [Rank, Team, MP, W, D, L, GF, GA, GD, PTS, xG, xGA, xGD, xPTS, Over/Under]
+│   ├── 📌 4.3_league_benchmarks/
+│   │   ├── component: ScatterPlotMatrix (xG For/90 vs xG Against/90 Quadrant Chart)
+│   │   └── component: EfficiencyCurve (Goal Conversion vs xG Quality)
+│   └── 📌 4.4_league_leaderboards/
+│       ├── component: GoldenBootxG (Top Scorers vs xG Performers)
+│       └── component: PlaymakerRankings (Top Assists vs Expected Assists xA)
+│
+├── 🔬 tab_5_advanced_pitch_lab/
+│   ├── 📌 5.1_spatial_analytics_controls/
+│   │   ├── component: MetricOverlayPicker (Expected Threat xT | Defensive Pressure | Line Breaking)
+│   │   └── component: PitchZoneGrid (18-Zone Pitch Matrix / Half-Space / Zone 14)
+│   ├── 📌 5.2_pitch_360_frame_viewer/
+│   │   ├── component: FrameByFramePlayerTracker (360-degree positional frame overlay)
+│   │   └── component: PassingLaneVisualizer (Probability vectors for open passing corridors)
+│   └── 📌 5.3_set_piece_lab/
+│       ├── component: CornerDeliveryHeatmap (Inswinging vs Outswinging delivery target zones)
+│       └── component: FreeKickThreatMap (Direct shot zones vs cross-receiving zones)
+│
+└── 📊 tab_6_data_explorer/
+    ├── 📌 6.1_filter_builder/
+    │   ├── component: MultiVariableFilterSet (Season, Team, Position, Min Minutes Played)
+    │   └── component: ColumnVisibilityToggle
+    ├── 📌 6.2_master_data_table/
+    │   └── component: CustomDataTable (Paginated, sortable, multi-column event log & match stats)
+    └── 📌 6.3_export_suite/
+        ├── component: CSVExportButton
+        ├── component: ExcelExportButton
+        └── component: PlotImageExporter (Download high-res PNG visual summaries)

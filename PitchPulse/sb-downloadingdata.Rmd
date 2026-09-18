@@ -7,6 +7,7 @@ date: "2026-09-17"
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 library(StatsBombR)
+library(tidyverse)
 
 ```
 
@@ -17,99 +18,43 @@ This is an R Markdown document. Markdown is a simple formatting syntax for autho
 When you click the **Knit** button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document. You can embed an R code chunk like this:
 
 ```{r}
+# 1. Select La Liga 2020/21 competition & matches
 free_comps <- FreeCompetitions()
 
-
-# Example: Filter for La Liga 2020/2021 (competition_id = 11, season_id = 90)
 laliga2021_comp <- free_comps %>% 
   filter(competition_id == 11, season_id == 90)
 
-# --- 2. Extract Matches ---
-# Get all free matches for the selected competition & season
 season_matches <- FreeMatches(laliga2021_comp)
 
+# 2. Extract event data for all matches using get.matchFree
+# We split season_matches row-by-row and map get.matchFree across all matches
+events_raw <- season_matches %>%
+  split(1:nrow(.)) %>%
+  map_df(~ get.matchFree(.x))
 
+# 3. Clean raw event data for downstream player/dashboard analysis
+events_cleaned <- allclean(events_raw)
 
-
-# --- 3. Pull Event Data ---
-# Extract event-level data across all matches in the season
-events_raw <- MultiCompMatches(username,password,laliga2021_comp)
-
-# --- 4. Sequentially Clean Event Data ---
-# allclean() standardizes locations, shot metadata, goalkeeper freeze frames, 
-# elapsed match time, and possession statistics in recommended sequence
-cleaned_events <- allclean(raw_events)
-
-# --- 5. Enrich Player Metadata & Opponents ---
-# Join player nicknames and opposing team names into event rows
-cleaned_events <- cleaned_events %>%
-  FreeJoinPlayerNickname() %>%
-  get.opposingteam()
-
-# --- 6. Calculate Player Minutes & Substitutions ---
-# Returns player ID, match ID, total minutes played, and substitution timestamps
-minutes_df <- get.minutesplayed(cleaned_events)
-
-# --- 7. Aggregate Match-Level Player Statistics ---
-player_match_db <- cleaned_events %>%
-  filter(!is.na(player.id)) %>%
-  group_by(match_id, team.name, opposing_team, player.id, player.name) %>%
-  summarise(
-    passes_attempted = sum(type.name == "Pass", na.rm = TRUE),
-    passes_completed = sum(type.name == "Pass" & is.na(pass.outcome.name), na.rm = TRUE),
-    shots            = sum(type.name == "Shot", na.rm = TRUE),
-    xg               = sum(shot.statsbomb_xg, na.rm = TRUE),
-    tackles          = sum(type.name == "Duel" & duel.type.name == "Tackle", na.rm = TRUE),
-    interceptions    = sum(type.name == "Interception", na.rm = TRUE),
-    pressures        = sum(type.name == "Pressure", na.rm = TRUE),
-    .groups          = "drop"
-  ) %>%
-  left_join(minutes_df, by = c("match_id", "player.id"))
-
-# --- 8. Assign Position Categories ---
-# Assigns players to 1 of 6 position categories based on primary played position
-player_positions <- getpositioncategory(cleaned_events)
-
-# --- 9. Aggregate Season-Level Performance Recap ---
-season_player_summary <- player_match_db %>%
-  group_by(player.id, player.name, team.name) %>%
-  summarise(
-    matches_played  = n_distinct(match_id),
-    total_minutes   = sum(minutes, na.rm = TRUE),
-    total_passes    = sum(passes_completed, na.rm = TRUE),
-    total_xg        = sum(xg, na.rm = TRUE),
-    total_tackles   = sum(tackles, na.rm = TRUE),
-    total_pressures = sum(pressures, na.rm = TRUE),
-    .groups         = "drop"
-  ) %>%
-  left_join(player_positions, by = "player.id") %>%
-  # Compute normalized Per-90 metrics
-  mutate(
-    p90_factor      = total_minutes / 90,
-    xg_per90        = ifelse(p90_factor > 0, total_xg / p90_factor, 0),
-    passes_per90    = ifelse(p90_factor > 0, total_passes / p90_factor, 0),
-    tackles_per90   = ifelse(p90_factor > 0, total_tackles / p90_factor, 0),
-    pressures_per90 = ifelse(p90_factor > 0, total_pressures / p90_factor, 0)
-  )
-
-# --- 10. Output Datasets ---
-# Write resulting datasets to CSV files for dashboard integration
-write_csv(player_match_db, "player_match_stats.csv")
-write_csv(season_player_summary, "season_player_recap.csv")
-
-cat("StatsBombR data extraction pipeline executed successfully.\n")
-
+# Verification step: Check the total rows fetched
+cat("Successfully extracted", nrow(events_cleaned), "events across", n_distinct(events_cleaned$match_id), "matches.\n")
 ```
 
-## Including Plots
 
-You can also embed plots, for example:
+```{r, echo=FALSE}
+write_csv(free_comps, "free_comps.csv")
+write_csv(season_matches, "season_matches.csv")
 
-```{r}
-library(StatsBombR) 
-library(tidyverse) 
- 
+# Check where R is saving files
+getwd()
 
-```
+# Check if the file exists in that folder
+file.exists("events_cleaned.csv")
+# 3. Save full cleaned event dataset
+# Note: Since nested list-columns (like location vectors) can cause issues when exporting,
+# flatten vector columns or drop non-essential list attributes if needed:
+events_export <- events_cleaned %>%
+  mutate(across(where(is.list), ~ map_chr(., ~ paste(.x, collapse = ";"))))
 
-Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
+write_csv(events_export, "events_cleaned.csv")
+
+

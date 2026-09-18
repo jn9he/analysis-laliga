@@ -1,0 +1,68 @@
+**Tab 1: Match Center**
+
+* **Fixture Selector (Carousel):** Navigates between matchweeks and selects specific games to analyze.
+* **Win Probability Gauge (Donut Chart):** Displays the pre-match or live expected win percentage based on xG models.
+* **Dynamic xG Timeline (Step Plot):** Visualizes the momentum of the game by tracking cumulative Expected Goals over 90 minutes.
+* **Match Momentum Bar (Rolling Bar Chart):** Highlights periods of dominance using a rolling 5-minute threat or possession index.
+* **Tactical Lineups Pitch (2D Spatial Node Graph):** Maps the starting XI on a pitch grid to show formation shape and player positioning.
+* **Match Stat Comparison (Horizontal Bar Charts):** Contrasts aggregate match metrics (Possession, xG, Shots on Target, Field Tilt) between the two sides.
+* **Pass Network Graph (Network/Edge Map):** Illustrates passing volume and connectivity between players to reveal primary buildup channels.
+
+**Tab 2: Team Analytics**
+
+* **Season KPI Cards (Big Number Displays):** Surfaces top-level team performance metrics (xPTS, PPDA, Build-up Efficiency) for immediate benchmarking.
+* **Tactical Radar Chart (Hexagonal/Radar Plot):** Profiles a team's overarching stylistic identity (e.g., directness, pressing intensity) relative to league averages.
+* **Shot Map Spatial Pitch (Scaled Scatter Plot):** Plots all season shots on a pitch, utilizing marker size to represent the xG value of each attempt.
+* **Phase of Play Breakdown (Grouped Bar Chart):** Segregates offensive output by source (open play, set pieces, counter-attacks).
+* **Defensive Territory Heatmap (2D Density Map):** Visualizes the geographic concentration of a team's defensive actions to indicate pressing height.
+
+**Tab 3: Player Spotlight**
+
+* **Player Hero Banner (Cutout Image & Typography):** Provides immediate player identification alongside core physical and squad attributes.
+* **Per 90 Quick Stats (KPIs):** Standardizes key attacking or defensive contributions into per-90-minute rates for fair comparison.
+* **Percentile Radar Chart:** Benchmarks the individual's specific technical traits against positional peers across the league.
+* **Form Trend Line (Line Chart):** Tracks match ratings or xG contributions chronologically to identify peaks and slumps in form.
+* **Spatial Action Maps (Heatmaps & Scatter Plots):** Detail the player's physical footprint (Touch Heatmap), passing tendencies (Pass Sonar), and finishing locations (Shot Execution Map).
+
+**Tab 4: League Intelligence**
+
+* **Expected Standings Table (Data Grid with Bars):** Ranks teams by underlying performance (xPTS) rather than actual points to identify over/under-performers.
+* **Scatter Plot Matrix (Quadrant Chart):** Plots xG For vs. xG Against to categorize teams into offensive/defensive archetypes.
+* **Efficiency Curve (Line/Area Plot):** Compares goal conversion rates against xG quality to highlight clinical finishing versus wasteful finishing.
+* **League Leaderboards (Ranked Tables):** Highlights individual top performers for Golden Boot (xG) and Playmaker (xA) races.
+
+**Tab 5: Advanced Pitch Lab**
+
+* **Pitch Zone Grid (Matrix Overlay):** Divides the pitch into 18 zones or half-spaces to filter events by specific strategic areas.
+* **Pitch 360 Frame Viewer (Spatial Freeze-Frame):** Reconstructs the exact player positioning at the moment of a critical event using 360-degree data.
+* **Passing Lane Visualizer (Vector Lines):** Calculates and draws the probability and openness of passing corridors during freeze-frames.
+* **Set Piece Lab (Heatmaps):** Analyzes corner delivery targets and free-kick shot mapping to uncover set-routine tendencies.
+
+**Tab 6: Data Explorer**
+
+* **Master Data Table (Sortable Grid):** Provides raw, unfiltered access to the underlying event logs for custom sorting and verification.
+* **Export Suite (Action Buttons):** Enables the extraction of filtered data views into CSV, Excel, or high-resolution PNGs for external reporting.
+
+---
+
+### Suggested Implementation Stack
+
+To achieve this specific architectural, grid-heavy design while handling complex spatial analytics, the architecture must support both high-performance data processing and absolute layout control.
+
+**Data Pipeline & Backend**
+
+* **Data Ingestion:** `statsbombpy` to pull raw event and 360 data directly from the StatsBomb API.
+* **Data Processing & Modeling:** Python (Pandas, NumPy) for transforming event logs. Scikit-learn for K-Means clustering (passing networks) and XGBoost for training custom xG or expected threat (xT) models.
+* **Database:** PostgreSQL extended with `pgvector`. This allows for efficient storage of relational match data while utilizing vector embeddings for the "Similar Players" cosine similarity engine.
+* **API Layer:** Flask or FastAPI to serve the processed data, metrics, and spatial coordinates to the front end.
+
+**Frontend & Visualizations**
+
+* **Framework:** To achieve the strict brutalist styling, rigid typography, and exposed grid lines of the Groth Studio aesthetic, a React or Next.js frontend utilizing CSS Grid is optimal. While Streamlit or Shiny (R) are standard for rapid data apps, they constrain fine-grained CSS control over complex, multi-column architectural layouts.
+* **Pitch Graphics & Spatial Mapping:** `mplsoccer` (Python) integrated into the backend to generate the complex pitch-based visuals (pass networks, heatmaps, Voronoi diagrams), passed to the frontend as rendered SVG components to maintain crisp, scalable lines.
+* **Interactive Charts:** Plotly (React/Python) or Recharts for the dynamic xG timelines, radar charts, and interactive scatter plots, customized strictly with monochrome themes and surgical accent colors.
+
+**Deployment**
+
+* **Hosting:** Railway or Heroku to host the Flask/Python backend and containerized environment.
+* **Database Hosting:** Supabase to manage the PostgreSQL/pgvector instance.
