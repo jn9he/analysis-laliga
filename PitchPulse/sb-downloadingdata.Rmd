@@ -8,6 +8,9 @@ date: "2026-09-17"
 knitr::opts_chunk$set(echo = TRUE)
 library(StatsBombR)
 library(tidyverse)
+library(dplyr)
+library(purrr)
+library(readr)
 
 ```
 
@@ -19,6 +22,9 @@ When you click the **Knit** button a document will be generated that includes bo
 
 ```{r}
 # 1. Select La Liga 2020/21 competition & matches
+
+
+# 1. Fetch La Liga 2020-21 Matches
 free_comps <- FreeCompetitions()
 
 laliga2021_comp <- free_comps %>% 
@@ -26,17 +32,36 @@ laliga2021_comp <- free_comps %>%
 
 season_matches <- FreeMatches(laliga2021_comp)
 
-# 2. Extract event data for all matches using get.matchFree
-# We split season_matches row-by-row and map get.matchFree across all matches
-events_raw <- season_matches %>%
+# Create an output directory for the individual games
+output_dir <- "laliga_2020_21_games"
+if (!dir.exists(output_dir)) dir.create(output_dir)
+
+# 2. Iterate row-by-row, extract, clean, and save each game individually
+season_matches %>%
   split(1:nrow(.)) %>%
-  map_df(~ get.matchFree(.x))
+  walk(function(match) {
+    
+    # Extract current match ID
+    current_match_id <- match$match_id
+    
+    # Safely pull and clean event data for this single match
+    tryCatch({
+      event_raw <- get.matchFree(match)
+      event_cleaned <- allclean(event_raw)
+      
+      # Define a unique filename for the match
+      file_name <- file.path(output_dir, paste0("match_", current_match_id, "_event_data.csv"))
+      
+      # Save to CSV using R syntax
+      write_csv(event_cleaned, file_name)
+      
+      cat("Successfully saved match:", current_match_id, "\n")
+      
+    }, error = function(e) {
+      cat("Error processing match:", current_match_id, "-", e$message, "\n")
+    })
+  })
 
-# 3. Clean raw event data for downstream player/dashboard analysis
-events_cleaned <- allclean(events_raw)
-
-# Verification step: Check the total rows fetched
-cat("Successfully extracted", nrow(events_cleaned), "events across", n_distinct(events_cleaned$match_id), "matches.\n")
 ```
 
 
@@ -56,5 +81,9 @@ events_export <- events_cleaned %>%
   mutate(across(where(is.list), ~ map_chr(., ~ paste(.x, collapse = ";"))))
 
 write_csv(events_export, "events_cleaned.csv")
+
+
+```
+
 
 

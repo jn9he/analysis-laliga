@@ -1,0 +1,119 @@
+Action-Specific Attributes Schema,,,
+,,,
+Category,Column Name,Data Type,Description
+Pass,pass.length,Numeric,Linear distance of pass in yards.
+Pass,pass.angle,Numeric,Directional angle of pass in radians (-pi to pi).
+Pass,pass.end_location,List / Vector,"Coordinate pair c(x, y) where pass landed or was intercepted."
+Pass,pass.end_location.x,Numeric,Final X-coordinate of pass termination.
+Pass,pass.end_location.y,Numeric,Final Y-coordinate of pass termination.
+Pass,pass.aerial_won,Logical,Flag indicating aerial duel was won during pass execution.
+Pass,pass.switch,Logical,Flag for passes switching play to opposite side (>22.5 yards width change).
+Pass,pass.through_ball,Logical,Flag for passes played behind defensive backline into open space.
+Pass,pass.deflected,Logical,Flag indicating pass trajectory was altered by deflection.
+Pass,pass.cross,Logical,Flag for delivery played from wide areas into opponent 18-yard box.
+Pass,pass.outswinging,Logical,Flag for curling passes curving away from goal.
+Pass,pass.inswinging,Logical,Flag for curling passes curving toward goal.
+Pass,pass.straight,Logical,"Flag for straight, trajectory-neutral delivery."
+Pass,pass.cut_back,Logical,Flag for wide ground passes directed backward into penalty box.
+Pass,pass.no_touch,Logical,Flag for dummy passes / deliberate leaves.
+Pass,pass.assisted_shot_id,Character,UUID of shot directly set up by this pass (Key Pass).
+Pass,pass.shot_assist,Logical,Flag marking pass as direct assist to shot.
+Pass,pass.goal_assist,Logical,Flag marking pass as direct assist leading to goal.
+Pass,pass.miscommunication,Logical,Flag for incomplete pass resulting from uncoordinated movement.
+Pass,pass.recipient.id,Integer,Unique ID of intended receiving player.
+Pass,pass.recipient.name,Character,Name of intended receiving player.
+Pass,pass.height.id,Integer,"Height classification ID (Ground Pass, Low Pass, High Pass)."
+Pass,pass.height.name,Character,Descriptive label of pass height.
+Pass,pass.body_part.id,Integer,ID of body part used to make pass.
+Pass,pass.body_part.name,Character,"Body part used (Right Foot, Left Foot, Head, Drop Kick)."
+Pass,pass.type.id,Integer,"ID of pass origin context (Corner, Free Kick, Throw-in)."
+Pass,pass.type.name,Character,Description of pass origin context.
+Pass,pass.outcome.id,Integer,"Outcome ID (Incomplete, Out, Offside). NA = Complete."
+Pass,pass.outcome.name,Character,Outcome description. NA indicates success.
+Pass,pass.technique.id,Integer,ID of technical execution style.
+Pass,pass.technique.name,Character,Description of technical execution style.
+Shot,shot.statsbomb_xg,Numeric,Expected Goals (xG) probability value (0.000 to 1.000).
+Shot,shot.one_on_one,Logical,Flag indicating shot taken in 1v1 situation against goalkeeper.
+Shot,shot.end_location,List / Vector,"Coordinate triple c(x, y, z) where shot ended."
+Shot,shot.end_location.x,Numeric,Goal line X-coordinate of shot destination (typically 120).
+Shot,shot.end_location.y,Numeric,Y-coordinate destination relative to goal posts.
+Shot,shot.end_location.z,Numeric,Z-coordinate height destination off ground.
+Shot,shot.key_pass_id,Character,UUID of pass that created shot opportunity.
+Shot,shot.freeze_frame,List / DF,Contextual positional freeze frame array of players.
+Shot,shot.first_time,Logical,Flag for shots taken without prior control touches.
+Shot,shot.open_goal,Logical,Flag indicating shot taken at open goal.
+Shot,shot.aerial_won,Logical,Flag indicating shot was header won via aerial duel.
+Shot,shot.deflected,Logical,Flag indicating shot trajectory deflected off defender.
+Shot,shot.redirect,Logical,Flag for shots redirected intentionally on goal.
+Shot,shot.follows_dribble,Logical,Flag indicating shot executed directly following dribble.
+Shot,shot.saved_off_target,Logical,Flag indicating off-target shot saved by keeper.
+Shot,shot.saved_to_post,Logical,Flag for shot pushed onto goalpost/bar by save.
+Shot,shot.type.id,Integer,"ID of shot context (Open Play, Penalty, Free Kick)."
+Shot,shot.type.name,Character,Description of shot context.
+Shot,shot.outcome.id,Integer,"ID of shot result (Goal, Saved, Off T, Blocked, Post)."
+Shot,shot.outcome.name,Character,Descriptive result of shot.
+Shot,shot.technique.id,Integer,ID of technical execution method.
+Shot,shot.technique.name,Character,Description of execution method.
+Shot,shot.body_part.id,Integer,ID of body part used to shoot.
+Shot,shot.body_part.name,Character,"Body part used (Right Foot, Left Foot, Head)."
+Carries & Dribbles,carry.end_location,List / Vector,"Coordinate pair c(x, y) where progressive carry ended."
+Carries & Dribbles,carry.end_location.x,Numeric,Terminal X-coordinate of carry.
+Carries & Dribbles,carry.end_location.y,Numeric,Terminal Y-coordinate of carry.
+Carries & Dribbles,ball_receipt.outcome.id,Integer,Outcome ID for ball receipt control attempts.
+Carries & Dribbles,ball_receipt.outcome.name,Character,Outcome description (Incomplete if touch lost).
+Carries & Dribbles,dribble.overrun,Logical,Flag indicating player pushed ball too far ahead.
+Carries & Dribbles,dribble.nutmeg,Logical,Flag for successful dribble through opponent legs.
+Carries & Dribbles,dribble.no_touch,Logical,Flag for body feints executed without touching ball.
+Carries & Dribbles,dribble.outcome.id,Integer,"Outcome ID (Complete, Incomplete)."
+Carries & Dribbles,dribble.outcome.name,Character,Label for outcome of 1v1 dribble.
+Carries & Dribbles,duel.type.id,Integer,ID for contested duel context.
+Carries & Dribbles,duel.type.name,Character,Description of duel situation.
+Carries & Dribbles,duel.outcome.id,Integer,Outcome ID for duel contest.
+Carries & Dribbles,duel.outcome.name,Character,Description of duel result.
+Carries & Dribbles,50_50.outcome.id,Integer,Outcome ID for loose ball challenges.
+Carries & Dribbles,50_50.outcome.name,Character,Outcome description for 50/50 challenge.
+Defensive,clearance.left_foot,Logical,Flag indicating clearance made with left foot.
+Defensive,clearance.right_foot,Logical,Flag indicating clearance made with right foot.
+Defensive,clearance.head,Logical,Flag indicating clearance made with head.
+Defensive,clearance.other,Logical,Flag for clearance made with other legal body part.
+Defensive,clearance.aerial_won,Logical,Flag indicating aerial duel won to make clearance.
+Defensive,clearance.body_part.id,Integer,Body part ID used for clearance.
+Defensive,clearance.body_part.name,Character,Body part label used for clearance.
+Defensive,interception.outcome.id,Integer,"Outcome ID (Won, Lost In Play, Lost Out)."
+Defensive,interception.outcome.name,Character,Result description of interception attempt.
+Defensive,block.offensive,Logical,Flag indicating offensive block during buildup.
+Defensive,block.deflection,Logical,Flag for unintentional pass/shot blocking deflection.
+Defensive,block.save_block,Logical,Flag for last-ditch block preventing shot on goal.
+Defensive,ball_recovery.offensive,Logical,Flag indicating ball recovered in opponent's half.
+Defensive,ball_recovery.recovery_failure,Logical,Flag indicating failed recovery leading to turnover.
+Defensive,miscontrol.aerial_won,Logical,Flag indicating miscontrol occurred after aerial contest.
+Goalkeeping & Fouls,goalkeeper.end_location,List / Vector,"Coordinate pair c(x, y) of keeper position."
+Goalkeeping & Fouls,goalkeeper.position.id,Integer,"ID for keeper position state (Set, Moving, Prone)."
+Goalkeeping & Fouls,goalkeeper.position.name,Character,Label for keeper positioning context.
+Goalkeeping & Fouls,goalkeeper.type.id,Integer,"ID of keeper event (Shot Saving, Punch, Claim)."
+Goalkeeping & Fouls,goalkeeper.type.name,Character,Description of goalkeeping action.
+Goalkeeping & Fouls,goalkeeper.body_part.id,Integer,Body part ID used by goalkeeper.
+Goalkeeping & Fouls,goalkeeper.body_part.name,Character,Body part label used by goalkeeper.
+Goalkeeping & Fouls,goalkeeper.outcome.id,Integer,Outcome ID of goalkeeping attempt.
+Goalkeeping & Fouls,goalkeeper.outcome.name,Character,"Result description (Touched, Success)."
+Goalkeeping & Fouls,goalkeeper.technique.id,Integer,"Technique ID (Diving, Standing, Sprinting)."
+Goalkeeping & Fouls,goalkeeper.technique.name,Character,Label for technique used by goalkeeper.
+Goalkeeping & Fouls,goalkeeper.punched_out,Logical,Flag indicating punch cleared ball away.
+Goalkeeping & Fouls,goalkeeper.shot_saved_off_target,Logical,Flag for keeper saving shot heading off target.
+Goalkeeping & Fouls,goalkeeper.shot_saved_to_post,Logical,Flag for keeper pushing shot onto goal post.
+Goalkeeping & Fouls,foul_committed.advantage,Logical,Flag indicating advantage played after foul.
+Goalkeeping & Fouls,foul_committed.offensive,Logical,Flag indicating foul committed in possession.
+Goalkeeping & Fouls,foul_committed.penalty,Logical,Flag indicating foul inside 18 box yielding penalty.
+Goalkeeping & Fouls,foul_committed.card.id,Integer,"Card ID issued (Yellow Card, Red Card)."
+Goalkeeping & Fouls,foul_committed.card.name,Character,Name of card issued for foul.
+Goalkeeping & Fouls,foul_committed.type.id,Integer,"Foul category ID (Handball, Diving)."
+Goalkeeping & Fouls,foul_committed.type.name,Character,Description of foul type.
+Goalkeeping & Fouls,foul_won.advantage,Logical,Flag indicating advantage played for fouled player.
+Goalkeeping & Fouls,foul_won.defensive,Logical,Flag indicating foul won in own defensive half.
+Goalkeeping & Fouls,foul_won.penalty,Logical,Flag indicating foul won yielding penalty.
+Goalkeeping & Fouls,bad_behaviour.card.id,Integer,Disciplinary card ID issued outside active play.
+Goalkeeping & Fouls,bad_behaviour.card.name,Character,Label of card issued.
+Goalkeeping & Fouls,substitution.outcome.id,Integer,ID for substitution execution status.
+Goalkeeping & Fouls,substitution.outcome.name,Character,"Outcome label (Tactical, Injury)."
+Goalkeeping & Fouls,substitution.replacement.id,Integer,ID of incoming replacement player.
+Goalkeeping & Fouls,substitution.replacement.name,Character,Name of incoming replacement player.

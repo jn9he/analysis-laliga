@@ -1,0 +1,381 @@
+match_id,match_date,home_team,home_score,away_score,away_team,event_data_file
+3754217,2015-09-19,Chelsea,2,0,Arsenal,match_3754217_Chelsea_2-0_Arsenal_event_data.csv
+3754117,2015-12-13,Aston Villa,0,2,Arsenal,match_3754117_Aston_Villa_0-2_Arsenal_event_data.csv
+3754296,2015-12-21,Arsenal,2,1,Manchester City,match_3754296_Arsenal_2-1_Manchester_City_event_data.csv
+3753983,2015-10-31,Swansea City,0,3,Arsenal,match_3753983_Swansea_City_0-3_Arsenal_event_data.csv
+3754160,2015-12-05,Arsenal,3,1,Sunderland,match_3754160_Arsenal_3-1_Sunderland_event_data.csv
+3754129,2015-08-24,Arsenal,0,0,Liverpool,match_3754129_Arsenal_0-0_Liverpool_event_data.csv
+3754309,2015-12-26,Southampton,4,0,Arsenal,match_3754309_Southampton_4-0_Arsenal_event_data.csv
+3754047,2015-11-29,Liverpool,1,0,Swansea City,match_3754047_Liverpool_1-0_Swansea_City_event_data.csv
+3754058,2016-01-02,Leicester City,0,0,AFC Bournemouth,match_3754058_Leicester_City_0-0_AFC_Bournemouth_event_data.csv
+3754245,2015-10-17,West Bromwich Albion,1,0,Sunderland,match_3754245_West_Bromwich_Albion_1-0_Sunderland_event_data.csv
+3754136,2015-12-19,Newcastle United,1,1,Aston Villa,match_3754136_Newcastle_United_1-1_Aston_Villa_event_data.csv
+3754037,2016-04-30,Everton,2,1,AFC Bournemouth,match_3754037_Everton_2-1_AFC_Bournemouth_event_data.csv
+3754039,2016-02-13,Crystal Palace,1,2,Watford,match_3754039_Crystal_Palace_1-2_Watford_event_data.csv
+3754041,2016-05-15,Arsenal,4,0,Aston Villa,match_3754041_Arsenal_4-0_Aston_Villa_event_data.csv
+3754042,2016-05-15,West Bromwich Albion,1,1,Liverpool,match_3754042_West_Bromwich_Albion_1-1_Liverpool_event_data.csv
+3754043,2016-03-20,Tottenham Hotspur,3,0,AFC Bournemouth,match_3754043_Tottenham_Hotspur_3-0_AFC_Bournemouth_event_data.csv
+3754045,2015-12-29,Leicester City,0,0,Manchester City,match_3754045_Leicester_City_0-0_Manchester_City_event_data.csv
+3754048,2016-04-13,Crystal Palace,0,0,Everton,match_3754048_Crystal_Palace_0-0_Everton_event_data.csv
+3754049,2016-02-27,Leicester City,1,0,Norwich City,match_3754049_Leicester_City_1-0_Norwich_City_event_data.csv
+3754050,2016-03-01,Sunderland,2,2,Crystal Palace,match_3754050_Sunderland_2-2_Crystal_Palace_event_data.csv
+3754052,2016-03-19,West Bromwich Albion,0,1,Norwich City,match_3754052_West_Bromwich_Albion_0-1_Norwich_City_event_data.csv
+3754053,2016-03-13,Aston Villa,0,2,Tottenham Hotspur,match_3754053_Aston_Villa_0-2_Tottenham_Hotspur_event_data.csv
+3754055,2016-05-11,Liverpool,1,1,Chelsea,match_3754055_Liverpool_1-1_Chelsea_event_data.csv
+3754226,2015-12-30,Sunderland,0,1,Liverpool,match_3754226_Sunderland_0-1_Liverpool_event_data.csv
+3754014,2015-12-26,Stoke City,2,0,Manchester United,match_3754014_Stoke_City_2-0_Manchester_United_event_data.csv
+3754091,2015-10-24,Stoke City,0,2,Watford,match_3754091_Stoke_City_0-2_Watford_event_data.csv
+3754135,2015-12-05,Stoke City,2,0,Manchester City,match_3754135_Stoke_City_2-0_Manchester_City_event_data.csv
+3754293,2015-11-07,Stoke City,1,0,Chelsea,match_3754293_Stoke_City_1-0_Chelsea_event_data.csv
+3754339,2015-09-26,Stoke City,2,1,AFC Bournemouth,match_3754339_Stoke_City_2-1_AFC_Bournemouth_event_data.csv
+3754146,2015-09-19,Stoke City,2,2,Leicester City,match_3754146_Stoke_City_2-2_Leicester_City_event_data.csv
+3754347,2015-12-05,Manchester United,0,0,West Ham United,match_3754347_Manchester_United_0-0_West_Ham_United_event_data.csv
+3754255,2015-12-13,Liverpool,2,2,West Bromwich Albion,match_3754255_Liverpool_2-2_West_Bromwich_Albion_event_data.csv
+3754278,2015-10-03,AFC Bournemouth,1,1,Watford,match_3754278_AFC_Bournemouth_1-1_Watford_event_data.csv
+3753979,2015-11-23,Crystal Palace,0,1,Sunderland,match_3753979_Crystal_Palace_0-1_Sunderland_event_data.csv
+3753972,2015-11-21,Swansea City,2,2,AFC Bournemouth,match_3753972_Swansea_City_2-2_AFC_Bournemouth_event_data.csv
+3753978,2015-09-26,Southampton,3,1,Swansea City,match_3753978_Southampton_3-1_Swansea_City_event_data.csv
+3753974,2015-12-26,Newcastle United,0,1,Everton,match_3753974_Newcastle_United_0-1_Everton_event_data.csv
+3753993,2015-08-15,Sunderland,1,3,Norwich City,match_3753993_Sunderland_1-3_Norwich_City_event_data.csv
+3754015,2015-10-25,Manchester United,0,0,Manchester City,match_3754015_Manchester_United_0-0_Manchester_City_event_data.csv
+3754038,2015-11-29,Norwich City,1,1,Arsenal,match_3754038_Norwich_City_1-1_Arsenal_event_data.csv
+3754001,2015-09-26,Newcastle United,2,2,Chelsea,match_3754001_Newcastle_United_2-2_Chelsea_event_data.csv
+3754007,2015-08-29,Stoke City,0,1,West Bromwich Albion,match_3754007_Stoke_City_0-1_West_Bromwich_Albion_event_data.csv
+3754008,2015-09-26,Manchester United,3,0,Sunderland,match_3754008_Manchester_United_3-0_Sunderland_event_data.csv
+3754029,2015-11-02,Tottenham Hotspur,3,1,Aston Villa,match_3754029_Tottenham_Hotspur_3-1_Aston_Villa_event_data.csv
+3753995,2015-10-03,Chelsea,1,3,Southampton,match_3753995_Chelsea_1-3_Southampton_event_data.csv
+3753999,2015-10-17,Watford,0,3,Arsenal,match_3753999_Watford_0-3_Arsenal_event_data.csv
+3754017,2015-10-24,Aston Villa,1,2,Swansea City,match_3754017_Aston_Villa_1-2_Swansea_City_event_data.csv
+3754006,2015-10-31,West Bromwich Albion,2,3,Leicester City,match_3754006_West_Bromwich_Albion_2-3_Leicester_City_event_data.csv
+3754023,2015-08-29,AFC Bournemouth,1,1,Leicester City,match_3754023_AFC_Bournemouth_1-1_Leicester_City_event_data.csv
+3753984,2015-08-29,Liverpool,0,3,West Ham United,match_3753984_Liverpool_0-3_West_Ham_United_event_data.csv
+3754011,2015-09-20,Southampton,2,3,Manchester United,match_3754011_Southampton_2-3_Manchester_United_event_data.csv
+3754010,2015-09-19,Newcastle United,1,2,Watford,match_3754010_Newcastle_United_1-2_Watford_event_data.csv
+3754028,2015-11-28,Manchester City,3,1,Southampton,match_3754028_Manchester_City_3-1_Southampton_event_data.csv
+3753996,2015-11-21,Chelsea,1,0,Norwich City,match_3753996_Chelsea_1-0_Norwich_City_event_data.csv
+3754025,2015-12-19,Chelsea,3,1,Sunderland,match_3754025_Chelsea_3-1_Sunderland_event_data.csv
+3754068,2015-09-19,Aston Villa,0,1,West Bromwich Albion,match_3754068_Aston_Villa_0-1_West_Bromwich_Albion_event_data.csv
+3754056,2015-12-28,Everton,3,4,Stoke City,match_3754056_Everton_3-4_Stoke_City_event_data.csv
+3754040,2015-09-20,Liverpool,1,1,Norwich City,match_3754040_Liverpool_1-1_Norwich_City_event_data.csv
+3754074,2015-10-04,Swansea City,2,2,Tottenham Hotspur,match_3754074_Swansea_City_2-2_Tottenham_Hotspur_event_data.csv
+3754076,2015-10-03,Sunderland,2,2,West Ham United,match_3754076_Sunderland_2-2_West_Ham_United_event_data.csv
+3754067,2015-10-17,Crystal Palace,1,3,West Ham United,match_3754067_Crystal_Palace_1-3_West_Ham_United_event_data.csv
+3754079,2015-10-03,Manchester City,6,1,Newcastle United,match_3754079_Manchester_City_6-1_Newcastle_United_event_data.csv
+3754090,2015-10-31,Newcastle United,0,0,Stoke City,match_3754090_Newcastle_United_0-0_Stoke_City_event_data.csv
+3754083,2015-08-29,Chelsea,1,2,Crystal Palace,match_3754083_Chelsea_1-2_Crystal_Palace_event_data.csv
+3754077,2015-09-19,Manchester City,1,2,West Ham United,match_3754077_Manchester_City_1-2_West_Ham_United_event_data.csv
+3754060,2015-10-04,Everton,1,1,Liverpool,match_3754060_Everton_1-1_Liverpool_event_data.csv
+3754073,2015-12-05,Chelsea,0,1,AFC Bournemouth,match_3754073_Chelsea_0-1_AFC_Bournemouth_event_data.csv
+3754085,2015-12-05,Swansea City,0,3,Leicester City,match_3754085_Swansea_City_0-3_Leicester_City_event_data.csv
+3754051,2015-12-20,Watford,3,0,Liverpool,match_3754051_Watford_3-0_Liverpool_event_data.csv
+3754093,2015-11-29,Tottenham Hotspur,0,0,Chelsea,match_3754093_Tottenham_Hotspur_0-0_Chelsea_event_data.csv
+3754046,2015-12-07,Everton,1,1,Crystal Palace,match_3754046_Everton_1-1_Crystal_Palace_event_data.csv
+3754072,2015-12-12,Sunderland,0,1,Watford,match_3754072_Sunderland_0-1_Watford_event_data.csv
+3754082,2015-11-01,Everton,6,2,Sunderland,match_3754082_Everton_6-2_Sunderland_event_data.csv
+3754106,2015-09-13,Leicester City,3,2,Aston Villa,match_3754106_Leicester_City_3-2_Aston_Villa_event_data.csv
+3754099,2015-10-03,Crystal Palace,2,0,West Bromwich Albion,match_3754099_Crystal_Palace_2-0_West_Bromwich_Albion_event_data.csv
+3754098,2015-10-31,Chelsea,1,3,Liverpool,match_3754098_Chelsea_1-3_Liverpool_event_data.csv
+3754057,2015-12-26,Tottenham Hotspur,3,0,Norwich City,match_3754057_Tottenham_Hotspur_3-0_Norwich_City_event_data.csv
+3754112,2015-08-09,Newcastle United,2,2,Southampton,match_3754112_Newcastle_United_2-2_Southampton_event_data.csv
+3754104,2015-08-22,Norwich City,1,1,Stoke City,match_3754104_Norwich_City_1-1_Stoke_City_event_data.csv
+3754054,2015-12-26,Manchester City,4,1,Sunderland,match_3754054_Manchester_City_4-1_Sunderland_event_data.csv
+3754113,2015-12-05,Southampton,1,1,Aston Villa,match_3754113_Southampton_1-1_Aston_Villa_event_data.csv
+3754107,2015-08-14,Aston Villa,0,1,Manchester United,match_3754107_Aston_Villa_0-1_Manchester_United_event_data.csv
+3754105,2015-09-28,West Bromwich Albion,2,3,Everton,match_3754105_West_Bromwich_Albion_2-3_Everton_event_data.csv
+3754097,2015-08-08,Manchester United,1,0,Tottenham Hotspur,match_3754097_Manchester_United_1-0_Tottenham_Hotspur_event_data.csv
+3754102,2015-10-18,Newcastle United,6,2,Norwich City,match_3754102_Newcastle_United_6-2_Norwich_City_event_data.csv
+3754115,2015-10-17,Chelsea,2,0,Aston Villa,match_3754115_Chelsea_2-0_Aston_Villa_event_data.csv
+3754148,2015-09-13,Sunderland,0,1,Tottenham Hotspur,match_3754148_Sunderland_0-1_Tottenham_Hotspur_event_data.csv
+3754169,2015-09-19,AFC Bournemouth,2,0,Sunderland,match_3754169_AFC_Bournemouth_2-0_Sunderland_event_data.csv
+3754174,2015-09-26,Leicester City,2,5,Arsenal,match_3754174_Leicester_City_2-5_Arsenal_event_data.csv
+3754185,2015-11-21,Watford,1,2,Manchester United,match_3754185_Watford_1-2_Manchester_United_event_data.csv
+3754162,2015-12-12,AFC Bournemouth,2,1,Manchester United,match_3754162_AFC_Bournemouth_2-1_Manchester_United_event_data.csv
+3754096,2015-12-12,West Ham United,0,0,Stoke City,match_3754096_West_Ham_United_0-0_Stoke_City_event_data.csv
+3754171,2015-10-04,Arsenal,3,0,Manchester United,match_3754171_Arsenal_3-0_Manchester_United_event_data.csv
+3754119,2015-10-25,Sunderland,3,0,Newcastle United,match_3754119_Sunderland_3-0_Newcastle_United_event_data.csv
+3754126,2015-10-24,Arsenal,2,1,Everton,match_3754126_Arsenal_2-1_Everton_event_data.csv
+3754133,2015-10-24,Norwich City,0,1,West Bromwich Albion,match_3754133_Norwich_City_0-1_West_Bromwich_Albion_event_data.csv
+3754167,2015-10-31,Manchester City,2,1,Norwich City,match_3754167_Manchester_City_2-1_Norwich_City_event_data.csv
+3754145,2015-08-10,West Bromwich Albion,0,3,Manchester City,match_3754145_West_Bromwich_Albion_0-3_Manchester_City_event_data.csv
+3754153,2015-12-19,Stoke City,1,2,Crystal Palace,match_3754153_Stoke_City_1-2_Crystal_Palace_event_data.csv
+3754143,2015-12-06,Newcastle United,2,0,Liverpool,match_3754143_Newcastle_United_2-0_Liverpool_event_data.csv
+3754186,2015-11-28,Leicester City,1,1,Manchester United,match_3754186_Leicester_City_1-1_Manchester_United_event_data.csv
+3754130,2015-12-28,Norwich City,2,0,Aston Villa,match_3754130_Norwich_City_2-0_Aston_Villa_event_data.csv
+3754188,2015-12-19,Southampton,0,2,Tottenham Hotspur,match_3754188_Southampton_0-2_Tottenham_Hotspur_event_data.csv
+3754178,2015-11-28,Aston Villa,2,3,Watford,match_3754178_Aston_Villa_2-3_Watford_event_data.csv
+3754157,2015-11-28,AFC Bournemouth,3,3,Everton,match_3754157_AFC_Bournemouth_3-3_Everton_event_data.csv
+3754166,2015-12-19,Everton,2,3,Leicester City,match_3754166_Everton_2-3_Leicester_City_event_data.csv
+3754211,2015-11-21,Newcastle United,0,3,Leicester City,match_3754211_Newcastle_United_0-3_Leicester_City_event_data.csv
+3754150,2015-11-28,Sunderland,2,0,Stoke City,match_3754150_Sunderland_2-0_Stoke_City_event_data.csv
+3754218,2015-12-12,Crystal Palace,1,0,Southampton,match_3754218_Crystal_Palace_1-0_Southampton_event_data.csv
+3754205,2015-08-29,Newcastle United,0,1,Arsenal,match_3754205_Newcastle_United_0-1_Arsenal_event_data.csv
+3754221,2015-08-30,Swansea City,2,1,Manchester United,match_3754221_Swansea_City_2-1_Manchester_United_event_data.csv
+3754198,2015-10-17,Tottenham Hotspur,0,0,Liverpool,match_3754198_Tottenham_Hotspur_0-0_Liverpool_event_data.csv
+3754193,2015-10-17,Manchester City,5,1,AFC Bournemouth,match_3754193_Manchester_City_5-1_AFC_Bournemouth_event_data.csv
+3754222,2015-09-20,Tottenham Hotspur,1,0,Crystal Palace,match_3754222_Tottenham_Hotspur_1-0_Crystal_Palace_event_data.csv
+3754213,2015-09-12,Watford,1,0,Swansea City,match_3754213_Watford_1-0_Swansea_City_event_data.csv
+3754212,2015-09-26,Liverpool,3,2,Aston Villa,match_3754212_Liverpool_3-2_Aston_Villa_event_data.csv
+3754223,2015-10-31,Crystal Palace,0,0,Manchester United,match_3754223_Crystal_Palace_0-0_Manchester_United_event_data.csv
+3754197,2015-09-26,Tottenham Hotspur,4,1,Manchester City,match_3754197_Tottenham_Hotspur_4-1_Manchester_City_event_data.csv
+3754208,2015-11-21,Manchester City,1,4,Liverpool,match_3754208_Manchester_City_1-4_Liverpool_event_data.csv
+3754204,2015-08-29,Aston Villa,2,2,Sunderland,match_3754204_Aston_Villa_2-2_Sunderland_event_data.csv
+3754194,2015-11-07,West Ham United,1,1,Everton,match_3754194_West_Ham_United_1-1_Everton_event_data.csv
+3754219,2015-12-19,West Bromwich Albion,1,2,AFC Bournemouth,match_3754219_West_Bromwich_Albion_1-2_AFC_Bournemouth_event_data.csv
+3754254,2015-08-22,Manchester United,0,0,Newcastle United,match_3754254_Manchester_United_0-0_Newcastle_United_event_data.csv
+3754230,2015-10-25,Liverpool,1,1,Southampton,match_3754230_Liverpool_1-1_Southampton_event_data.csv
+3754285,2015-12-26,Aston Villa,1,1,West Ham United,match_3754285_Aston_Villa_1-1_West_Ham_United_event_data.csv
+3754233,2015-08-23,Everton,0,2,Manchester City,match_3754233_Everton_0-2_Manchester_City_event_data.csv
+3754270,2015-08-15,Tottenham Hotspur,2,2,Stoke City,match_3754270_Tottenham_Hotspur_2-2_Stoke_City_event_data.csv
+3754237,2015-08-08,Leicester City,4,2,Sunderland,match_3754237_Leicester_City_4-2_Sunderland_event_data.csv
+3754257,2015-09-12,Crystal Palace,0,1,Manchester City,match_3754257_Crystal_Palace_0-1_Manchester_City_event_data.csv
+3754266,2015-09-27,Watford,0,1,Crystal Palace,match_3754266_Watford_0-1_Crystal_Palace_event_data.csv
+3754256,2015-10-17,Everton,0,3,Manchester United,match_3754256_Everton_0-3_Manchester_United_event_data.csv
+3754288,2015-10-24,West Ham United,2,1,Chelsea,match_3754288_West_Ham_United_2-1_Chelsea_event_data.csv
+3754238,2015-11-07,AFC Bournemouth,0,1,Newcastle United,match_3754238_AFC_Bournemouth_0-1_Newcastle_United_event_data.csv
+3754269,2015-10-19,Swansea City,0,1,Stoke City,match_3754269_Swansea_City_0-1_Stoke_City_event_data.csv
+3754234,2015-10-25,AFC Bournemouth,1,5,Tottenham Hotspur,match_3754234_AFC_Bournemouth_1-5_Tottenham_Hotspur_event_data.csv
+3754246,2015-08-29,Manchester City,2,0,Watford,match_3754246_Manchester_City_2-0_Watford_event_data.csv
+3754273,2015-10-31,Watford,2,0,West Ham United,match_3754273_Watford_2-0_West_Ham_United_event_data.csv
+3754263,2015-10-24,Leicester City,1,0,Crystal Palace,match_3754263_Leicester_City_1-0_Crystal_Palace_event_data.csv
+3754268,2015-08-29,Tottenham Hotspur,0,0,Everton,match_3754268_Tottenham_Hotspur_0-0_Everton_event_data.csv
+3754286,2015-12-05,Watford,2,0,Norwich City,match_3754286_Watford_2-0_Norwich_City_event_data.csv
+3754291,2015-12-28,Watford,1,2,Tottenham Hotspur,match_3754291_Watford_1-2_Tottenham_Hotspur_event_data.csv
+3754283,2015-11-21,Everton,4,0,Aston Villa,match_3754283_Everton_4-0_Aston_Villa_event_data.csv
+3754235,2015-11-29,West Ham United,1,1,West Bromwich Albion,match_3754235_West_Ham_United_1-1_West_Bromwich_Albion_event_data.csv
+3754279,2015-12-26,Swansea City,1,0,West Bromwich Albion,match_3754279_Swansea_City_1-0_West_Bromwich_Albion_event_data.csv
+3754276,2015-12-13,Tottenham Hotspur,1,2,Newcastle United,match_3754276_Tottenham_Hotspur_1-2_Newcastle_United_event_data.csv
+3754287,2015-12-26,Chelsea,2,2,Watford,match_3754287_Chelsea_2-2_Watford_event_data.csv
+3754259,2015-12-20,Swansea City,0,0,West Ham United,match_3754259_Swansea_City_0-0_West_Ham_United_event_data.csv
+3754335,2015-10-03,Norwich City,1,2,Leicester City,match_3754335_Norwich_City_1-2_Leicester_City_event_data.csv
+3754298,2015-09-19,Swansea City,0,0,Everton,match_3754298_Swansea_City_0-0_Everton_event_data.csv
+3754315,2015-09-12,Norwich City,3,1,AFC Bournemouth,match_3754315_Norwich_City_3-1_AFC_Bournemouth_event_data.csv
+3754330,2015-10-03,Aston Villa,0,1,Stoke City,match_3754330_Aston_Villa_0-1_Stoke_City_event_data.csv
+3754337,2015-08-30,Southampton,3,0,Norwich City,match_3754337_Southampton_3-0_Norwich_City_event_data.csv
+3754297,2015-11-07,Manchester United,2,0,West Bromwich Albion,match_3754297_Manchester_United_2-0_West_Bromwich_Albion_event_data.csv
+3754301,2015-11-21,West Bromwich Albion,2,1,Arsenal,match_3754301_West_Bromwich_Albion_2-1_Arsenal_event_data.csv
+3754323,2015-09-26,West Ham United,2,2,Norwich City,match_3754323_West_Ham_United_2-2_Norwich_City_event_data.csv
+3754304,2015-11-28,Crystal Palace,5,1,Newcastle United,match_3754304_Crystal_Palace_5-1_Newcastle_United_event_data.csv
+3754311,2015-11-07,Norwich City,1,0,Swansea City,match_3754311_Norwich_City_1-0_Swansea_City_event_data.csv
+3754328,2015-12-12,Manchester City,2,1,Swansea City,match_3754328_Manchester_City_2-1_Swansea_City_event_data.csv
+3754325,2015-09-12,West Bromwich Albion,0,0,Southampton,match_3754325_West_Bromwich_Albion_0-0_Southampton_event_data.csv
+3754329,2015-09-14,West Ham United,2,0,Newcastle United,match_3754329_West_Ham_United_2-0_Newcastle_United_event_data.csv
+3754302,2015-10-17,Southampton,2,2,Leicester City,match_3754302_Southampton_2-2_Leicester_City_event_data.csv
+3754013,2015-12-14,Leicester City,2,1,Chelsea,match_3754013_Leicester_City_2-1_Chelsea_event_data.csv
+3754044,2015-12-19,Manchester United,1,2,Norwich City,match_3754044_Manchester_United_1-2_Norwich_City_event_data.csv
+3754351,2015-11-08,Liverpool,1,2,Crystal Palace,match_3754351_Liverpool_1-2_Crystal_Palace_event_data.csv
+3754343,2015-12-26,Liverpool,1,0,Leicester City,match_3754343_Liverpool_1-0_Leicester_City_event_data.csv
+3754109,2015-11-22,Tottenham Hotspur,4,1,West Ham United,match_3754109_Tottenham_Hotspur_4-1_West_Ham_United_event_data.csv
+3754182,2015-12-12,Norwich City,1,1,Everton,match_3754182_Norwich_City_1-1_Everton_event_data.csv
+3754240,2015-09-12,Arsenal,2,0,Stoke City,match_3754240_Arsenal_2-0_Stoke_City_event_data.csv
+3754336,2015-09-12,Everton,3,1,Chelsea,match_3754336_Everton_3-1_Chelsea_event_data.csv
+3754247,2015-11-21,Southampton,0,1,Stoke City,match_3754247_Southampton_0-1_Stoke_City_event_data.csv
+3754156,2015-11-07,Leicester City,2,1,Watford,match_3754156_Leicester_City_2-1_Watford_event_data.csv
+3754265,2015-11-08,Arsenal,1,1,Tottenham Hotspur,match_3754265_Arsenal_1-1_Tottenham_Hotspur_event_data.csv
+3754000,2015-11-07,Sunderland,0,1,Southampton,match_3754000_Sunderland_0-1_Southampton_event_data.csv
+3754003,2015-09-12,Manchester United,3,1,Liverpool,match_3754003_Manchester_United_3-1_Liverpool_event_data.csv
+3754344,2015-08-15,Swansea City,2,0,Newcastle United,match_3754344_Swansea_City_2-0_Newcastle_United_event_data.csv
+3754131,2015-08-22,West Ham United,3,4,AFC Bournemouth,match_3754131_West_Ham_United_3-4_AFC_Bournemouth_event_data.csv
+3754300,2015-08-08,Everton,2,2,Watford,match_3754300_Everton_2-2_Watford_event_data.csv
+3754312,2015-08-16,Crystal Palace,1,2,Arsenal,match_3754312_Crystal_Palace_1-2_Arsenal_event_data.csv
+3754138,2015-08-08,Norwich City,1,3,Crystal Palace,match_3754138_Norwich_City_1-3_Crystal_Palace_event_data.csv
+3754203,2015-08-15,West Ham United,1,2,Leicester City,match_3754203_West_Ham_United_1-2_Leicester_City_event_data.csv
+3754190,2015-08-22,Crystal Palace,2,1,Aston Villa,match_3754190_Crystal_Palace_2-1_Aston_Villa_event_data.csv
+3754066,2015-08-16,Manchester City,3,0,Chelsea,match_3754066_Manchester_City_3-0_Chelsea_event_data.csv
+3754034,2015-08-15,Southampton,0,3,Everton,match_3754034_Southampton_0-3_Everton_event_data.csv
+3753985,2015-08-09,Stoke City,0,1,Liverpool,match_3753985_Stoke_City_0-1_Liverpool_event_data.csv
+3753987,2015-08-22,Leicester City,1,1,Tottenham Hotspur,match_3753987_Leicester_City_1-1_Tottenham_Hotspur_event_data.csv
+3754189,2015-08-23,Watford,0,0,Southampton,match_3754189_Watford_0-0_Southampton_event_data.csv
+3754180,2015-08-22,Sunderland,1,1,Swansea City,match_3754180_Sunderland_1-1_Swansea_City_event_data.csv
+3754059,2015-08-23,West Bromwich Albion,2,3,Chelsea,match_3754059_West_Bromwich_Albion_2-3_Chelsea_event_data.csv
+3754064,2016-03-20,Southampton,3,2,Liverpool,match_3754064_Southampton_3-2_Liverpool_event_data.csv
+3754065,2016-01-13,Tottenham Hotspur,0,1,Leicester City,match_3754065_Tottenham_Hotspur_0-1_Leicester_City_event_data.csv
+3754173,2015-12-28,Arsenal,2,0,AFC Bournemouth,match_3754173_Arsenal_2-0_AFC_Bournemouth_event_data.csv
+3754175,2016-04-02,Sunderland,0,0,West Bromwich Albion,match_3754175_Sunderland_0-0_West_Bromwich_Albion_event_data.csv
+3753973,2016-03-19,Chelsea,2,2,West Ham United,match_3753973_Chelsea_2-2_West_Ham_United_event_data.csv
+3753975,2016-01-23,Sunderland,1,1,AFC Bournemouth,match_3753975_Sunderland_1-1_AFC_Bournemouth_event_data.csv
+3753976,2016-03-02,Arsenal,1,2,Swansea City,match_3753976_Arsenal_1-2_Swansea_City_event_data.csv
+3753977,2016-03-19,Watford,1,2,Stoke City,match_3753977_Watford_1-2_Stoke_City_event_data.csv
+3753980,2016-03-19,Everton,0,2,Arsenal,match_3753980_Everton_0-2_Arsenal_event_data.csv
+3753981,2016-01-12,Aston Villa,1,0,Crystal Palace,match_3753981_Aston_Villa_1-0_Crystal_Palace_event_data.csv
+3753982,2016-04-03,Leicester City,1,0,Southampton,match_3753982_Leicester_City_1-0_Southampton_event_data.csv
+3753986,2016-04-10,Liverpool,4,1,Stoke City,match_3753986_Liverpool_4-1_Stoke_City_event_data.csv
+3753988,2016-03-12,AFC Bournemouth,3,2,Swansea City,match_3753988_AFC_Bournemouth_3-2_Swansea_City_event_data.csv
+3753989,2016-05-11,Sunderland,3,0,Everton,match_3753989_Sunderland_3-0_Everton_event_data.csv
+3753990,2016-04-24,Sunderland,0,0,Arsenal,match_3753990_Sunderland_0-0_Arsenal_event_data.csv
+3753991,2016-03-02,Liverpool,3,0,Manchester City,match_3753991_Liverpool_3-0_Manchester_City_event_data.csv
+3753992,2016-05-08,Tottenham Hotspur,1,2,Southampton,match_3753992_Tottenham_Hotspur_1-2_Southampton_event_data.csv
+3753994,2016-05-15,Southampton,4,1,Crystal Palace,match_3753994_Southampton_4-1_Crystal_Palace_event_data.csv
+3753997,2016-02-02,West Ham United,2,0,Aston Villa,match_3753997_West_Ham_United_2-0_Aston_Villa_event_data.csv
+3753998,2015-12-28,West Ham United,2,1,Southampton,match_3753998_West_Ham_United_2-1_Southampton_event_data.csv
+3754002,2016-03-14,Leicester City,1,0,Newcastle United,match_3754002_Leicester_City_1-0_Newcastle_United_event_data.csv
+3754004,2016-01-16,AFC Bournemouth,3,0,Norwich City,match_3754004_AFC_Bournemouth_3-0_Norwich_City_event_data.csv
+3754005,2016-03-02,Stoke City,1,0,Newcastle United,match_3754005_Stoke_City_1-0_Newcastle_United_event_data.csv
+3754009,2016-04-17,Arsenal,1,1,Crystal Palace,match_3754009_Arsenal_1-1_Crystal_Palace_event_data.csv
+3754012,2016-02-27,Southampton,1,2,Chelsea,match_3754012_Southampton_1-2_Chelsea_event_data.csv
+3754016,2016-04-09,Southampton,3,1,Newcastle United,match_3754016_Southampton_3-1_Newcastle_United_event_data.csv
+3754018,2016-05-01,Swansea City,3,1,Liverpool,match_3754018_Swansea_City_3-1_Liverpool_event_data.csv
+3754019,2015-12-28,Manchester United,0,0,Chelsea,match_3754019_Manchester_United_0-0_Chelsea_event_data.csv
+3754021,2016-01-12,AFC Bournemouth,1,3,West Ham United,match_3754021_AFC_Bournemouth_1-3_West_Ham_United_event_data.csv
+3754022,2016-04-09,Crystal Palace,1,0,Norwich City,match_3754022_Crystal_Palace_1-0_Norwich_City_event_data.csv
+3754024,2016-04-16,Newcastle United,3,0,Swansea City,match_3754024_Newcastle_United_3-0_Swansea_City_event_data.csv
+3754026,2016-05-07,Crystal Palace,2,1,Stoke City,match_3754026_Crystal_Palace_2-1_Stoke_City_event_data.csv
+3754027,2016-01-16,Tottenham Hotspur,4,1,Sunderland,match_3754027_Tottenham_Hotspur_4-1_Sunderland_event_data.csv
+3754030,2016-04-09,Watford,1,1,Everton,match_3754030_Watford_1-1_Everton_event_data.csv
+3754031,2016-02-13,Sunderland,2,1,Manchester United,match_3754031_Sunderland_2-1_Manchester_United_event_data.csv
+3754032,2016-01-13,Stoke City,3,1,Norwich City,match_3754032_Stoke_City_3-1_Norwich_City_event_data.csv
+3754033,2016-05-07,Leicester City,3,1,Everton,match_3754033_Leicester_City_3-1_Everton_event_data.csv
+3754035,2016-04-09,Manchester City,2,1,West Bromwich Albion,match_3754035_Manchester_City_2-1_West_Bromwich_Albion_event_data.csv
+3754036,2016-01-02,Sunderland,3,1,Aston Villa,match_3754036_Sunderland_3-1_Aston_Villa_event_data.csv
+3754061,2016-03-05,Chelsea,1,1,Stoke City,match_3754061_Chelsea_1-1_Stoke_City_event_data.csv
+3754062,2016-01-13,Chelsea,2,2,West Bromwich Albion,match_3754062_Chelsea_2-2_West_Bromwich_Albion_event_data.csv
+3754063,2016-04-30,Watford,3,2,Aston Villa,match_3754063_Watford_3-2_Aston_Villa_event_data.csv
+3754069,2016-01-02,Arsenal,1,0,Newcastle United,match_3754069_Arsenal_1-0_Newcastle_United_event_data.csv
+3754070,2016-05-07,Aston Villa,0,0,Newcastle United,match_3754070_Aston_Villa_0-0_Newcastle_United_event_data.csv
+3754071,2016-01-13,Swansea City,2,4,Sunderland,match_3754071_Swansea_City_2-4_Sunderland_event_data.csv
+3754075,2016-04-02,Aston Villa,0,4,Chelsea,match_3754075_Aston_Villa_0-4_Chelsea_event_data.csv
+3754080,2016-02-06,Tottenham Hotspur,1,0,Watford,match_3754080_Tottenham_Hotspur_1-0_Watford_event_data.csv
+3754081,2016-03-06,West Bromwich Albion,1,0,Manchester United,match_3754081_West_Bromwich_Albion_1-0_Manchester_United_event_data.csv
+3754084,2016-01-23,West Bromwich Albion,0,0,Aston Villa,match_3754084_West_Bromwich_Albion_0-0_Aston_Villa_event_data.csv
+3754086,2016-04-20,West Ham United,3,1,Watford,match_3754086_West_Ham_United_3-1_Watford_event_data.csv
+3754087,2016-04-02,Liverpool,1,1,Tottenham Hotspur,match_3754087_Liverpool_1-1_Tottenham_Hotspur_event_data.csv
+3754088,2016-01-12,Newcastle United,3,3,Manchester United,match_3754088_Newcastle_United_3-3_Manchester_United_event_data.csv
+3754089,2016-02-02,Crystal Palace,1,2,AFC Bournemouth,match_3754089_Crystal_Palace_1-2_AFC_Bournemouth_event_data.csv
+3754092,2016-05-02,Chelsea,2,2,Tottenham Hotspur,match_3754092_Chelsea_2-2_Tottenham_Hotspur_event_data.csv
+3754094,2016-02-02,Manchester United,3,0,Stoke City,match_3754094_Manchester_United_3-0_Stoke_City_event_data.csv
+3754095,2016-02-02,Sunderland,0,1,Manchester City,match_3754095_Sunderland_0-1_Manchester_City_event_data.csv
+3754100,2016-03-20,Newcastle United,1,1,Sunderland,match_3754100_Newcastle_United_1-1_Sunderland_event_data.csv
+3754101,2016-01-02,Norwich City,1,0,Southampton,match_3754101_Norwich_City_1-0_Southampton_event_data.csv
+3754103,2016-02-03,Watford,0,0,Chelsea,match_3754103_Watford_0-0_Chelsea_event_data.csv
+3754108,2016-05-07,Sunderland,3,2,Chelsea,match_3754108_Sunderland_3-2_Chelsea_event_data.csv
+3754110,2016-01-23,West Ham United,2,2,Manchester City,match_3754110_West_Ham_United_2-2_Manchester_City_event_data.csv
+3754111,2016-01-24,Arsenal,0,1,Chelsea,match_3754111_Arsenal_0-1_Chelsea_event_data.csv
+3754114,2016-01-03,Crystal Palace,0,3,Chelsea,match_3754114_Crystal_Palace_0-3_Chelsea_event_data.csv
+3754116,2016-04-09,Swansea City,1,0,Chelsea,match_3754116_Swansea_City_1-0_Chelsea_event_data.csv
+3754118,2016-04-02,Arsenal,4,0,Watford,match_3754118_Arsenal_4-0_Watford_event_data.csv
+3754120,2016-02-06,Southampton,1,0,West Ham United,match_3754120_Southampton_1-0_West_Ham_United_event_data.csv
+3754121,2016-02-27,Watford,0,0,AFC Bournemouth,match_3754121_Watford_0-0_AFC_Bournemouth_event_data.csv
+3754122,2016-01-02,West Bromwich Albion,2,1,Stoke City,match_3754122_West_Bromwich_Albion_2-1_Stoke_City_event_data.csv
+3754123,2016-05-15,Everton,3,0,Norwich City,match_3754123_Everton_3-0_Norwich_City_event_data.csv
+3754124,2016-03-20,Manchester City,0,1,Manchester United,match_3754124_Manchester_City_0-1_Manchester_United_event_data.csv
+3754125,2016-01-16,Chelsea,3,3,Everton,match_3754125_Chelsea_3-3_Everton_event_data.csv
+3754127,2016-02-06,Stoke City,0,3,Everton,match_3754127_Stoke_City_0-3_Everton_event_data.csv
+3754132,2016-04-30,Stoke City,1,1,Sunderland,match_3754132_Stoke_City_1-1_Sunderland_event_data.csv
+3754134,2016-05-10,West Ham United,3,2,Manchester United,match_3754134_West_Ham_United_3-2_Manchester_United_event_data.csv
+3754137,2016-04-16,Everton,1,1,Southampton,match_3754137_Everton_1-1_Southampton_event_data.csv
+3754139,2016-02-13,Swansea City,0,1,Southampton,match_3754139_Swansea_City_0-1_Southampton_event_data.csv
+3754140,2016-01-03,Everton,1,1,Tottenham Hotspur,match_3754140_Everton_1-1_Tottenham_Hotspur_event_data.csv
+3754142,2016-01-13,Manchester City,0,0,Everton,match_3754142_Manchester_City_0-0_Everton_event_data.csv
+3754144,2016-04-02,AFC Bournemouth,0,4,Manchester City,match_3754144_AFC_Bournemouth_0-4_Manchester_City_event_data.csv
+3754147,2016-02-14,Manchester City,1,2,Tottenham Hotspur,match_3754147_Manchester_City_1-2_Tottenham_Hotspur_event_data.csv
+3754149,2016-05-15,Swansea City,1,1,Manchester City,match_3754149_Swansea_City_1-1_Manchester_City_event_data.csv
+3754151,2016-03-05,Swansea City,1,0,Norwich City,match_3754151_Swansea_City_1-0_Norwich_City_event_data.csv
+3754152,2016-04-10,Sunderland,0,2,Leicester City,match_3754152_Sunderland_0-2_Leicester_City_event_data.csv
+3754154,2016-04-23,Liverpool,2,2,Newcastle United,match_3754154_Liverpool_2-2_Newcastle_United_event_data.csv
+3754155,2016-04-16,West Bromwich Albion,0,1,Watford,match_3754155_West_Bromwich_Albion_0-1_Watford_event_data.csv
+3754158,2016-05-07,West Ham United,1,4,Swansea City,match_3754158_West_Ham_United_1-4_Swansea_City_event_data.csv
+3754159,2016-05-17,Manchester United,3,1,AFC Bournemouth,match_3754159_Manchester_United_3-1_AFC_Bournemouth_event_data.csv
+3754161,2016-01-18,Swansea City,1,0,Watford,match_3754161_Swansea_City_1-0_Watford_event_data.csv
+3754163,2016-01-24,Everton,1,2,Swansea City,match_3754163_Everton_1-2_Swansea_City_event_data.csv
+3754164,2016-03-05,Southampton,1,1,Sunderland,match_3754164_Southampton_1-1_Sunderland_event_data.csv
+3754165,2016-05-01,Manchester United,1,1,Leicester City,match_3754165_Manchester_United_1-1_Leicester_City_event_data.csv
+3754168,2016-01-16,Southampton,3,0,West Bromwich Albion,match_3754168_Southampton_3-0_West_Bromwich_Albion_event_data.csv
+3754170,2016-04-30,Newcastle United,1,0,Crystal Palace,match_3754170_Newcastle_United_1-0_Crystal_Palace_event_data.csv
+3754172,2016-04-16,Norwich City,0,3,Sunderland,match_3754172_Norwich_City_0-3_Sunderland_event_data.csv
+3754176,2016-04-02,West Ham United,2,2,Crystal Palace,match_3754176_West_Ham_United_2-2_Crystal_Palace_event_data.csv
+3754177,2016-03-05,Newcastle United,1,3,AFC Bournemouth,match_3754177_Newcastle_United_1-3_AFC_Bournemouth_event_data.csv
+3754179,2016-01-23,Crystal Palace,1,3,Tottenham Hotspur,match_3754179_Crystal_Palace_1-3_Tottenham_Hotspur_event_data.csv
+3754181,2016-03-19,Crystal Palace,0,1,Leicester City,match_3754181_Crystal_Palace_0-1_Leicester_City_event_data.csv
+3754183,2016-01-13,Southampton,2,0,Watford,match_3754183_Southampton_2-0_Watford_event_data.csv
+3754184,2016-04-30,Arsenal,1,0,Norwich City,match_3754184_Arsenal_1-0_Norwich_City_event_data.csv
+3754187,2016-04-18,Stoke City,0,4,Tottenham Hotspur,match_3754187_Stoke_City_0-4_Tottenham_Hotspur_event_data.csv
+3754191,2015-11-01,Southampton,2,0,AFC Bournemouth,match_3754191_Southampton_2-0_AFC_Bournemouth_event_data.csv
+3754192,2016-04-30,West Bromwich Albion,0,3,West Ham United,match_3754192_West_Bromwich_Albion_0-3_West_Ham_United_event_data.csv
+3754195,2015-12-28,West Bromwich Albion,1,0,Newcastle United,match_3754195_West_Bromwich_Albion_1-0_Newcastle_United_event_data.csv
+3754196,2016-03-12,Stoke City,1,2,Southampton,match_3754196_Stoke_City_1-2_Southampton_event_data.csv
+3754199,2016-05-15,Stoke City,2,1,West Ham United,match_3754199_Stoke_City_2-1_West_Ham_United_event_data.csv
+3754200,2016-01-23,Manchester United,0,1,Southampton,match_3754200_Manchester_United_0-1_Southampton_event_data.csv
+3754201,2016-02-02,Arsenal,0,0,Southampton,match_3754201_Arsenal_0-0_Southampton_event_data.csv
+3754202,2016-01-17,Stoke City,0,0,Arsenal,match_3754202_Stoke_City_0-0_Arsenal_event_data.csv
+3754206,2016-04-19,Newcastle United,1,1,Manchester City,match_3754206_Newcastle_United_1-1_Manchester_City_event_data.csv
+3754207,2016-05-11,Norwich City,4,2,Watford,match_3754207_Norwich_City_4-2_Watford_event_data.csv
+3754209,2016-04-10,Tottenham Hotspur,3,0,Manchester United,match_3754209_Tottenham_Hotspur_3-0_Manchester_United_event_data.csv
+3754210,2016-05-07,Norwich City,0,1,Manchester United,match_3754210_Norwich_City_0-1_Manchester_United_event_data.csv
+3754214,2016-02-14,Aston Villa,0,6,Liverpool,match_3754214_Aston_Villa_0-6_Liverpool_event_data.csv
+3754215,2015-12-05,West Bromwich Albion,1,1,Tottenham Hotspur,match_3754215_West_Bromwich_Albion_1-1_Tottenham_Hotspur_event_data.csv
+3754216,2016-04-17,AFC Bournemouth,1,2,Liverpool,match_3754216_AFC_Bournemouth_1-2_Liverpool_event_data.csv
+3754220,2016-03-06,Crystal Palace,1,2,Liverpool,match_3754220_Crystal_Palace_1-2_Liverpool_event_data.csv
+3754224,2016-03-19,Swansea City,1,0,Aston Villa,match_3754224_Swansea_City_1-0_Aston_Villa_event_data.csv
+3754225,2016-05-07,AFC Bournemouth,1,1,West Bromwich Albion,match_3754225_AFC_Bournemouth_1-1_West_Bromwich_Albion_event_data.csv
+3754227,2016-04-17,Leicester City,2,2,West Ham United,match_3754227_Leicester_City_2-2_West_Ham_United_event_data.csv
+3754228,2016-04-24,Leicester City,4,0,Swansea City,match_3754228_Leicester_City_4-0_Swansea_City_event_data.csv
+3754229,2016-05-15,Chelsea,1,1,Leicester City,match_3754229_Chelsea_1-1_Leicester_City_event_data.csv
+3754231,2016-03-01,Leicester City,2,2,West Bromwich Albion,match_3754231_Leicester_City_2-2_West_Bromwich_Albion_event_data.csv
+3754232,2016-03-02,Manchester United,1,0,Watford,match_3754232_Manchester_United_1-0_Watford_event_data.csv
+3754236,2016-02-27,West Bromwich Albion,3,2,Crystal Palace,match_3754236_West_Bromwich_Albion_3-2_Crystal_Palace_event_data.csv
+3754239,2016-02-28,Manchester United,3,2,Arsenal,match_3754239_Manchester_United_3-2_Arsenal_event_data.csv
+3754241,2016-04-09,West Ham United,3,3,Arsenal,match_3754241_West_Ham_United_3-3_Arsenal_event_data.csv
+3754242,2016-04-23,AFC Bournemouth,1,4,Chelsea,match_3754242_AFC_Bournemouth_1-4_Chelsea_event_data.csv
+3754243,2016-04-02,Norwich City,3,2,Newcastle United,match_3754243_Norwich_City_3-2_Newcastle_United_event_data.csv
+3754244,2016-02-13,Norwich City,2,2,West Ham United,match_3754244_Norwich_City_2-2_West_Ham_United_event_data.csv
+3754249,2016-03-05,Manchester City,4,0,Aston Villa,match_3754249_Manchester_City_4-0_Aston_Villa_event_data.csv
+3754250,2016-01-16,Aston Villa,1,1,Leicester City,match_3754250_Aston_Villa_1-1_Leicester_City_event_data.csv
+3754251,2016-01-02,West Ham United,2,0,Liverpool,match_3754251_West_Ham_United_2-0_Liverpool_event_data.csv
+3754252,2016-02-03,Everton,3,0,Newcastle United,match_3754252_Everton_3-0_Newcastle_United_event_data.csv
+3754253,2016-02-07,AFC Bournemouth,0,2,Arsenal,match_3754253_AFC_Bournemouth_0-2_Arsenal_event_data.csv
+3754260,2016-01-16,Manchester City,4,0,Crystal Palace,match_3754260_Manchester_City_4-0_Crystal_Palace_event_data.csv
+3754261,2016-02-14,Arsenal,2,1,Leicester City,match_3754261_Arsenal_2-1_Leicester_City_event_data.csv
+3754262,2016-04-09,Aston Villa,1,2,AFC Bournemouth,match_3754262_Aston_Villa_1-2_AFC_Bournemouth_event_data.csv
+3754264,2016-02-13,Chelsea,5,1,Newcastle United,match_3754264_Chelsea_5-1_Newcastle_United_event_data.csv
+3754295,2016-04-16,Manchester United,1,0,Aston Villa,match_3754295_Manchester_United_1-0_Aston_Villa_event_data.csv
+3754271,2016-01-23,Watford,2,1,Newcastle United,match_3754271_Watford_2-1_Newcastle_United_event_data.csv
+3754272,2016-04-02,Stoke City,2,2,Swansea City,match_3754272_Stoke_City_2-2_Swansea_City_event_data.csv
+3754274,2016-02-13,AFC Bournemouth,1,3,Stoke City,match_3754274_AFC_Bournemouth_1-3_Stoke_City_event_data.csv
+3754275,2016-02-02,Leicester City,2,0,Liverpool,match_3754275_Leicester_City_2-0_Liverpool_event_data.csv
+3754277,2016-03-05,Everton,2,3,West Ham United,match_3754277_Everton_2-3_West_Ham_United_event_data.csv
+3754280,2016-03-01,Norwich City,1,2,Chelsea,match_3754280_Norwich_City_1-2_Chelsea_event_data.csv
+3754281,2016-02-07,Chelsea,1,1,Manchester United,match_3754281_Chelsea_1-1_Manchester_United_event_data.csv
+3754282,2016-04-23,Aston Villa,2,4,Southampton,match_3754282_Aston_Villa_2-4_Southampton_event_data.csv
+3754284,2016-04-21,Arsenal,2,0,West Bromwich Albion,match_3754284_Arsenal_2-0_West_Bromwich_Albion_event_data.csv
+3754289,2016-03-05,Watford,0,1,Leicester City,match_3754289_Watford_0-1_Leicester_City_event_data.csv
+3754290,2016-02-06,Manchester City,1,3,Leicester City,match_3754290_Manchester_City_1-3_Leicester_City_event_data.csv
+3754292,2016-02-06,Newcastle United,1,0,West Bromwich Albion,match_3754292_Newcastle_United_1-0_West_Bromwich_Albion_event_data.csv
+3754294,2016-04-20,Liverpool,4,0,Everton,match_3754294_Liverpool_4-0_Everton_event_data.csv
+3754248,2015-12-26,AFC Bournemouth,0,0,Crystal Palace,match_3754248_AFC_Bournemouth_0-0_Crystal_Palace_event_data.csv
+3754299,2016-04-03,Manchester United,1,0,Everton,match_3754299_Manchester_United_1-0_Everton_event_data.csv
+3754303,2016-02-06,Swansea City,1,1,Crystal Palace,match_3754303_Swansea_City_1-1_Crystal_Palace_event_data.csv
+3754305,2016-01-13,Liverpool,3,3,Arsenal,match_3754305_Liverpool_3-3_Arsenal_event_data.csv
+3754306,2016-02-06,Aston Villa,2,0,Norwich City,match_3754306_Aston_Villa_2-0_Norwich_City_event_data.csv
+3754307,2016-04-23,Manchester City,4,0,Stoke City,match_3754307_Manchester_City_4-0_Stoke_City_event_data.csv
+3754308,2016-05-15,Watford,2,2,Sunderland,match_3754308_Watford_2-2_Sunderland_event_data.csv
+3754310,2016-04-20,Manchester United,2,0,Crystal Palace,match_3754310_Manchester_United_2-0_Crystal_Palace_event_data.csv
+3754313,2016-03-12,Norwich City,0,0,Manchester City,match_3754313_Norwich_City_0-0_Manchester_City_event_data.csv
+3754314,2016-05-08,Manchester City,2,2,Arsenal,match_3754314_Manchester_City_2-2_Arsenal_event_data.csv
+3754316,2016-02-06,Liverpool,2,2,Sunderland,match_3754316_Liverpool_2-2_Sunderland_event_data.csv
+3754317,2016-02-02,Norwich City,0,3,Tottenham Hotspur,match_3754317_Norwich_City_0-3_Tottenham_Hotspur_event_data.csv
+3754318,2016-03-05,Tottenham Hotspur,2,2,Arsenal,match_3754318_Tottenham_Hotspur_2-2_Arsenal_event_data.csv
+3754319,2016-01-02,Manchester United,2,1,Swansea City,match_3754319_Manchester_United_2-1_Swansea_City_event_data.csv
+3754320,2016-05-01,Southampton,4,2,Manchester City,match_3754320_Southampton_4-2_Manchester_City_event_data.csv
+3754321,2016-02-27,Stoke City,2,1,Aston Villa,match_3754321_Stoke_City_2-1_Aston_Villa_event_data.csv
+3754322,2016-04-16,Chelsea,0,3,Manchester City,match_3754322_Chelsea_0-3_Manchester_City_event_data.csv
+3754324,2016-02-28,Tottenham Hotspur,2,1,Swansea City,match_3754324_Tottenham_Hotspur_2-1_Swansea_City_event_data.csv
+3754326,2015-12-28,Crystal Palace,0,0,Swansea City,match_3754326_Crystal_Palace_0-0_Swansea_City_event_data.csv
+3754327,2016-03-01,Aston Villa,1,3,Everton,match_3754327_Aston_Villa_1-3_Everton_event_data.csv
+3754331,2016-02-27,West Ham United,1,0,Sunderland,match_3754331_West_Ham_United_1-0_Sunderland_event_data.csv
+3754332,2016-04-25,Tottenham Hotspur,1,1,West Bromwich Albion,match_3754332_Tottenham_Hotspur_1-1_West_Bromwich_Albion_event_data.csv
+3754333,2016-05-15,Newcastle United,5,1,Tottenham Hotspur,match_3754333_Newcastle_United_5-1_Tottenham_Hotspur_event_data.csv
+3754334,2016-03-01,AFC Bournemouth,2,0,Southampton,match_3754334_AFC_Bournemouth_2-0_Southampton_event_data.csv
+3754338,2016-01-16,Newcastle United,2,1,West Ham United,match_3754338_Newcastle_United_2-1_West_Ham_United_event_data.csv
+3754340,2016-02-02,West Bromwich Albion,1,1,Swansea City,match_3754340_West_Bromwich_Albion_1-1_Swansea_City_event_data.csv
+3754341,2016-01-23,Leicester City,3,0,Stoke City,match_3754341_Leicester_City_3-0_Stoke_City_event_data.csv
+3754342,2016-05-08,Liverpool,2,0,Watford,match_3754342_Liverpool_2-0_Watford_event_data.csv
+3754345,2016-01-17,Liverpool,0,1,Manchester United,match_3754345_Liverpool_0-1_Manchester_United_event_data.csv
+3754346,2016-01-02,Watford,1,2,Manchester City,match_3754346_Watford_1-2_Manchester_City_event_data.csv
+3754348,2016-01-23,Norwich City,4,5,Liverpool,match_3754348_Norwich_City_4-5_Liverpool_event_data.csv
+3754349,2016-03-02,West Ham United,1,0,Tottenham Hotspur,match_3754349_West_Ham_United_1-0_Tottenham_Hotspur_event_data.csv
+3754350,2016-02-13,Everton,0,1,West Bromwich Albion,match_3754350_Everton_0-1_West_Bromwich_Albion_event_data.csv
+3754258,2015-11-08,Aston Villa,0,0,Manchester City,match_3754258_Aston_Villa_0-0_Manchester_City_event_data.csv
+3754020,2015-08-17,Liverpool,1,0,AFC Bournemouth,match_3754020_Liverpool_1-0_AFC_Bournemouth_event_data.csv
+3754267,2015-08-15,Watford,0,0,West Bromwich Albion,match_3754267_Watford_0-0_West_Bromwich_Albion_event_data.csv
+3754141,2015-08-09,Arsenal,0,2,West Ham United,match_3754141_Arsenal_0-2_West_Ham_United_event_data.csv
+3754128,2015-08-08,AFC Bournemouth,0,1,Aston Villa,match_3754128_AFC_Bournemouth_0-1_Aston_Villa_event_data.csv
+3754078,2015-08-08,Chelsea,2,2,Swansea City,match_3754078_Chelsea_2-2_Swansea_City_event_data.csv

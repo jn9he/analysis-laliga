@@ -1,0 +1,25 @@
+Derived & Advanced Analytics Metrics,,,
+,,,
+Category,Column Name,Data Type,Description
+GK Coordinates,player.name.GK,Character,Name of defending goalkeeper facing shot.
+GK Coordinates,player.id.GK,Integer,ID of defending goalkeeper facing shot.
+GK Coordinates,location.x.GK,Numeric,X-coordinate position of goalkeeper during shot.
+GK Coordinates,location.y.GK,Numeric,Y-coordinate position of goalkeeper during shot.
+Geometry & Threat,DistToGoal,Numeric,Euclidean distance (in yards) from shot location to center of goal.
+Geometry & Threat,DistToKeeper,Numeric,Distance (in yards) between shooter and goalkeeper.
+Geometry & Threat,AngleToGoal,Numeric,Visible goal angle (in radians) available to shooter.
+Geometry & Threat,AngleToKeeper,Numeric,Subtended angle between shooter and goalkeeper post position.
+Geometry & Threat,AngleDeviation,Numeric,Deviational angle between shot line and optimal post center.
+Geometry & Threat,avevelocity,Numeric,Estimated average ball velocity (yards/sec) from trajectory.
+Geometry & Threat,DistSGK,Numeric,Shot distance relative to keeper depth position.
+Density & 360,density,Numeric,Count of defending players within a 5-yard radius of shooter.
+Density & 360,density.incone,Numeric,Defensive player count strictly inside shooting cone.
+Density & 360,distance.ToD1,Numeric,Distance (in yards) to nearest defending player (D1).
+Density & 360,distance.ToD2,Numeric,Distance (in yards) to second nearest defender (D2).
+Density & 360,distance.ToD1.360,Numeric,Exact 360-degree frame distance to closest defender.
+Density & 360,distance.ToD2.360,Numeric,Exact 360-degree frame distance to second closest defender.
+Density & 360,AttackersBehindBall,Integer,Count of attacking teammates behind ball level.
+Density & 360,DefendersBehindBall,Integer,Count of opposition defenders positioned behind ball line.
+Density & 360,DefendersInCone,Integer,Count of opposition defenders inside shot cone to goal.
+Density & 360,InCone.GK,Logical,Flag indicating whether keeper is positioned inside shot cone.
+Density & 360,DefArea,Numeric,Convex hull area (sq yards) covered by surrounding defenders.

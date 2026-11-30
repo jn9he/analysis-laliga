@@ -1,0 +1,10 @@
+,,,
+,StatsBomb Event & Match Data Schema,,
+,Complete reference documentation for events_cleaned and season_matches tables,,
+,,,
+,Dataset Summary,,
+Table Name,Total Columns,Primary Key,Description
+Match Metadata (season_matches),42,match_id,"Contains match-level information including scores, teams, managers, competition details, and venue."
+Event Core & Attribution (events_cleaned),38,id,"Core event logs including player attributions, timestamps, positions, coordinates, and possession details."
+Action Attributes (events_cleaned),77,id (foreign),"Action-specific attributes for passes, shots, carries, dribbles, duels, clearances, goalkeeping, and fouls."
+Derived & Advanced Metrics (events_cleaned),22,id (foreign),"Derived spatial geometry, Expected Goals (xG), goalkeeper coordinates, and 360-degree defender density metrics."

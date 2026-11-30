@@ -1,0 +1,42 @@
+Event Core & Attribution Schema,,,
+,,,
+Column Name,Data Type,Key Status,Description
+id,Character,Primary Key,Universally Unique Identifier (UUID) for each event instance.
+index,Integer,None,Chronological sequence index of event within match.
+period,Integer,None,"Match period (1 = 1st Half, 2 = 2nd Half, 3 = ET1, 4 = ET2, 5 = Penalties)."
+timestamp,Time,None,Match clock timestamp (HH:MM:SS.MMM).
+minute,Integer,None,Minute of match in which event occurred.
+second,Integer,None,Second of minute in which event occurred.
+milliseconds,Numeric,None,Millisecond detail of event occurrence.
+ElapsedTime,Numeric,None,Total cumulative seconds elapsed from match start.
+possession,Integer,None,Sequential possession chain number within match.
+possession_team.id,Integer,Foreign Key,Unique ID of team holding possession.
+possession_team.name,Character,None,Name of team holding possession.
+StartOfPossession,Numeric,None,Timestamp marking start of current possession sequence.
+TimeInPoss,Numeric,None,Duration elapsed since start of possession sequence.
+TimeToPossEnd,Numeric,None,Time remaining in current possession sequence.
+play_pattern.id,Integer,Foreign Key,ID describing how possession sequence originated.
+play_pattern.name,Character,None,"Origin pattern (Regular Play, From Corner, From Counter, etc.)."
+duration,Numeric,None,Time duration in seconds that specific action took.
+related_events,List / String,Foreign Key,Vector of UUIDs for linked events (e.g. Pass linked to Receipt).
+location,List / Vector,None,"Raw coordinate pair c(x, y) on standard 120x80 yard pitch."
+location.x,Numeric,None,X-coordinate on pitch (0 to 120 yards; 120 is opponent goal line).
+location.y,Numeric,None,Y-coordinate on pitch (0 to 80 yards; 80 is right touchline).
+under_pressure,Logical,None,Flag (TRUE/FALSE) indicating action occurred under pressure.
+counterpress,Logical,None,Flag (TRUE/FALSE) indicating action occurred within 5s of turnover.
+out,Logical,None,Flag indicating ball went out of bounds as result of action.
+off_camera,Logical,None,Flag indicating action happened off screen / uncaptured.
+type.id,Integer,Foreign Key,Numerical classification ID of event type.
+type.name,Character,None,"Event category (Pass, Shot, Dribble, Tackle, Interception, etc.)."
+team.id,Integer,Foreign Key,Unique ID of team performing event action.
+team.name,Character,None,Name of team performing event action.
+player.id,Integer,Foreign Key,Unique identifier for player performing action.
+player.name,Character,None,Full name of player performing action.
+position.id,Integer,Foreign Key,Unique ID of player's assigned tactical position.
+position.name,Character,None,"Name of position (Center Back, Central Midfield, Right Wing, etc.)."
+tactics.formation,Integer,None,"Tactical formation code (e.g. 433, 4231) set during tactical shift."
+tactics.lineup,List / DF,None,Lineup mapping nested object provided at match/tactical start.
+injury_stoppage.in_chain,Logical,None,Flag indicating play was stopped for injury during possession.
+match_id,Integer,Foreign Key,Unique ID linking event to match entry in season_matches.
+competition_id,Integer,Foreign Key,ID linking event to competition metadata.
+season_id,Integer,Foreign Key,ID linking event to season metadata.

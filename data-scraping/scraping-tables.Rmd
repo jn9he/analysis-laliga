@@ -1,0 +1,103 @@
+---
+title: "scraping-tables"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+library(rvest)
+library(dplyr)
+library(tibble)
+library(chromote)
+
+```
+
+
+```{r}
+
+url <- "https://support.hudl.com/s/article/event-data-glossary-team-metrics?language=en_US&topic=Statsbomb_Global_Football_Data_Glossary"
+
+# Start a headless Chrome instance
+b <- ChromoteSession$new()
+
+# Navigate to page
+b$Page$navigate(url)
+
+# Wait 5 seconds for JavaScript/data to render
+Sys.sleep(5)
+
+# Extract full rendered HTML DOM
+doc <- b$DOM$getDocument()
+html_content <- b$Runtime$evaluate("document.documentElement.outerHTML")$result$value
+
+# Parse HTML string with rvest
+page <- read_html(html_content)
+
+# Extract <table> inside <div>
+df_list <- page %>% html_elements("div table") %>% html_table(fill = TRUE)
+
+# Combine/Extract table
+if (length(df_list) > 0) {
+  team_metrics_df <- df_list[[1]]
+  print(head(team_metrics_df))
+  
+  # Export to CSV
+  write.csv(team_metrics_df, "hudl_team_metrics_glossary.csv", row.names = FALSE)
+} else {
+  message("Table not found. Verify if the target table resides within an <iframe> or Shadow DOM.")
+}
+
+# Close browser session
+b$close()
+
+```
+
+
+```{r}
+
+url2 <- "https://support.hudl.com/s/article/event-data-glossary-player-metrics?language=en_US&topic=Statsbomb_Global_Football_Data_Glossary"
+
+# Start a headless Chrome instance
+b <- ChromoteSession$new()
+
+# Navigate to page
+b$Page$navigate(url2)
+
+# Wait 5 seconds for JavaScript/data to render
+Sys.sleep(5)
+
+# Extract full rendered HTML DOM
+doc <- b$DOM$getDocument()
+html_content <- b$Runtime$evaluate("document.documentElement.outerHTML")$result$value
+
+# Parse HTML string with rvest
+page <- read_html(html_content)
+
+# Extract <table> inside <div>
+df_list <- page %>% html_elements("div table") %>% html_table(fill = TRUE)
+
+# Combine/Extract table
+if (length(df_list) > 0) {
+  team_metrics_df <- df_list[[1]]
+  print(head(team_metrics_df))
+  
+  # Export to CSV
+  write.csv(team_metrics_df, "hudl_player_metrics_glossary.csv", row.names = FALSE)
+} else {
+  message("Table not found. Verify if the target table resides within an <iframe> or Shadow DOM.")
+}
+
+# Close browser session
+b$close()
+
+
+```
+
+
+```{r}
+
+
+
+
+```

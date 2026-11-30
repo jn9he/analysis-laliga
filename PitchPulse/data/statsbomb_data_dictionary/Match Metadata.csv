@@ -1,0 +1,45 @@
+Match Metadata Schema (season_matches),,,
+,,,
+Column Name,Data Type,Primary/Foreign Key,Description
+match_id,Integer,Primary Key,Unique identifier for the match.
+match_date,Date,None,Date on which the match took place (YYYY-MM-DD).
+kick_off,Time,None,Match kick-off time (HH:MM:SS.FFF).
+home_score,Integer,None,Final score for the home team.
+away_score,Integer,None,Final score for the away team.
+match_status,Character,None,"Processing status of match event data (available, recollected)."
+match_status_360,Character,None,Availability status of StatsBomb 360 contextual frame data.
+last_updated,Timestamp,None,Date and time when match event data was last updated.
+last_updated_360,Timestamp,None,Date and time when 360 data was last updated.
+match_week,Integer,None,Round or week number of fixture within competition season.
+competition.competition_id,Integer,Foreign Key,Unique identifier for the competition.
+competition.country_name,Character,None,Country associated with the competition.
+competition.competition_name,Character,None,Name of league/tournament (e.g. La Liga).
+season.season_id,Integer,Foreign Key,Unique identifier for the season.
+season.season_name,Character,None,Year or label of season (e.g. 2020/2021).
+home_team.home_team_id,Integer,Foreign Key,Unique identifier for home team.
+home_team.home_team_name,Character,None,Full name of home team.
+home_team.home_team_gender,Character,None,"Gender category of home team (male, female)."
+home_team.home_team_group,Character,None,Group or stage identifier for home team.
+home_team.managers,List / String,None,Manager(s) in charge of home team for the match.
+home_team.country.id,Integer,Foreign Key,Country ID for home team's country of origin.
+home_team.country.name,Character,None,Name of home team's country of origin.
+away_team.away_team_id,Integer,Foreign Key,Unique identifier for away team.
+away_team.away_team_name,Character,None,Full name of away team.
+away_team.away_team_gender,Character,None,Gender category of away team.
+away_team.away_team_group,Character,None,Group or stage identifier for away team.
+away_team.managers,List / String,None,Manager(s) in charge of away team for the match.
+away_team.country.id,Integer,Foreign Key,Country ID for away team's country of origin.
+away_team.country.name,Character,None,Name of away team's country of origin.
+metadata.data_version,Character,None,Version specification of event collection system.
+metadata.shot_fidelity_version,Character,None,Level/version of shot details collected.
+metadata.xy_fidelity_version,Character,None,Accuracy and frequency level of spatial coordinates.
+competition_stage.id,Integer,Foreign Key,"Unique ID for competition phase (Regular Season, Knockout)."
+competition_stage.name,Character,None,Name of competition phase.
+stadium.id,Integer,Foreign Key,Unique ID of venue/stadium.
+stadium.name,Character,None,Name of stadium where match was played.
+stadium.country.id,Integer,Foreign Key,Country ID where stadium is located.
+stadium.country.name,Character,None,Country name where stadium is located.
+referee.id,Integer,Foreign Key,Unique identifier for match head referee.
+referee.name,Character,None,Full name of head referee.
+referee.country.id,Integer,Foreign Key,Country ID of referee's nationality.
+referee.country.name,Character,None,Name of referee's country.

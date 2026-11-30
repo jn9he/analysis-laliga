@@ -1,0 +1,6 @@
+rank,player,player_id,team,outside_box_goals,outside_box_shots,conversion_rate,minimum_eligible_shots,tie_break_note
+1,Yohan Cabaye,3277,Crystal Palace,0,50,0.000000,10,"36 eligible players tied at 0%; selected by more attempts, then player name"
+2,Jonjo Shelvey,3057,"Newcastle United, Swansea City",0,49,0.000000,10,"36 eligible players tied at 0%; selected by more attempts, then player name"
+3,Riyad Mahrez,3814,Leicester City,0,34,0.000000,10,"36 eligible players tied at 0%; selected by more attempts, then player name"
+4,Idrissa Gana Gueye,3436,Aston Villa,0,26,0.000000,10,"36 eligible players tied at 0%; selected by more attempts, then player name"
+5,Marc Albrighton,3307,Leicester City,0,26,0.000000,10,"36 eligible players tied at 0%; selected by more attempts, then player name"
