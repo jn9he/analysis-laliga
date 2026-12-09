@@ -1,0 +1,445 @@
+---
+title: "K-Means Clustering of La Liga 2015/16 Match Playing Styles"
+author: "Joachim Vogl"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    code_folding: show
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE,
+                      fig.width = 10, fig.height = 6)
+library(tidyverse)
+library(broom)
+library(patchwork)
+library(cluster)
+library(ggrepel)
+```
+
+# Overview
+
+Goal: cluster **every team-match of the 2015/16 La Liga season** (20 teams x 38
+matches = 760 team-match observations) into playing-style groups with K-means
+(ISLR ch. 12.7), then describe each cluster with **radar charts** whose z-scores
+are normalised onto a common 0-100 scale (in the spirit of the
+"Clustering playing styles of teams in the top 5 leagues" article).
+
+Workflow
+
+1. Load the season data (all teams, all matches).
+2. Select style metrics and standardise them (z-scores across the whole league).
+3. Choose K (elbow on `tot.withinss` + average silhouette), fit `kmeans()`.
+4. Inspect clusters with `tidy()`, `glance()`, `augment()` and a PCA projection.
+5. Build radar charts of cluster centroids, then **normalise the radar z-scores**
+   (z -> percentile with `pnorm()`, plus min-max rescaling) so every spoke is on 0-100.
+6. Team-level summaries: how often each team plays each style, team radar profiles,
+   and results by cluster.
+
+# 1. Data
+
+```{r data}
+# Files live in the project root (one level above SoccerData/)
+data_dir <- if (file.exists("laliga_1516_team_match_metrics.csv")) "." else ".."
+
+team_match <- read_csv(file.path(data_dir, "laliga_1516_team_match_metrics.csv"),
+                       show_col_types = FALSE)
+matches    <- read_csv(file.path(data_dir, "laliga_1516_matches_with_metrics.csv"),
+                       show_col_types = FALSE)
+pvals_long <- read_csv(file.path(data_dir, "laliga_1516_metric_pvalues_long.csv"),
+                       show_col_types = FALSE)
+
+cat("Team-match rows:", nrow(team_match),
+    "| teams:", n_distinct(team_match$team),
+    "| matches:", n_distinct(team_match$match_id), "\n")
+count(team_match, team)
+```
+
+## Style metrics used for clustering
+
+Pure outcome variables (goals, points, xPts) are **not** used as inputs, so the
+clusters describe *how* a team played, not whether it won. `np_xg` is dropped because
+it is almost identical to `xG`.
+
+```{r metrics}
+style_metrics <- tribble(
+  ~metric,              ~label,                    ~group,
+  "xG",                 "xG",                      "Attack",
+  "shots",              "Shots",                   "Attack",
+  "xg_per_shot",        "xG / shot",               "Attack",
+  "shot_distance",      "Shot distance",           "Attack",
+  "counter_shots",      "Counter shots",           "Attack",
+  "set_piece_xg",       "Set-piece xG",            "Attack",
+  "possession_pct",     "Possession %",            "Build-up",
+  "passing_pct",        "Pass completion %",       "Build-up",
+  "open_play_passes",   "Open-play passes",        "Build-up",
+  "forward_pct",        "Forward pass %",          "Build-up",
+  "directness",         "Directness",              "Build-up",
+  "deep_progressions",  "Deep progressions",       "Chance creation",
+  "deep_completions",   "Deep completions",        "Chance creation",
+  "passes_inside_box",  "Passes in box",           "Chance creation",
+  "crosses",            "Crosses",                 "Chance creation",
+  "box_crosses",        "Box crosses",             "Chance creation",
+  "corners",            "Corners",                 "Chance creation",
+  "xGA",                "xG against",              "Defence",
+  "line_height",        "Defensive line height",   "Defence",
+  "defensive_distance", "Defensive distance",      "Defence",
+  "ppda",               "PPDA",                    "Pressing",
+  "pressures",          "Pressures",               "Pressing",
+  "pressures_opp_half", "Pressures opp. half",     "Pressing",
+  "counter_pressures",  "Counter-pressures",       "Pressing",
+  "high_press_shots",   "High-press shots",        "Pressing",
+  "aggression",         "Aggression",              "Pressing"
+)
+
+# One match has 0 shots -> xg_per_shot / shot_distance / directness are NA.
+# Impute: xg_per_shot = 0, others = league median.
+X_raw <- team_match %>%
+  select(team, match_id, all_of(style_metrics$metric)) %>%
+  mutate(xg_per_shot = replace_na(xg_per_shot, 0),
+         across(all_of(style_metrics$metric), ~ replace_na(.x, median(.x, na.rm = TRUE))))
+
+# League-wide z-scores (mean 0, sd 1 over all 760 team-matches).
+# K-means is distance based, so un-scaled variables (e.g. passes ~ 400 vs xG ~ 1)
+# would dominate otherwise.
+X <- X_raw %>% select(all_of(style_metrics$metric)) %>% scale()
+dim(X)
+```
+
+# 2. Choosing K
+
+Following ISLR: fit K = 1..10 with `nstart = 25` and track the total within-cluster
+sum of squares. We also compute the average silhouette width (higher = better separated).
+
+```{r choose-k}
+set.seed(1234)
+multi_kmeans <- tibble(k = 1:10) %>%
+  mutate(
+    model        = map(k, ~ kmeans(X, centers = .x, nstart = 25, iter.max = 50)),
+    tot.withinss = map_dbl(model, ~ glance(.x)$tot.withinss),
+    silhouette   = map2_dbl(model, k, function(m, k) {
+      if (k == 1) return(NA_real_)
+      mean(silhouette(m$cluster, dist(X))[, "sil_width"])
+    })
+  )
+multi_kmeans %>% select(k, tot.withinss, silhouette)
+
+p_elbow <- ggplot(multi_kmeans, aes(k, tot.withinss)) +
+  geom_line() + geom_point(size = 2) +
+  scale_x_continuous(breaks = 1:10) +
+  labs(title = "Elbow plot", y = "Total within-cluster SS") + theme_bw()
+p_sil <- ggplot(filter(multi_kmeans, k > 1), aes(k, silhouette)) +
+  geom_line() + geom_point(size = 2) +
+  scale_x_continuous(breaks = 2:10) +
+  labs(title = "Average silhouette width", y = "Silhouette") + theme_bw()
+p_elbow | p_sil
+```
+
+## Comparing K = 2, 3, 4 (ISLR-style side-by-side)
+
+The data have 26 dimensions, so each solution is drawn on the first two principal
+components.
+
+```{r compare-k, fig.height = 4.5}
+pca <- prcomp(X)
+pc  <- as_tibble(pca$x[, 1:2])
+
+plot_k <- function(kk) {
+  m <- multi_kmeans %>% filter(k == kk) %>% pull(model) %>% pluck(1)
+  augment(m, data = pc) %>%
+    ggplot(aes(PC1, PC2, color = .cluster)) +
+    geom_point(alpha = .6, show.legend = FALSE) +
+    labs(title = paste("K =", kk)) + theme_bw()
+}
+plot_k(2) | plot_k(3) | plot_k(4)
+```
+
+## Final model
+
+The elbow flattens after roughly K = 4 and, as in the reference article, four styles
+give interpretable groups without over-splitting. Change `K_FINAL` to try another value.
+
+```{r final-model}
+K_FINAL <- 4
+set.seed(1234)
+km <- kmeans(X, centers = K_FINAL, nstart = 50, iter.max = 100)
+
+glance(km)
+tidy(km) %>% select(cluster, size, withinss)
+
+clustered <- augment(km, data = team_match) %>%
+  rename(cluster = .cluster)
+```
+
+# 3. Interpreting the clusters
+
+## Centroids (z-scores)
+
+```{r centroids, fig.height = 7}
+centroids_z <- tidy(km) %>%
+  select(cluster, all_of(style_metrics$metric)) %>%
+  pivot_longer(-cluster, names_to = "metric", values_to = "z") %>%
+  left_join(style_metrics, by = "metric")
+
+ggplot(centroids_z, aes(cluster, fct_inorder(label), fill = z)) +
+  geom_tile(color = "white") +
+  geom_text(aes(label = sprintf("%.2f", z)), size = 3) +
+  scale_fill_gradient2(low = "#2166ac", mid = "white", high = "#b2182b", midpoint = 0) +
+  facet_grid(fct_inorder(group) ~ ., scales = "free_y", space = "free_y") +
+  labs(title = "Cluster centroids (league z-scores)", x = "Cluster", y = NULL) +
+  theme_minimal()
+```
+
+## Automatic cluster names
+
+Each cluster is labelled from its strongest centroid features.
+
+```{r naming}
+cluster_names <- centroids_z %>%
+  group_by(cluster) %>%
+  summarise(
+    poss  = z[metric == "possession_pct"],
+    press = z[metric == "pressures_opp_half"],
+    dir   = z[metric == "directness"],
+    xga   = z[metric == "xGA"],
+    xg    = z[metric == "xG"],
+    top   = paste(label[order(-abs(z))][1:3],
+                  ifelse(z[order(-abs(z))][1:3] > 0, "+", "-"), collapse = ", ")
+  ) %>%
+  mutate(style = case_when(
+    poss > .6 & xg > .3            ~ "Dominant possession",
+    poss > 0  & press > 0          ~ "Proactive / high press",
+    poss < -.6 & xga > .3          ~ "Deep block, under siege",
+    poss < 0  & dir > 0            ~ "Direct / counter",
+    TRUE                           ~ "Balanced"
+  ),
+  style = make.unique(style, sep = " "),
+  cluster_label = paste0("C", cluster, ": ", style))
+cluster_names %>% select(cluster, cluster_label, top)
+
+clustered <- clustered %>%
+  left_join(select(cluster_names, cluster, cluster_label), by = "cluster")
+centroids_z <- centroids_z %>%
+  left_join(select(cluster_names, cluster, cluster_label), by = "cluster")
+```
+
+## PCA view of all 760 team-matches
+
+```{r pca-plot, fig.height = 6.5}
+pca_df <- bind_cols(clustered, as_tibble(pca$x[, 1:2]))
+loadings <- as_tibble(pca$rotation[, 1:2], rownames = "metric") %>%
+  left_join(style_metrics, by = "metric") %>%
+  mutate(PC1 = PC1 * 8, PC2 = PC2 * 8)
+
+ggplot(pca_df, aes(PC1, PC2)) +
+  geom_point(aes(color = cluster_label), alpha = .55) +
+  geom_segment(data = loadings, aes(x = 0, y = 0, xend = PC1, yend = PC2),
+               arrow = arrow(length = unit(.15, "cm")), color = "grey40") +
+  geom_text_repel(data = loadings, aes(label = label), size = 2.7, color = "grey20") +
+  labs(color = "Cluster",
+       title = "Team-match playing styles, La Liga 2015/16",
+       subtitle = sprintf("PC1 %.0f%%, PC2 %.0f%% of variance",
+                          100 * summary(pca)$importance[2, 1],
+                          100 * summary(pca)$importance[2, 2])) +
+  theme_bw()
+```
+
+# 4. Radar charts with normalised z-scores
+
+Raw centroid z-scores live on an open scale (about -2 to +2), which makes radar
+charts hard to read and lets one extreme metric squash the others. Two normalisations:
+
+* **Percentile normalisation:** `pnorm(z) * 100` maps each z-score to the percentile
+  of a standard normal (0 = 0th, 50 = league average, 100 = 100th). This is the main
+  radar scale.
+* **Min-max normalisation:** rescale each metric's centroid values to 0-100 across
+  clusters (shows the *relative* ranking of clusters on each spoke).
+
+PPDA and xG-against are "lower = more active / better", so they are **sign-flipped**
+before plotting so that further out always means more of the style trait
+(more pressing, fewer chances conceded).
+
+```{r radar-prep}
+reverse_metrics <- c("ppda", "xGA", "shot_distance")
+
+radar_df <- centroids_z %>%
+  mutate(z_dir = if_else(metric %in% reverse_metrics, -z, z),
+         label = if_else(metric %in% reverse_metrics, paste0(label, " (inv)"), label),
+         pct   = pnorm(z_dir) * 100) %>%
+  group_by(metric) %>%
+  mutate(minmax = 100 * (z_dir - min(z_dir)) / (max(z_dir) - min(z_dir))) %>%
+  ungroup() %>%
+  mutate(label = factor(label, levels = unique(label)))
+
+# Generic ggplot radar (no extra package needed): polar coords + closed polygon.
+coord_radar <- function(theta = "x", start = 0, direction = 1) {
+  ggproto("CordRadar", CoordPolar, theta = theta, r = "y",
+          start = start, direction = sign(direction),
+          is_linear = function(coord) TRUE)
+}
+
+radar_plot <- function(df, value, group, title = NULL, facet = TRUE, ncol = 2) {
+  df <- df %>% mutate(.v = {{ value }}, .g = {{ group }})
+  p <- ggplot(df, aes(label, .v, group = .g, color = .g, fill = .g)) +
+    geom_hline(yintercept = c(25, 50, 75), color = "grey85", linewidth = .3) +
+    geom_hline(yintercept = 50, color = "grey50", linetype = "dashed", linewidth = .3) +
+    geom_polygon(alpha = .25, linewidth = .8) +
+    geom_point(size = 1.2) +
+    coord_radar() +
+    scale_y_continuous(limits = c(0, 100), breaks = c(25, 50, 75)) +
+    labs(x = NULL, y = NULL, title = title) +
+    theme_minimal(base_size = 9) +
+    theme(axis.text.x = element_text(size = 7), legend.position = "none",
+          strip.text = element_text(face = "bold", size = 10))
+  if (facet) p + facet_wrap(~ .g, ncol = ncol) else p + theme(legend.position = "bottom")
+}
+```
+
+## Cluster radars — percentile-normalised z-scores
+
+Dashed ring = league average (50th percentile).
+
+```{r radar-pct, fig.width = 12, fig.height = 11}
+radar_plot(radar_df, pct, cluster_label,
+           title = "Cluster centroid profiles (z -> percentile, 0-100)")
+```
+
+## Cluster radars — overlaid
+
+```{r radar-overlay, fig.width = 9, fig.height = 9}
+radar_plot(radar_df, pct, cluster_label, facet = FALSE,
+           title = "All clusters overlaid (percentile scale)") +
+  theme(legend.position = "bottom", legend.title = element_blank())
+```
+
+## Cluster radars — min-max normalised
+
+```{r radar-minmax, fig.width = 12, fig.height = 11}
+radar_plot(radar_df, minmax, cluster_label,
+           title = "Cluster centroid profiles (min-max across clusters, 0-100)")
+```
+
+# 5. Team-level results (whole season, all 20 teams)
+
+## How often each team played each style
+
+```{r team-share, fig.height = 7}
+team_share <- clustered %>%
+  count(team, cluster_label) %>%
+  group_by(team) %>% mutate(share = n / sum(n)) %>% ungroup()
+
+team_order <- team_share %>%
+  filter(cluster_label == cluster_names$cluster_label[which.max(
+    filter(centroids_z, metric == "possession_pct")$z)]) %>%
+  arrange(share) %>% pull(team)
+team_share <- team_share %>% mutate(team = factor(team, levels = union(team_order, unique(team))))
+
+ggplot(team_share, aes(share, team, fill = cluster_label)) +
+  geom_col() +
+  scale_x_continuous(labels = scales::percent) +
+  labs(title = "Share of 2015/16 matches in each style cluster",
+       x = "Share of 38 matches", y = NULL, fill = "Cluster") +
+  theme_minimal() + theme(legend.position = "bottom") +
+  guides(fill = guide_legend(nrow = 2))
+
+team_share %>%
+  select(team, cluster_label, n) %>%
+  pivot_wider(names_from = cluster_label, values_from = n, values_fill = 0) %>%
+  arrange(team) %>% knitr::kable()
+```
+
+## Team radar profiles (season-average z, percentile-normalised)
+
+Each team's mean league z-score across its 38 matches, normalised with
+`pnorm()`. Because averaging shrinks z-scores toward 0, the team means are
+re-standardised across the 20 teams first, so the spokes use the full 0-100 range.
+
+```{r team-radar, fig.width = 14, fig.height = 16}
+team_z <- as_tibble(X) %>%
+  mutate(team = team_match$team) %>%
+  group_by(team) %>% summarise(across(everything(), mean)) %>%
+  mutate(across(-team, ~ as.numeric(scale(.x)))) %>%
+  pivot_longer(-team, names_to = "metric", values_to = "z") %>%
+  left_join(style_metrics, by = "metric") %>%
+  mutate(z_dir = if_else(metric %in% reverse_metrics, -z, z),
+         label = if_else(metric %in% reverse_metrics, paste0(label, " (inv)"), label),
+         label = factor(label, levels = levels(radar_df$label)),
+         pct   = pnorm(z_dir) * 100)
+
+radar_plot(team_z, pct, team, ncol = 4,
+           title = "Season style profile of every La Liga 2015/16 team (percentile vs. other teams)")
+```
+
+## Results by cluster
+
+```{r results-by-cluster}
+clustered %>%
+  group_by(cluster_label) %>%
+  summarise(matches = n(),
+            win_pct  = mean(result == "Win"),
+            draw_pct = mean(result == "Draw"),
+            loss_pct = mean(result == "Loss"),
+            pts_per_match = mean(points),
+            goals_for = mean(goals), goals_against = mean(goals_against),
+            .groups = "drop") %>%
+  mutate(across(ends_with("_pct"), ~ scales::percent(.x, accuracy = 1))) %>%
+  knitr::kable(digits = 2)
+
+chisq.test(table(clustered$cluster_label, clustered$result))
+```
+
+## Matchup matrix: which styles meet each other
+
+Each match has two team-rows; joining on `match_id` (from
+`laliga_1516_matches_with_metrics.csv`) shows the style pairing in every fixture.
+
+```{r matchups}
+home_away <- matches %>% select(match_id, home_team, away_team, home_score, away_score)
+
+pairing <- home_away %>%
+  left_join(select(clustered, match_id, team, home_style = cluster_label),
+            by = c("match_id", "home_team" = "team")) %>%
+  left_join(select(clustered, match_id, team, away_style = cluster_label),
+            by = c("match_id", "away_team" = "team"))
+
+pairing %>% count(home_style, away_style) %>%
+  ggplot(aes(away_style, home_style, fill = n)) +
+  geom_tile(color = "white") + geom_text(aes(label = n)) +
+  scale_fill_gradient(low = "white", high = "#2b8cbe") +
+  labs(title = "Style pairings in all 380 matches", x = "Away style", y = "Home style") +
+  theme_minimal() + theme(axis.text.x = element_text(angle = 20, hjust = 1))
+```
+
+## Significant deviations per cluster (from the p-value file)
+
+Using `laliga_1516_metric_pvalues_long.csv`: for each cluster, the share of
+team-matches where a metric was significantly different (empirical p < 0.05) from
+that team's other matches. High shares mean the cluster captures unusual games
+for those teams.
+
+```{r pvalues}
+sig_by_cluster <- pvals_long %>%
+  semi_join(style_metrics, by = "metric") %>%
+  left_join(select(clustered, team, match_id, cluster_label), by = c("team", "match_id")) %>%
+  filter(!is.na(cluster_label)) %>%
+  group_by(cluster_label, label) %>%
+  summarise(sig_share = mean(empirical_p < .05, na.rm = TRUE),
+            mean_z = mean(z, na.rm = TRUE), .groups = "drop")
+
+sig_by_cluster %>%
+  group_by(cluster_label) %>% slice_max(sig_share, n = 5) %>%
+  knitr::kable(digits = 2)
+```
+
+# 6. Export
+
+```{r export}
+out <- clustered %>%
+  select(team, match_id, match_date, match_week, opponent, venue,
+         goals, goals_against, result, points, cluster, cluster_label)
+write_csv(out, file.path(data_dir, "laliga_1516_match_clusters.csv"))
+write_csv(radar_df, file.path(data_dir, "laliga_1516_cluster_radar_normalized.csv"))
+head(out)
+```
