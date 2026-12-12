@@ -1,0 +1,103 @@
+StatsBomb event-data playstyle metrics
+
+Coordinate note: locations use a 120 x 80 pitch. Normalize x to the team's
+attacking direction before comparing progression or defensive-action height;
+use y to distinguish left, central and right channels. Calculate rates per 90
+or per possession when comparing teams with different playing time or event
+volume. StatsBomb's possession IDs and play-pattern labels support transparent
+event-data proxies, but provider-specific metric definitions may differ.
+
+Possession and build-up
+- Possession share and average possession duration: possession-team event time
+  and possession groups; use ElapsedTime, StartOfPossession, TimeInPoss or
+  TimeToPossEnd where populated.
+- Possession tempo: passes, carries or total on-ball actions per possession
+  and per possession-second.
+- Passes per possession and possession-ending shot rate: count Pass events by
+  possession; identify shots with type.name = Shot.
+- Directness: forward distance toward goal divided by total distance advanced
+  during possessions, especially possessions ending in a shot; use location
+  and pass.end_location / carry.end_location.
+- Vertical progression: completed passes and carries that advance the ball
+  toward goal, including entries into the final third or penalty area; use
+  event location and pass/carry end locations.
+- Carry reliance and dribble success: carries per possession, dribbles per
+  possession, and completed dribbles / dribble attempts; use type.name,
+  dribble.outcome.name and carry.end_location.
+- Long-pass rate and average pass length: pass.length, with a stated,
+  consistent threshold for "long."
+- Switching and penetration: pass.switch, pass.through_ball, and pass.cut_back
+  rates; report attempts and completion separately where pass outcomes allow.
+- Crossing style: pass.cross attempts, completion rate and crossing location;
+  separate crosses from wide areas and cutbacks.
+- Width and flank bias: distribution of pass, carry and cross locations across
+  left, central and right channels using location.y and end-location y.
+
+Chance creation and finishing
+- Non-penalty xG, xG per shot, shots, goals and goal difference: sum
+  shot.statsbomb_xg, excluding shot.type.name = Penalty for non-penalty
+  measures; use shot.outcome.name for goals.
+- Shot selection: average DistToGoal and AngleToGoal, plus shot-location
+  distribution; exclude penalties when comparing open-play shot profiles.
+- Chance quality/context: share of shots that are one-on-one, open-goal,
+  first-time or follow a dribble; use shot.one_on_one, shot.open_goal,
+  shot.first_time and shot.follows_dribble.
+- Defensive pressure on shots: compare xG and outcomes by under_pressure,
+  density, density.incone, DefendersInCone, DistToKeeper and angle fields.
+- Shot technique profile: shot.body_part.name, shot.technique.name and
+  shot.aerial_won; report the mix alongside outcomes or xG.
+- Chance creation: key passes, shot assists and goal assists from
+  pass.assisted_shot_id, pass.shot_assist and pass.goal_assist.
+
+Pressing and defending
+- Pressing intensity and height: pressures per opposition possession,
+  pressures in the opposition half, and average pressure location; use
+  type.name = Pressure, possession, location and team.
+- Counterpress activity: counterpressures and their share of all pressures;
+  use counterpress and pressure events, with a consistent turnover window.
+- Pressure/counterpress regain rate: share of pressure actions followed by a
+  regain in the next five seconds; compare event timestamps and the next
+  possession_team rather than counting pressures alone.
+- High-regain rate: ball recoveries in the opposition half and recoveries
+  flagged ball_recovery.offensive; use location and recovery outcome fields.
+- Defensive line height: average location.x of pressures, tackles,
+  interceptions and blocks while defending, normalized to the opponent's goal.
+- Defensive action and duel profile: tackles, interceptions, blocks,
+  clearances, aerial wins and duel outcomes per opposition possession; use
+  event type plus interception.outcome.name, clearance.aerial_won,
+  duel.outcome.name and 50_50.outcome.name.
+- PPDA-style proxy: opposition completed passes in a defined attacking zone
+  divided by defensive actions in that zone; publish the zone and included
+  action types because PPDA definitions vary.
+
+Transitions and set pieces
+- Counter-attacking shots and xG: shots and xG in possessions labeled by
+  play_pattern.name as a counter; report the possession-label coverage.
+- Fast-transition shot rate: possessions with a shot within a stated number
+  of seconds after a regain; use ElapsedTime, possession and defensive-action
+  events. This is a reproducible proxy, not necessarily a provider-equivalent
+  counter-attack metric.
+- High-press shots: shots following a defensive action in the opposition half
+  and a regain within a stated time window; use location, timestamps,
+  possession_team and counterpress where available.
+- Set-piece volume and threat: corners, free kicks and throw-ins, plus shots,
+  goals and xG by play_pattern.name and pass.type.name / shot.type.name.
+- Set-piece delivery style: cross, cutback, pass height and pass end location
+  for set-piece possessions; compare resulting shots and xG.
+
+Goalkeeper distribution
+- Goalkeeper pass length, long-pass rate and completion: filter pass events
+  by the goalkeeper's player/position and use pass.length and pass.outcome.
+- Sweeper and claim profile: goalkeeper event types, outcomes and
+  goalkeeper.end_location; report actions per opponent possession and location.
+
+Extraction
+- Run extract_sevilla_2015_16_metrics.py to create one row per Sevilla match
+  in sevilla_2015_16_metrics.csv.
+- Run extract_atletico_2015_16_metrics.py to create the same metrics for
+  Atlético Madrid in atletico_madrid_2015_16_metrics.csv.
+- Run extract_villarreal_2015_16_metrics.py to create the same metrics for
+  Villarreal in villarreal_2015_16_metrics.csv.
+- Blank CSV cells mean the required event field is absent or the metric is not
+  calculated reliably; they do not mean zero. The script omits exact possession
+  duration and high-press-shot metrics that require event-time sequencing.

@@ -1,0 +1,10 @@
+network_metric,winning_match_metric,season_average
+Mean passes sent per player,12.818182,19.311005
+Mean eigenvector centrality,0.264073,0.270508
+Mean directed closeness,0.673347,0.730102
+Mean weighted betweenness centrality,0.092424,0.098124
+Mean undirected clustering coefficient,0.710173,0.794004
+Undirected triangle count,63,84.657895
+Wiener index,72,68.131579
+Fiedler value (algebraic connectivity),1.881588,4.255911
+Directed global efficiency,1.914376,2.702734

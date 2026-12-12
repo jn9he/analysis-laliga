@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120">
+<rect width="1400" height="1120" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#202124}.muted{fill:#62676d}.grid{fill:none;stroke:#c8cdd2;stroke-width:1}.axis{stroke:#aab0b6;stroke-width:1}</style>
+<text x="700.0" y="42" text-anchor="middle" font-size="24" font-weight="bold">Sevilla: Season Averages for the Same Metrics</text>
+<text x="700.0" y="72" text-anchor="middle" font-size="14" class="muted">Mean across available 2015/16 match values, including the Real Madrid win; see CSV for per-metric n</text>
+<polygon class="grid" points="700.0,490.0 735.3,501.5 757.1,531.5 757.1,568.5 735.3,598.5 700.0,610.0 664.7,598.5 642.9,568.5 642.9,531.5 664.7,501.5"/>
+<text x="706" y="486.0" font-size="10" class="muted">20</text>
+<polygon class="grid" points="700.0,430.0 770.5,452.9 814.1,512.9 814.1,587.1 770.5,647.1 700.0,670.0 629.5,647.1 585.9,587.1 585.9,512.9 629.5,452.9"/>
+<text x="706" y="426.0" font-size="10" class="muted">40</text>
+<polygon class="grid" points="700.0,370.0 805.8,404.4 871.2,494.4 871.2,605.6 805.8,695.6 700.0,730.0 594.2,695.6 528.8,605.6 528.8,494.4 594.2,404.4"/>
+<text x="706" y="366.0" font-size="10" class="muted">60</text>
+<polygon class="grid" points="700.0,310.0 841.1,355.8 928.3,475.8 928.3,624.2 841.1,744.2 700.0,790.0 558.9,744.2 471.7,624.2 471.7,475.8 558.9,355.8"/>
+<text x="706" y="306.0" font-size="10" class="muted">80</text>
+<polygon class="grid" points="700.0,250.0 876.3,307.3 985.3,457.3 985.3,642.7 876.3,792.7 700.0,850.0 523.7,792.7 414.7,642.7 414.7,457.3 523.7,307.3"/>
+<text x="706" y="246.0" font-size="10" class="muted">100</text>
+<line class="axis" x1="700" y1="550" x2="700.0" y2="250.0"/>
+<line class="axis" x1="700" y1="550" x2="876.3" y2="307.3"/>
+<line class="axis" x1="700" y1="550" x2="985.3" y2="457.3"/>
+<line class="axis" x1="700" y1="550" x2="985.3" y2="642.7"/>
+<line class="axis" x1="700" y1="550" x2="876.3" y2="792.7"/>
+<line class="axis" x1="700" y1="550" x2="700.0" y2="850.0"/>
+<line class="axis" x1="700" y1="550" x2="523.7" y2="792.7"/>
+<line class="axis" x1="700" y1="550" x2="414.7" y2="642.7"/>
+<line class="axis" x1="700" y1="550" x2="414.7" y2="457.3"/>
+<line class="axis" x1="700" y1="550" x2="523.7" y2="307.3"/>
+<polygon points="700.0,415.6 783.3,435.4 808.2,514.8 838.1,594.9 786.0,668.4 700.0,748.9 628.9,647.8 554.9,597.1 581.4,511.5 645.6,475.2" fill="#2874a6" fill-opacity="0.22" stroke="#2874a6" stroke-width="3"/>
+<circle cx="700.0" cy="415.6" r="5" fill="#2874a6"/>
+<circle cx="783.3" cy="435.4" r="5" fill="#2874a6"/>
+<circle cx="808.2" cy="514.8" r="5" fill="#2874a6"/>
+<circle cx="838.1" cy="594.9" r="5" fill="#2874a6"/>
+<circle cx="786.0" cy="668.4" r="5" fill="#2874a6"/>
+<circle cx="700.0" cy="748.9" r="5" fill="#2874a6"/>
+<circle cx="628.9" cy="647.8" r="5" fill="#2874a6"/>
+<circle cx="554.9" cy="597.1" r="5" fill="#2874a6"/>
+<circle cx="581.4" cy="511.5" r="5" fill="#2874a6"/>
+<circle cx="645.6" cy="475.2" r="5" fill="#2874a6"/>
+<text x="700.0" y="170.0" text-anchor="middle" font-size="14" font-weight="bold">Actions per possession</text>
+<text x="923.4" y="242.6" text-anchor="start" font-size="14" font-weight="bold">Carries per possession</text>
+<text x="1061.4" y="432.6" text-anchor="start" font-size="14" font-weight="bold">Goal assists</text>
+<text x="1061.4" y="667.4" text-anchor="start" font-size="14" font-weight="bold">Goalkeeper actions</text>
+<text x="923.4" y="857.4" text-anchor="start" font-size="14" font-weight="bold">Open-play shots against</text>
+<text x="700.0" y="930.0" text-anchor="middle" font-size="14" font-weight="bold">Pass completion (%)</text>
+<text x="476.6" y="857.4" text-anchor="end" font-size="14" font-weight="bold">Passes against</text>
+<text x="338.6" y="667.4" text-anchor="end" font-size="14" font-weight="bold">Shots against</text>
+<text x="338.6" y="432.6" text-anchor="end" font-size="14" font-weight="bold">Successful dribbles</text>
+<text x="476.6" y="242.6" text-anchor="end" font-size="14" font-weight="bold">Pass switches</text>
+<text x="700" y="1080" text-anchor="middle" font-size="13" class="muted">Each axis is scaled 0-100 using that metric's available season min and max; raw values and per-metric sample sizes are in the CSV.</text>
+</svg>

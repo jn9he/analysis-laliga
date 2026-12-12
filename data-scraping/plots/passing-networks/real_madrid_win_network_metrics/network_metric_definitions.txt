@@ -1,0 +1,18 @@
+Network metrics: Real Madrid wins vs. season averages (2015/16)
+
+Each season average is the arithmetic mean of the per-match team-level metric across all 38 matches, including the Real Madrid win.
+Passing networks are limited to each match's first substitution; cutoff minutes vary by fixture. The comparison therefore summarizes the existing pre-first-substitution network data, not full-match passing.
+
+Metric definitions and mapping to network-metrics2.txt:
+- Cohesion: directed global efficiency and mean directed closeness.
+- Triangulation: undirected triangle count and mean local clustering coefficient.
+- Resistance: Fiedler algebraic connectivity as a topology-based resilience proxy; this is not electrical resistance.
+- Degree: mean successful passes sent per player (weighted out-degree), matching the file's 'number of passes made' description.
+- Eigenvector centrality: directed, pass-weighted, incoming centrality; node values are L2-normalized before taking the team mean.
+- Closeness: directed, unweighted shortest-path hops, with the Wasserman-Faust disconnected-graph correction.
+- Betweenness: normalized directed Brandes centrality using edge distance 1 / pass_count.
+- Clustering coefficient: local coefficient on a simple undirected projection; reciprocal passes form one neighbor link.
+- Wiener index: sum of unweighted shortest-path hop distances over unordered pairs in the undirected projection.
+- Fiedler value: second-smallest eigenvalue of the unweighted combinatorial Laplacian of the undirected projection.
+
+See team_match_network_metrics.csv for the per-match metric values used to compute the season means. Summary values are not causal estimates.

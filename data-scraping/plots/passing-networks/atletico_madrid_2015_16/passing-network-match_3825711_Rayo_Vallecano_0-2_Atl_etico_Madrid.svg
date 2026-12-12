@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="560" viewBox="0 0 1360 560">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 z" fill="#52675b"/></marker></defs>
+<rect width="100%" height="100%" fill="#f7f8f4"/>
+<text x="36.00" y="42.00" font-size="14" font-weight="bold" fill="#52675b">PASS NETWORK  /  LA LIGA 2015-16</text>
+<text x="36.00" y="78.00" font-size="25" font-weight="bold" fill="#17251d">3825711 Rayo Vallecano 0-2 Atl etico Madrid</text>
+<text x="36.00" y="108.00" font-size="16" fill="#52675b">First substitution at 58' — events before the substitution</text>
+<text x="36.00" y="153.00" font-size="21" font-weight="bold" fill="#17251d">Rayo Vallecano | 286 successful passes</text>
+<rect x="36.00" y="175.00" width="640.00" height="426.67" fill="#e8efe8" stroke="#52675b" stroke-width="2"/>
+<line x1="356.00" y1="175.00" x2="356.00" y2="601.67" stroke="#52675b" stroke-width="1.5"/>
+<circle cx="356.00" cy="388.33" r="48.80" fill="none" stroke="#52675b" stroke-width="1.5"/>
+<circle cx="356.00" cy="388.33" r="3" fill="#52675b"/>
+<rect x="36.00" y="271.00" width="88.00" height="234.67" fill="none" stroke="#52675b" stroke-width="1.5"/>
+<rect x="588.00" y="271.00" width="88.00" height="234.67" fill="none" stroke="#52675b" stroke-width="1.5"/>
+<rect x="36.00" y="335.00" width="29.33" height="106.67" fill="none" stroke="#52675b" stroke-width="1.5"/>
+<rect x="646.67" y="335.00" width="29.33" height="106.67" fill="none" stroke="#52675b" stroke-width="1.5"/>
+<line x1="369.70" y1="540.87" x2="405.67" y2="222.10" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="405.67" y1="222.10" x2="326.58" y2="406.16" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="259.51" y1="538.78" x2="439.39" y2="384.62" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="100.70" y1="384.89" x2="294.58" y2="229.12" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="259.51" y1="538.78" x2="294.58" y2="229.12" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="369.70" y1="540.87" x2="294.58" y2="229.12" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="294.58" y1="229.12" x2="326.58" y2="406.16" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="348.85" y1="370.46" x2="294.58" y2="229.12" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="369.70" y1="540.87" x2="245.49" y2="372.07" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="245.49" y1="372.07" x2="439.39" y2="384.62" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="294.58" y1="229.12" x2="439.39" y2="384.62" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="326.58" y1="406.16" x2="366.75" y2="482.64" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="366.75" y1="482.64" x2="294.58" y2="229.12" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="366.75" y1="482.64" x2="100.70" y2="384.89" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="439.39" y1="384.62" x2="326.58" y2="406.16" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="439.39" y1="384.62" x2="245.49" y2="372.07" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="439.39" y1="384.62" x2="401.54" y2="380.53" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="294.58" y1="229.12" x2="366.75" y2="482.64" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="294.58" y1="229.12" x2="100.70" y2="384.89" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="100.70" y1="384.89" x2="405.67" y2="222.10" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="401.54" y1="380.53" x2="326.58" y2="406.16" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="326.58" y1="406.16" x2="369.70" y2="540.87" stroke="#c62828" stroke-width="1.07" stroke-opacity="0.33" marker-end="url(#arrow)"/>
+<line x1="259.51" y1="538.78" x2="401.54" y2="380.53" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="245.49" y1="372.07" x2="100.70" y2="384.89" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="326.58" y1="406.16" x2="405.67" y2="222.10" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="100.70" y1="384.89" x2="366.75" y2="482.64" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="259.51" y1="538.78" x2="326.58" y2="406.16" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="326.58" y1="406.16" x2="439.39" y2="384.62" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="245.49" y1="372.07" x2="326.58" y2="406.16" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="366.75" y1="482.64" x2="326.58" y2="406.16" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="100.70" y1="384.89" x2="369.70" y2="540.87" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="348.85" y1="370.46" x2="326.58" y2="406.16" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="100.70" y1="384.89" x2="348.85" y2="370.46" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="348.85" y1="370.46" x2="100.70" y2="384.89" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="405.67" y1="222.10" x2="366.75" y2="482.64" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="259.51" y1="538.78" x2="100.70" y2="384.89" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="366.75" y1="482.64" x2="245.49" y2="372.07" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="401.54" y1="380.53" x2="369.70" y2="540.87" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="348.85" y1="370.46" x2="259.51" y2="538.78" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="326.58" y1="406.16" x2="348.85" y2="370.46" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="326.58" y1="406.16" x2="401.54" y2="380.53" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="401.54" y1="380.53" x2="366.75" y2="482.64" stroke="#c62828" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="439.39" y1="384.62" x2="405.67" y2="222.10" stroke="#c62828" stroke-width="1.60" stroke-opacity="0.42" marker-end="url(#arrow)"/>
+<line x1="439.39" y1="384.62" x2="369.70" y2="540.87" stroke="#c62828" stroke-width="1.60" stroke-opacity="0.42" marker-end="url(#arrow)"/>
+<line x1="326.58" y1="406.16" x2="294.58" y2="229.12" stroke="#c62828" stroke-width="1.60" stroke-opacity="0.42" marker-end="url(#arrow)"/>
+<line x1="348.85" y1="370.46" x2="439.39" y2="384.62" stroke="#c62828" stroke-width="1.60" stroke-opacity="0.42" marker-end="url(#arrow)"/>
+<line x1="100.70" y1="384.89" x2="245.49" y2="372.07" stroke="#c62828" stroke-width="1.60" stroke-opacity="0.42" marker-end="url(#arrow)"/>
+<line x1="245.49" y1="372.07" x2="369.70" y2="540.87" stroke="#c62828" stroke-width="1.60" stroke-opacity="0.42" marker-end="url(#arrow)"/>
+<line x1="348.85" y1="370.46" x2="245.49" y2="372.07" stroke="#c62828" stroke-width="1.60" stroke-opacity="0.42" marker-end="url(#arrow)"/>
+<line x1="366.75" y1="482.64" x2="348.85" y2="370.46" stroke="#c62828" stroke-width="1.60" stroke-opacity="0.42" marker-end="url(#arrow)"/>
+<line x1="100.70" y1="384.89" x2="401.54" y2="380.53" stroke="#c62828" stroke-width="1.60" stroke-opacity="0.42" marker-end="url(#arrow)"/>
+<line x1="294.58" y1="229.12" x2="401.54" y2="380.53" stroke="#c62828" stroke-width="1.60" stroke-opacity="0.42" marker-end="url(#arrow)"/>
+<line x1="401.54" y1="380.53" x2="439.39" y2="384.62" stroke="#c62828" stroke-width="1.60" stroke-opacity="0.42" marker-end="url(#arrow)"/>
+<line x1="326.58" y1="406.16" x2="245.49" y2="372.07" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="401.54" y1="380.53" x2="348.85" y2="370.46" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="100.70" y1="384.89" x2="259.51" y2="538.78" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="405.67" y1="222.10" x2="294.58" y2="229.12" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="405.67" y1="222.10" x2="439.39" y2="384.62" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="369.70" y1="540.87" x2="401.54" y2="380.53" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="326.58" y1="406.16" x2="259.51" y2="538.78" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="369.70" y1="540.87" x2="326.58" y2="406.16" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="259.51" y1="538.78" x2="366.75" y2="482.64" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="245.49" y1="372.07" x2="348.85" y2="370.46" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="369.70" y1="540.87" x2="439.39" y2="384.62" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="259.51" y1="538.78" x2="348.85" y2="370.46" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="366.75" y1="482.64" x2="405.67" y2="222.10" stroke="#c62828" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="294.58" y1="229.12" x2="405.67" y2="222.10" stroke="#c62828" stroke-width="2.13" stroke-opacity="0.51" marker-end="url(#arrow)"/>
+<line x1="405.67" y1="222.10" x2="348.85" y2="370.46" stroke="#c62828" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="245.49" y1="372.07" x2="401.54" y2="380.53" stroke="#c62828" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="294.58" y1="229.12" x2="348.85" y2="370.46" stroke="#c62828" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="259.51" y1="538.78" x2="245.49" y2="372.07" stroke="#c62828" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="245.49" y1="372.07" x2="294.58" y2="229.12" stroke="#c62828" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="348.85" y1="370.46" x2="369.70" y2="540.87" stroke="#c62828" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="369.70" y1="540.87" x2="259.51" y2="538.78" stroke="#c62828" stroke-width="2.67" stroke-opacity="0.60" marker-end="url(#arrow)"/>
+<line x1="245.49" y1="372.07" x2="259.51" y2="538.78" stroke="#c62828" stroke-width="2.67" stroke-opacity="0.60" marker-end="url(#arrow)"/>
+<line x1="369.70" y1="540.87" x2="348.85" y2="370.46" stroke="#c62828" stroke-width="2.67" stroke-opacity="0.60" marker-end="url(#arrow)"/>
+<line x1="348.85" y1="370.46" x2="366.75" y2="482.64" stroke="#c62828" stroke-width="2.67" stroke-opacity="0.60" marker-end="url(#arrow)"/>
+<line x1="245.49" y1="372.07" x2="366.75" y2="482.64" stroke="#c62828" stroke-width="2.67" stroke-opacity="0.60" marker-end="url(#arrow)"/>
+<line x1="366.75" y1="482.64" x2="259.51" y2="538.78" stroke="#c62828" stroke-width="2.93" stroke-opacity="0.65" marker-end="url(#arrow)"/>
+<line x1="259.51" y1="538.78" x2="369.70" y2="540.87" stroke="#c62828" stroke-width="3.47" stroke-opacity="0.74" marker-end="url(#arrow)"/>
+<line x1="366.75" y1="482.64" x2="369.70" y2="540.87" stroke="#c62828" stroke-width="3.47" stroke-opacity="0.74" marker-end="url(#arrow)"/>
+<line x1="348.85" y1="370.46" x2="405.67" y2="222.10" stroke="#c62828" stroke-width="3.73" stroke-opacity="0.78" marker-end="url(#arrow)"/>
+<line x1="294.58" y1="229.12" x2="245.49" y2="372.07" stroke="#c62828" stroke-width="4.00" stroke-opacity="0.83" marker-end="url(#arrow)"/>
+<line x1="369.70" y1="540.87" x2="366.75" y2="482.64" stroke="#c62828" stroke-width="4.00" stroke-opacity="0.83" marker-end="url(#arrow)"/>
+<circle cx="405.67" cy="222.10" r="9.76" fill="#c62828" stroke="white" stroke-width="2"/>
+<text x="405.67" y="208.35" text-anchor="middle" font-size="12" fill="#17251d">Bangoura</text>
+<circle cx="348.85" cy="370.46" r="10.90" fill="#c62828" stroke="white" stroke-width="2"/>
+<text x="348.85" y="355.55" text-anchor="middle" font-size="12" fill="#17251d">Ruiz</text>
+<circle cx="366.75" cy="482.64" r="10.70" fill="#c62828" stroke="white" stroke-width="2"/>
+<text x="366.75" y="467.94" text-anchor="middle" font-size="12" fill="#17251d">Gayoso</text>
+<circle cx="259.51" cy="538.78" r="10.53" fill="#c62828" stroke="white" stroke-width="2"/>
+<text x="259.51" y="524.25" text-anchor="middle" font-size="12" fill="#17251d">Ramírez</text>
+<circle cx="401.54" cy="380.53" r="9.25" fill="#c62828" stroke="white" stroke-width="2"/>
+<text x="401.54" y="367.28" text-anchor="middle" font-size="12" fill="#17251d">Gonçalves</text>
+<circle cx="326.58" cy="406.16" r="9.44" fill="#c62828" stroke="white" stroke-width="2"/>
+<text x="326.58" y="392.72" text-anchor="middle" font-size="12" fill="#17251d">Ríos</text>
+<circle cx="245.49" cy="372.07" r="10.74" fill="#c62828" stroke="white" stroke-width="2"/>
+<text x="245.49" y="357.33" text-anchor="middle" font-size="12" fill="#17251d">Castro</text>
+<circle cx="294.58" cy="229.12" r="9.92" fill="#c62828" stroke="white" stroke-width="2"/>
+<text x="294.58" y="215.20" text-anchor="middle" font-size="12" fill="#17251d">Ruiz</text>
+<circle cx="100.70" cy="384.89" r="8.89" fill="#c62828" stroke="white" stroke-width="2"/>
+<text x="100.70" y="372.00" text-anchor="middle" font-size="12" fill="#17251d">Oterino</text>
+<circle cx="369.70" cy="540.87" r="11.00" fill="#c62828" stroke="white" stroke-width="2"/>
+<text x="369.70" y="525.87" text-anchor="middle" font-size="12" fill="#17251d">Domínguez</text>
+<circle cx="439.39" cy="384.62" r="9.00" fill="#c62828" stroke="white" stroke-width="2"/>
+<text x="439.39" y="371.62" text-anchor="middle" font-size="12" fill="#17251d">Rodríguez</text>
+<text x="712.00" y="153.00" font-size="21" font-weight="bold" fill="#17251d">Atlético Madrid | 148 successful passes</text>
+<rect x="712.00" y="175.00" width="640.00" height="426.67" fill="#e8efe8" stroke="#52675b" stroke-width="2"/>
+<line x1="1032.00" y1="175.00" x2="1032.00" y2="601.67" stroke="#52675b" stroke-width="1.5"/>
+<circle cx="1032.00" cy="388.33" r="48.80" fill="none" stroke="#52675b" stroke-width="1.5"/>
+<circle cx="1032.00" cy="388.33" r="3" fill="#52675b"/>
+<rect x="712.00" y="271.00" width="88.00" height="234.67" fill="none" stroke="#52675b" stroke-width="1.5"/>
+<rect x="1264.00" y="271.00" width="88.00" height="234.67" fill="none" stroke="#52675b" stroke-width="1.5"/>
+<rect x="712.00" y="335.00" width="29.33" height="106.67" fill="none" stroke="#52675b" stroke-width="1.5"/>
+<rect x="1322.67" y="335.00" width="29.33" height="106.67" fill="none" stroke="#52675b" stroke-width="1.5"/>
+<line x1="1139.22" y1="437.21" x2="1018.38" y2="332.76" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1122.28" y1="455.64" x2="1132.46" y2="383.94" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1052.19" y1="473.29" x2="897.96" y2="446.17" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="773.33" y1="377.10" x2="993.51" y2="550.68" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1018.38" y1="332.76" x2="1132.46" y2="383.94" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="943.81" y1="381.53" x2="773.33" y2="377.10" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="963.70" y1="239.98" x2="897.96" y2="446.17" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1018.38" y1="332.76" x2="943.81" y2="381.53" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1122.28" y1="455.64" x2="1052.19" y2="473.29" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1132.46" y1="383.94" x2="1122.28" y2="455.64" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="773.33" y1="377.10" x2="897.96" y2="446.17" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="773.33" y1="377.10" x2="1132.46" y2="383.94" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="897.96" y1="446.17" x2="1052.19" y2="473.29" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1132.46" y1="383.94" x2="998.90" y2="365.30" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="998.90" y1="365.30" x2="897.96" y2="446.17" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="998.90" y1="365.30" x2="963.70" y2="239.98" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="963.70" y1="239.98" x2="1052.19" y2="473.29" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="963.70" y1="239.98" x2="993.51" y2="550.68" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="963.70" y1="239.98" x2="943.81" y2="381.53" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1139.22" y1="437.21" x2="1052.19" y2="473.29" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1052.19" y1="473.29" x2="1139.22" y2="437.21" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="897.96" y1="446.17" x2="998.90" y2="365.30" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1018.38" y1="332.76" x2="993.51" y2="550.68" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1122.28" y1="455.64" x2="998.90" y2="365.30" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1018.38" y1="332.76" x2="1139.22" y2="437.21" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="943.81" y1="381.53" x2="1018.38" y2="332.76" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="897.96" y1="446.17" x2="1122.28" y2="455.64" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1122.28" y1="455.64" x2="773.33" y2="377.10" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="773.33" y1="377.10" x2="943.81" y2="381.53" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="943.81" y1="381.53" x2="1132.46" y2="383.94" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="963.70" y1="239.98" x2="1139.22" y2="437.21" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="773.33" y1="377.10" x2="998.90" y2="365.30" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1132.46" y1="383.94" x2="963.70" y2="239.98" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="963.70" y1="239.98" x2="1132.46" y2="383.94" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="993.51" y1="550.68" x2="897.96" y2="446.17" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1139.22" y1="437.21" x2="1122.28" y2="455.64" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="943.81" y1="381.53" x2="1052.19" y2="473.29" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="963.70" y1="239.98" x2="1122.28" y2="455.64" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="1132.46" y1="383.94" x2="993.51" y2="550.68" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="897.96" y1="446.17" x2="1139.22" y2="437.21" stroke="#1769aa" stroke-width="1.33" stroke-opacity="0.37" marker-end="url(#arrow)"/>
+<line x1="993.51" y1="550.68" x2="1052.19" y2="473.29" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="963.70" y1="239.98" x2="773.33" y2="377.10" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="1018.38" y1="332.76" x2="963.70" y2="239.98" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="1052.19" y1="473.29" x2="1018.38" y2="332.76" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="993.51" y1="550.68" x2="1139.22" y2="437.21" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="998.90" y1="365.30" x2="1132.46" y2="383.94" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="1052.19" y1="473.29" x2="1132.46" y2="383.94" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="963.70" y1="239.98" x2="998.90" y2="365.30" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="1052.19" y1="473.29" x2="998.90" y2="365.30" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="998.90" y1="365.30" x2="1139.22" y2="437.21" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="943.81" y1="381.53" x2="1139.22" y2="437.21" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="998.90" y1="365.30" x2="1122.28" y2="455.64" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="1052.19" y1="473.29" x2="943.81" y2="381.53" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="1122.28" y1="455.64" x2="993.51" y2="550.68" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="897.96" y1="446.17" x2="1018.38" y2="332.76" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="1132.46" y1="383.94" x2="1018.38" y2="332.76" stroke="#1769aa" stroke-width="1.87" stroke-opacity="0.46" marker-end="url(#arrow)"/>
+<line x1="1132.46" y1="383.94" x2="1139.22" y2="437.21" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="1018.38" y1="332.76" x2="1052.19" y2="473.29" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="993.51" y1="550.68" x2="1122.28" y2="455.64" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="897.96" y1="446.17" x2="943.81" y2="381.53" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="943.81" y1="381.53" x2="998.90" y2="365.30" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="998.90" y1="365.30" x2="1052.19" y2="473.29" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="993.51" y1="550.68" x2="998.90" y2="365.30" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="773.33" y1="377.10" x2="1139.22" y2="437.21" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="963.70" y1="239.98" x2="1018.38" y2="332.76" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="897.96" y1="446.17" x2="993.51" y2="550.68" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="1018.38" y1="332.76" x2="897.96" y2="446.17" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="1018.38" y1="332.76" x2="1122.28" y2="455.64" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="1139.22" y1="437.21" x2="1132.46" y2="383.94" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="1052.19" y1="473.29" x2="1122.28" y2="455.64" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="993.51" y1="550.68" x2="1018.38" y2="332.76" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="993.51" y1="550.68" x2="943.81" y2="381.53" stroke="#1769aa" stroke-width="2.40" stroke-opacity="0.56" marker-end="url(#arrow)"/>
+<line x1="1132.46" y1="383.94" x2="1052.19" y2="473.29" stroke="#1769aa" stroke-width="2.93" stroke-opacity="0.65" marker-end="url(#arrow)"/>
+<line x1="1052.19" y1="473.29" x2="993.51" y2="550.68" stroke="#1769aa" stroke-width="2.93" stroke-opacity="0.65" marker-end="url(#arrow)"/>
+<line x1="1122.28" y1="455.64" x2="1018.38" y2="332.76" stroke="#1769aa" stroke-width="2.93" stroke-opacity="0.65" marker-end="url(#arrow)"/>
+<line x1="897.96" y1="446.17" x2="773.33" y2="377.10" stroke="#1769aa" stroke-width="3.47" stroke-opacity="0.74" marker-end="url(#arrow)"/>
+<line x1="998.90" y1="365.30" x2="1018.38" y2="332.76" stroke="#1769aa" stroke-width="3.47" stroke-opacity="0.74" marker-end="url(#arrow)"/>
+<line x1="1018.38" y1="332.76" x2="998.90" y2="365.30" stroke="#1769aa" stroke-width="4.00" stroke-opacity="0.83" marker-end="url(#arrow)"/>
+<circle cx="1132.46" cy="383.94" r="9.77" fill="#1769aa" stroke="white" stroke-width="2"/>
+<text x="1132.46" y="370.17" text-anchor="middle" font-size="12" fill="#17251d">Griezmann</text>
+<circle cx="1139.22" cy="437.21" r="9.54" fill="#1769aa" stroke="white" stroke-width="2"/>
+<text x="1139.22" y="423.67" text-anchor="middle" font-size="12" fill="#17251d">Sanz</text>
+<circle cx="1018.38" cy="332.76" r="11.00" fill="#1769aa" stroke="white" stroke-width="2"/>
+<text x="1018.38" y="317.76" text-anchor="middle" font-size="12" fill="#17251d">Merodio</text>
+<circle cx="1052.19" cy="473.29" r="10.40" fill="#1769aa" stroke="white" stroke-width="2"/>
+<text x="1052.19" y="458.89" text-anchor="middle" font-size="12" fill="#17251d">Esclapez</text>
+<circle cx="993.51" cy="550.68" r="10.13" fill="#1769aa" stroke="white" stroke-width="2"/>
+<text x="993.51" y="536.55" text-anchor="middle" font-size="12" fill="#17251d">Duarte</text>
+<circle cx="1122.28" cy="455.64" r="9.77" fill="#1769aa" stroke="white" stroke-width="2"/>
+<text x="1122.28" y="441.87" text-anchor="middle" font-size="12" fill="#17251d">Carrasco</text>
+<circle cx="897.96" cy="446.17" r="9.77" fill="#1769aa" stroke="white" stroke-width="2"/>
+<text x="897.96" y="432.40" text-anchor="middle" font-size="12" fill="#17251d">Leal</text>
+<circle cx="943.81" cy="381.53" r="9.37" fill="#1769aa" stroke="white" stroke-width="2"/>
+<text x="943.81" y="368.16" text-anchor="middle" font-size="12" fill="#17251d">Vargas</text>
+<circle cx="998.90" cy="365.30" r="10.52" fill="#1769aa" stroke="white" stroke-width="2"/>
+<text x="998.90" y="350.77" text-anchor="middle" font-size="12" fill="#17251d">Muñoz</text>
+<circle cx="773.33" cy="377.10" r="9.11" fill="#1769aa" stroke="white" stroke-width="2"/>
+<text x="773.33" y="363.99" text-anchor="middle" font-size="12" fill="#17251d">Oblak</text>
+<circle cx="963.70" cy="239.98" r="9.20" fill="#1769aa" stroke="white" stroke-width="2"/>
+<text x="963.70" y="226.78" text-anchor="middle" font-size="12" fill="#17251d">Belén</text>
+<text x="1324.00" y="536.00" text-anchor="end" font-size="13" fill="#52675b">Arrow direction: passer to receiver | node size: pass involvement</text>
+</svg>

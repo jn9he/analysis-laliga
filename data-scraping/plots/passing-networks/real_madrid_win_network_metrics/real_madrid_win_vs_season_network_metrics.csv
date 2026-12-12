@@ -1,0 +1,28 @@
+team,metric,metric_definition,win_match_id,win_result,win_cutoff_minute,season_matches,season_avg_cutoff_minute,win_value,season_average
+Villarreal,mean_passes_sent_per_player,Mean player passes_sent (weighted out-degree).,3825695,Villarreal 1-0 vs Real Madrid,77,38,50.052632,22.181818,17.976475
+Villarreal,mean_eigenvector_centrality,Mean L2-normalized directed weighted eigenvector centrality; incoming pass weights define importance.,3825695,Villarreal 1-0 vs Real Madrid,77,38,50.052632,0.270683,0.276174
+Villarreal,mean_directed_closeness,Mean directed WF closeness using unweighted pass links and shortest path hops.,3825695,Villarreal 1-0 vs Real Madrid,77,38,50.052632,0.759301,0.716926
+Villarreal,mean_weighted_betweenness,Mean normalized directed Brandes betweenness; edge distance is 1 / successful pass count.,3825695,Villarreal 1-0 vs Real Madrid,77,38,50.052632,0.085522,0.096168
+Villarreal,mean_undirected_clustering,Mean local clustering coefficient on the simple undirected projection.,3825695,Villarreal 1-0 vs Real Madrid,77,38,50.052632,0.828644,0.774381
+Villarreal,undirected_triangle_count,Count of unique triangles in the simple undirected projection.,3825695,Villarreal 1-0 vs Real Madrid,77,38,50.052632,90,80.447368
+Villarreal,wiener_index,Sum of unweighted shortest-path hop distances over unordered pairs in the undirected projection.,3825695,Villarreal 1-0 vs Real Madrid,77,38,50.052632,65,66.894737
+Villarreal,fiedler_value,Second-smallest eigenvalue of the simple unweighted graph Laplacian; algebraic-connectivity/resilience proxy.,3825695,Villarreal 1-0 vs Real Madrid,77,38,50.052632,5.918438,4.844896
+Villarreal,directed_global_efficiency,Mean inverse weighted shortest-path distance over ordered node pairs; edge distance is 1 / pass count.,3825695,Villarreal 1-0 vs Real Madrid,77,38,50.052632,3.150178,2.603792
+Atlético Madrid,mean_passes_sent_per_player,Mean player passes_sent (weighted out-degree).,3825787,Atlético Madrid 1-0 vs Real Madrid,45,38,48.184211,12.818182,19.311005
+Atlético Madrid,mean_eigenvector_centrality,Mean L2-normalized directed weighted eigenvector centrality; incoming pass weights define importance.,3825787,Atlético Madrid 1-0 vs Real Madrid,45,38,48.184211,0.264073,0.270508
+Atlético Madrid,mean_directed_closeness,Mean directed WF closeness using unweighted pass links and shortest path hops.,3825787,Atlético Madrid 1-0 vs Real Madrid,45,38,48.184211,0.673347,0.730102
+Atlético Madrid,mean_weighted_betweenness,Mean normalized directed Brandes betweenness; edge distance is 1 / successful pass count.,3825787,Atlético Madrid 1-0 vs Real Madrid,45,38,48.184211,0.092424,0.098124
+Atlético Madrid,mean_undirected_clustering,Mean local clustering coefficient on the simple undirected projection.,3825787,Atlético Madrid 1-0 vs Real Madrid,45,38,48.184211,0.710173,0.794004
+Atlético Madrid,undirected_triangle_count,Count of unique triangles in the simple undirected projection.,3825787,Atlético Madrid 1-0 vs Real Madrid,45,38,48.184211,63,84.657895
+Atlético Madrid,wiener_index,Sum of unweighted shortest-path hop distances over unordered pairs in the undirected projection.,3825787,Atlético Madrid 1-0 vs Real Madrid,45,38,48.184211,72,68.131579
+Atlético Madrid,fiedler_value,Second-smallest eigenvalue of the simple unweighted graph Laplacian; algebraic-connectivity/resilience proxy.,3825787,Atlético Madrid 1-0 vs Real Madrid,45,38,48.184211,1.881588,4.255911
+Atlético Madrid,directed_global_efficiency,Mean inverse weighted shortest-path distance over ordered node pairs; edge distance is 1 / pass count.,3825787,Atlético Madrid 1-0 vs Real Madrid,45,38,48.184211,1.914376,2.702734
+Sevilla,mean_passes_sent_per_player,Mean player passes_sent (weighted out-degree).,3825661,Sevilla 3-2 vs Real Madrid,31,38,46.5,7.818182,16.854067
+Sevilla,mean_eigenvector_centrality,Mean L2-normalized directed weighted eigenvector centrality; incoming pass weights define importance.,3825661,Sevilla 3-2 vs Real Madrid,31,38,46.5,0.271104,0.280604
+Sevilla,mean_directed_closeness,Mean directed WF closeness using unweighted pass links and shortest path hops.,3825661,Sevilla 3-2 vs Real Madrid,31,38,46.5,0.654383,0.735715
+Sevilla,mean_weighted_betweenness,Mean normalized directed Brandes betweenness; edge distance is 1 / successful pass count.,3825661,Sevilla 3-2 vs Real Madrid,31,38,46.5,0.08266,0.09205
+Sevilla,mean_undirected_clustering,Mean local clustering coefficient on the simple undirected projection.,3825661,Sevilla 3-2 vs Real Madrid,31,38,46.5,0.665224,0.810809
+Sevilla,undirected_triangle_count,Count of unique triangles in the simple undirected projection.,3825661,Sevilla 3-2 vs Real Madrid,31,38,46.5,43,85.578947
+Sevilla,wiener_index,Sum of unweighted shortest-path hop distances over unordered pairs in the undirected projection.,3825661,Sevilla 3-2 vs Real Madrid,31,38,46.5,75,67.026316
+Sevilla,fiedler_value,Second-smallest eigenvalue of the simple unweighted graph Laplacian; algebraic-connectivity/resilience proxy.,3825661,Sevilla 3-2 vs Real Madrid,31,38,46.5,2.832159,5.136692
+Sevilla,directed_global_efficiency,Mean inverse weighted shortest-path distance over ordered node pairs; edge distance is 1 / pass count.,3825661,Sevilla 3-2 vs Real Madrid,31,38,46.5,1.269659,2.400245

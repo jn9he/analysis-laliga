@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120">
+<rect width="1400" height="1120" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#202124}.muted{fill:#62676d}.grid{fill:none;stroke:#c8cdd2;stroke-width:1}.axis{stroke:#aab0b6;stroke-width:1}</style>
+<text x="700.0" y="42" text-anchor="middle" font-size="24" font-weight="bold">Villarreal vs. Real Madrid: 90th-Percentile Metrics in the Win</text>
+<text x="700.0" y="72" text-anchor="middle" font-size="14" class="muted">Villarreal 1–0 Real Madrid | 9 match-level metrics at or above the 90th percentile</text>
+<polygon class="grid" points="700.0,490.0 738.6,504.0 759.1,539.6 752.0,580.0 720.5,606.4 679.5,606.4 648.0,580.0 640.9,539.6 661.4,504.0"/>
+<text x="706" y="486.0" font-size="10" class="muted">20</text>
+<polygon class="grid" points="700.0,430.0 777.1,458.1 818.2,529.2 803.9,610.0 741.0,662.8 659.0,662.8 596.1,610.0 581.8,529.2 622.9,458.1"/>
+<text x="706" y="426.0" font-size="10" class="muted">40</text>
+<polygon class="grid" points="700.0,370.0 815.7,412.1 877.3,518.7 855.9,640.0 761.6,719.1 638.4,719.1 544.1,640.0 522.7,518.7 584.3,412.1"/>
+<text x="706" y="366.0" font-size="10" class="muted">60</text>
+<polygon class="grid" points="700.0,310.0 854.3,366.1 936.4,508.3 907.8,670.0 782.1,775.5 617.9,775.5 492.2,670.0 463.6,508.3 545.7,366.1"/>
+<text x="706" y="306.0" font-size="10" class="muted">80</text>
+<polygon class="grid" points="700.0,250.0 892.8,320.2 995.4,497.9 959.8,700.0 802.6,831.9 597.4,831.9 440.2,700.0 404.6,497.9 507.2,320.2"/>
+<text x="706" y="246.0" font-size="10" class="muted">100</text>
+<line class="axis" x1="700" y1="550" x2="700.0" y2="250.0"/>
+<line class="axis" x1="700" y1="550" x2="892.8" y2="320.2"/>
+<line class="axis" x1="700" y1="550" x2="995.4" y2="497.9"/>
+<line class="axis" x1="700" y1="550" x2="959.8" y2="700.0"/>
+<line class="axis" x1="700" y1="550" x2="802.6" y2="831.9"/>
+<line class="axis" x1="700" y1="550" x2="597.4" y2="831.9"/>
+<line class="axis" x1="700" y1="550" x2="440.2" y2="700.0"/>
+<line class="axis" x1="700" y1="550" x2="404.6" y2="497.9"/>
+<line class="axis" x1="700" y1="550" x2="507.2" y2="320.2"/>
+<polygon points="700.0,331.1 828.6,396.8 960.7,504.0 934.0,685.1 800.7,826.6 597.4,831.9 456.4,690.6 438.0,503.8 529.9,347.2" fill="#c0392b" fill-opacity="0.22" stroke="#c0392b" stroke-width="3"/>
+<circle cx="700.0" cy="331.1" r="5" fill="#c0392b"/>
+<circle cx="828.6" cy="396.8" r="5" fill="#c0392b"/>
+<circle cx="960.7" cy="504.0" r="5" fill="#c0392b"/>
+<circle cx="934.0" cy="685.1" r="5" fill="#c0392b"/>
+<circle cx="800.7" cy="826.6" r="5" fill="#c0392b"/>
+<circle cx="597.4" cy="831.9" r="5" fill="#c0392b"/>
+<circle cx="456.4" cy="690.6" r="5" fill="#c0392b"/>
+<circle cx="438.0" cy="503.8" r="5" fill="#c0392b"/>
+<circle cx="529.9" cy="347.2" r="5" fill="#c0392b"/>
+<text x="700.0" y="170.0" text-anchor="middle" font-size="14" font-weight="bold">Clearances</text>
+<text x="944.3" y="258.9" text-anchor="start" font-size="14" font-weight="bold">Counter-attack shots against</text>
+<text x="1074.2" y="484.0" text-anchor="start" font-size="14" font-weight="bold">Dribbles</text>
+<text x="1029.1" y="740.0" text-anchor="start" font-size="14" font-weight="bold">Goalkeeper long-pass rate (%)</text>
+<text x="830.0" y="907.1" text-anchor="start" font-size="14" font-weight="bold">Goalkeeper average pass length</text>
+<text x="570.0" y="907.1" text-anchor="end" font-size="14" font-weight="bold">Goalkeeper passes</text>
+<text x="370.9" y="740.0" text-anchor="end" font-size="14" font-weight="bold">Open-play shots against</text>
+<text x="325.8" y="484.0" text-anchor="end" font-size="14" font-weight="bold">Passes against</text>
+<text x="455.7" y="258.9" text-anchor="end" font-size="14" font-weight="bold">Shots against</text>
+<text x="700" y="1080" text-anchor="middle" font-size="13" class="muted">Each axis is scaled 0-100 using that metric's available season min and max; raw values and per-metric sample sizes are in the CSV.</text>
+</svg>

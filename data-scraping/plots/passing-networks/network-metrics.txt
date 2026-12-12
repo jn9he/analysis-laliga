@@ -1,0 +1,58 @@
+Match-level passing network analysis
+
+1. Prepare each graph
+- In the graph CSV, group rows by match_id and team.
+- Treat record_type=edge rows as directed passes (source_id -> target_id);
+  pass_count is edge weight. Use record_type=node rows for player locations
+  and pass involvement.
+- Graphs end immediately before the match's first substitution. Record
+  cutoff_minute and successful_passes; compare volume metrics with this
+  variable-length observation window in mind.
+- Check that edge pass_count sums to successful_passes for each match/team.
+
+2. Calculate per-match metrics
+- Volume: successful passes, players (nodes), unique links (edges), and
+  passes per minute before the cutoff.
+- Density: unique directed edges / [n * (n - 1)]; report n (players).
+- Centrality: player in-strength, out-strength, and weighted betweenness.
+  Also report the top player and directed total-degree centralization
+  normalized against a bidirectional star; use edge distance 1 / pass_count
+  for betweenness.
+- Clustering and communities: use the undirected projection; calculate
+  average clustering and weighted modularity. Fix the community algorithm
+  and tie-breaking rule for reproducibility.
+- Reachability: calculate directed global efficiency using edge distance
+  1 / pass_count; disconnected pairs contribute zero. This weighting can
+  produce efficiency values greater than one.
+- Passing style: from the underlying event CSV, calculate mean pass length,
+  forward distance per pass, and pass-start share by lateral channel. Use
+  only completed passes before cutoff; coordinates are oriented toward the
+  attacking goal. The graph CSV's node-average locations are not individual
+  pass coordinates.
+
+3. Compare matches
+- Keep one row per match and team; retain opponent, result, cutoff minute,
+  player count, and pass volume alongside metrics.
+- Compare teams across their own matches using distributions, percentiles,
+  or standardized scores. Prefer rates and normalized metrics over raw
+  counts; interpret density, centralization, and efficiency alongside graph
+  size and cutoff time.
+- Treat team-match as the observation. Do not treat individual edges as
+  independent observations or infer causation from a single match.
+
+Graph convention: nodes are players with at least one completed pass;
+edges are directed and weighted by pass count. If using a different graph
+projection or edge weighting for a metric, document it and apply it uniformly.
+
+For the Villarreal 2015/16 graph CSV, run
+extract_villarreal_network_metrics.py. It writes one row per Villarreal match
+to villarreal_2015_16_network_metrics.csv in the same folder. Pass length,
+forward distance, and pass-channel shares require individual event data and
+are not calculated from the aggregated graph CSV.
+
+For Sevilla, run extract_sevilla_network_metrics.py in the
+sevilla_2015_16 folder to produce sevilla_2015_16_network_metrics.csv.
+
+For Atlético Madrid, run extract_atletico_network_metrics.py in the
+atletico_madrid_2015_16 folder to produce
+atletico_madrid_2015_16_network_metrics.csv.

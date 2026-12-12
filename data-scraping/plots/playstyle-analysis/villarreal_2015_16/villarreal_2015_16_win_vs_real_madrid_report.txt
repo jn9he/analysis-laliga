@@ -1,0 +1,58 @@
+Villarreal 2015/16: win vs. Real Madrid compared with season baseline
+======================================================================
+
+MATCH CONTEXT
+Result: Villarreal 1–0 Real Madrid (home)
+Match ID: 3825695
+Opponent final league position: 2 of 20
+Non-penalty xG: Villarreal 0.9377; Real Madrid 1.4878
+Shots: Villarreal 7; Real Madrid 20
+Goals: 7' Roberto Soldado Rillo (Villarreal)
+Cards: 64' Real Madrid: Sergio Ramos García — Yellow Card; 70' Villarreal: Eric Bertrand Bailly — Yellow Card
+Substitutions: 77' Real Madrid: Luka Modrić off, Francisco Román Alarcón Suárez on; 78' Real Madrid: Carlos Henrique Casimiro off, Mateo Kovačić on; 82' Villarreal: Roberto Soldado Rillo off, Matías Nahuel Leiva Esquivel on; 83' Villarreal: Eric Bertrand Bailly off, Antonio Rukavina on; 88' Real Madrid: Marcelo Vieira da Silva Júnior off, Jesé Rodríguez Ruiz on; 91' Villarreal: Manuel Trigueros Muñoz off, Tomás Pina Isla on
+
+NETWORK OBSERVATION WINDOW
+The passing-network row ends immediately before the first substitution (event index 3169, minute 77).
+This is a pre-substitution snapshot, not a full-match network. The team's goal did not occur after this cutoff; full-match playstyle statistics and network statistics therefore have different observation windows.
+
+METHOD
+The 36-match baseline excludes both Real Madrid fixtures: the target win and the other meeting. Metrics are joined on match_id; blank/non-numeric values remain missing. Metrics require at least 15 valid baseline values.
+Percentile is the share of baseline matches strictly below the win value. Empirical two-sided p uses the workflow's finite-sample formula; ties are included in both tails. BH q-values are provided across all metrics, within match/network levels, and within metric groups.
+Season opponent ranks were reconstructed from all 380 fixture filenames using points, goal difference, and goals scored as the ranking tiebreakers.
+
+Eligible metrics: 91; beyond the 10th/90th percentile: 29 (31.9%). Metrics with all-metric BH q < 0.10: 0.
+The empirical p-values have limited resolution with 36 baseline matches; FDR results are exploratory, and correlated metrics should be interpreted as grouped evidence rather than independent findings.
+
+GROUP SUMMARY
+- build-up: 4/19 metrics outside the 10th–90th percentile band.
+- chance creation: 1/22 metrics outside the 10th–90th percentile band.
+- pressing and defending: 10/19 metrics outside the 10th–90th percentile band.
+- transitions and set pieces: 7/13 metrics outside the 10th–90th percentile band.
+- goalkeeper: 5/5 metrics outside the 10th–90th percentile band.
+- network: 2/13 metrics outside the 10th–90th percentile band.
+
+LARGEST STANDARDIZED DIFFERENCES (|z|)
+
+- pressures_per_100_opposition_passes (pressing and defending): win 7.989; baseline mean 27.62, median 28.3; z=-2.72, robust z=-4.11, percentile 0.0, p=0.054, q(all)=0.787 (below).
+- defensive_action_avg_x (pressing and defending): win 34.54; baseline mean 49.44, median 49.98; z=-2.64, robust z=-2.78, percentile 0.0, p=0.054, q(all)=0.787 (below).
+- pressures (pressing and defending): win 56; baseline mean 142.6, median 142.5; z=-2.47, robust z=-2.92, percentile 0.0, p=0.054, q(all)=0.787 (below).
+- counterpressures (transitions and set pieces): win 13; baseline mean 31.42, median 33; z=-2.32, robust z=-2.70, percentile 0.0, p=0.108, q(all)=0.787 (below).
+- pressures_in_opposition_half (pressing and defending): win 18; baseline mean 61.44, median 60.5; z=-2.29, robust z=-2.05, percentile 0.0, p=0.054, q(all)=0.787 (below).
+- goalkeeper_passes (goalkeeper): win 39; baseline mean 26.19, median 26.5; z=2.26, robust z=1.87, percentile 100.0, p=0.054, q(all)=0.787 (above).
+- open_play_shots_against (pressing and defending): win 20; baseline mean 11.28, median 11; z=2.14, robust z=2.02, percentile 97.2, p=0.108, q(all)=0.787 (above).
+- counter_attack_shots_against (transitions and set pieces): win 2; baseline mean 0.4444, median 0; z=2.12, robust z=n/a, percentile 91.7, p=0.216, q(all)=0.787 (above).
+- shots_against (pressing and defending): win 20; baseline mean 11.61, median 11.5; z=2.08, robust z=1.64, percentile 97.2, p=0.108, q(all)=0.787 (above).
+- high_regains (pressing and defending): win 6; baseline mean 18.08, median 17; z=-1.91, robust z=-1.65, percentile 0.0, p=0.054, q(all)=0.787 (below).
+- set_piece_shots_for (transitions and set pieces): win 0; baseline mean 4.639, median 4.5; z=-1.90, robust z=-2.02, percentile 0.0, p=0.162, q(all)=0.787 (below).
+- possession_count_share_pct (build-up): win 43.52; baseline mean 48.83, median 48.95; z=-1.72, robust z=-1.90, percentile 5.6, p=0.162, q(all)=0.787 (below).
+
+ROBUSTNESS CHECKS
+- same_venue: 18 baseline matches; 90/92 metrics evaluable.
+- top_half_opponents: 16 baseline matches; 87/92 metrics evaluable.
+- top_four_opponents: 4 baseline matches; 0 metrics meet n≥15. The top-four comparison is too small for the workflow's inferential threshold.
+- residualized: 36 baseline matches; 91/92 metrics evaluable.
+- Same-venue and top-half results are in the robustness CSV. Residual checks fit metric ~ opponent final rank + home on the baseline, then compare the win residual with baseline residuals.
+- Pre-first-goal playstyle metrics were not available in the existing match-level table; this analysis did not recompute the full metric set from event data.
+
+LIMITATIONS
+This is a descriptive comparison of one match, not a causal explanation of the win. Full-match metrics may reflect game state after the goal; network metrics stop before the first substitution. Opponent rank uses final-season standing, not pre-match strength.

@@ -1,0 +1,507 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="2222" viewBox="0 0 1060 2222">
+<style>text{font-family:Arial,sans-serif;fill:#222}.muted{fill:#666}.axis{stroke:#888;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.baseline{fill:#729fcf}.kde{fill:none;stroke:#3465a4;stroke-width:2}.win{stroke:#cc0000;stroke-width:2}</style>
+<text x="24" y="30" font-size="20" font-weight="bold">Villarreal vs. Real Madrid: win percentiles (all metrics)</text>
+<text x="24" y="60" font-size="14" font-weight="bold">build-up</text>
+<line class="grid" x1="360.0" y1="80" x2="360.0" y2="498"/>
+<text class="muted" x="360.0" y="76" font-size="10" text-anchor="middle">0</text>
+<line class="grid" x1="420.0" y1="80" x2="420.0" y2="498"/>
+<text class="muted" x="420.0" y="76" font-size="10" text-anchor="middle">10</text>
+<line class="grid" x1="480.0" y1="80" x2="480.0" y2="498"/>
+<text class="muted" x="480.0" y="76" font-size="10" text-anchor="middle">20</text>
+<line class="grid" x1="540.0" y1="80" x2="540.0" y2="498"/>
+<text class="muted" x="540.0" y="76" font-size="10" text-anchor="middle">30</text>
+<line class="grid" x1="600.0" y1="80" x2="600.0" y2="498"/>
+<text class="muted" x="600.0" y="76" font-size="10" text-anchor="middle">40</text>
+<line class="grid" x1="660.0" y1="80" x2="660.0" y2="498"/>
+<text class="muted" x="660.0" y="76" font-size="10" text-anchor="middle">50</text>
+<line class="grid" x1="720.0" y1="80" x2="720.0" y2="498"/>
+<text class="muted" x="720.0" y="76" font-size="10" text-anchor="middle">60</text>
+<line class="grid" x1="780.0" y1="80" x2="780.0" y2="498"/>
+<text class="muted" x="780.0" y="76" font-size="10" text-anchor="middle">70</text>
+<line class="grid" x1="840.0" y1="80" x2="840.0" y2="498"/>
+<text class="muted" x="840.0" y="76" font-size="10" text-anchor="middle">80</text>
+<line class="grid" x1="900.0" y1="80" x2="900.0" y2="498"/>
+<text class="muted" x="900.0" y="76" font-size="10" text-anchor="middle">90</text>
+<line class="grid" x1="960.0" y1="80" x2="960.0" y2="498"/>
+<text class="muted" x="960.0" y="76" font-size="10" text-anchor="middle">100</text>
+<rect x="420.0" y="90.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="99.0" font-size="11">actions_per_possession</text>
+<circle cx="610.0" cy="95.0" r="4" fill="#3465a4"/>
+<text x="972" y="99.0" font-size="11">41.7</text>
+<rect x="420.0" y="112.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="121.0" font-size="11">ball_recoveries</text>
+<circle cx="426.7" cy="117.0" r="4" fill="#3465a4"/>
+<text x="972" y="121.0" font-size="11">11.1</text>
+<rect x="420.0" y="134.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="143.0" font-size="11">carries</text>
+<circle cx="443.3" cy="139.0" r="4" fill="#3465a4"/>
+<text x="972" y="143.0" font-size="11">13.9</text>
+<rect x="420.0" y="156.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="165.0" font-size="11">carries_per_possession</text>
+<circle cx="560.0" cy="161.0" r="4" fill="#3465a4"/>
+<text x="972" y="165.0" font-size="11">33.3</text>
+<rect x="420.0" y="178.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="187.0" font-size="11">dribble_completion_pct</text>
+<circle cx="776.7" cy="183.0" r="4" fill="#3465a4"/>
+<text x="972" y="187.0" font-size="11">69.4</text>
+<rect x="420.0" y="200.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="209.0" font-size="11">dribbles</text>
+<circle cx="910.0" cy="205.0" r="4" fill="#3465a4"/>
+<text x="972" y="209.0" font-size="11">91.7</text>
+<rect x="420.0" y="222.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="231.0" font-size="11">long_pass_rate_pct</text>
+<circle cx="810.0" cy="227.0" r="4" fill="#3465a4"/>
+<text x="972" y="231.0" font-size="11">75.0</text>
+<rect x="420.0" y="244.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="253.0" font-size="11">long_passes</text>
+<circle cx="526.7" cy="249.0" r="4" fill="#3465a4"/>
+<text x="972" y="253.0" font-size="11">27.8</text>
+<rect x="420.0" y="266.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="275.0" font-size="11">open_play_passes</text>
+<circle cx="443.3" cy="271.0" r="4" fill="#3465a4"/>
+<text x="972" y="275.0" font-size="11">13.9</text>
+<rect x="420.0" y="288.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="297.0" font-size="11">pass_completion_pct</text>
+<circle cx="526.7" cy="293.0" r="4" fill="#3465a4"/>
+<text x="972" y="297.0" font-size="11">27.8</text>
+<rect x="420.0" y="310.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="319.0" font-size="11">pass_length_avg</text>
+<circle cx="876.7" cy="315.0" r="4" fill="#3465a4"/>
+<text x="972" y="319.0" font-size="11">86.1</text>
+<rect x="420.0" y="332.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="341.0" font-size="11">passes_for</text>
+<circle cx="443.3" cy="337.0" r="4" fill="#3465a4"/>
+<text x="972" y="341.0" font-size="11">13.9</text>
+<rect x="420.0" y="354.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="363.0" font-size="11">passes_per_possession</text>
+<circle cx="576.7" cy="359.0" r="4" fill="#3465a4"/>
+<text x="972" y="363.0" font-size="11">36.1</text>
+<rect x="420.0" y="376.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="385.0" font-size="11">possession_count</text>
+<circle cx="443.3" cy="381.0" r="4" fill="#3465a4"/>
+<text x="972" y="385.0" font-size="11">13.9</text>
+<rect x="420.0" y="398.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="407.0" font-size="11">possession_count_share_pct</text>
+<circle cx="393.3" cy="403.0" r="4" fill="#3465a4"/>
+<text x="972" y="407.0" font-size="11">5.6</text>
+<rect x="420.0" y="420.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="429.0" font-size="11">possession_share_by_passes_pct</text>
+<circle cx="410.0" cy="425.0" r="4" fill="#3465a4"/>
+<text x="972" y="429.0" font-size="11">8.3</text>
+<rect x="420.0" y="442.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="451.0" font-size="11">successful_dribbles</text>
+<circle cx="893.3" cy="447.0" r="4" fill="#3465a4"/>
+<text x="972" y="451.0" font-size="11">88.9</text>
+<rect x="420.0" y="464.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="473.0" font-size="11">successful_passes</text>
+<circle cx="460.0" cy="469.0" r="4" fill="#3465a4"/>
+<text x="972" y="473.0" font-size="11">16.7</text>
+<rect x="420.0" y="486.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="495.0" font-size="11">switches</text>
+<circle cx="460.0" cy="491.0" r="4" fill="#3465a4"/>
+<text x="972" y="495.0" font-size="11">16.7</text>
+<text x="24" y="502" font-size="14" font-weight="bold">chance creation</text>
+<line class="grid" x1="360.0" y1="522" x2="360.0" y2="1006"/>
+<text class="muted" x="360.0" y="518" font-size="10" text-anchor="middle">0</text>
+<line class="grid" x1="420.0" y1="522" x2="420.0" y2="1006"/>
+<text class="muted" x="420.0" y="518" font-size="10" text-anchor="middle">10</text>
+<line class="grid" x1="480.0" y1="522" x2="480.0" y2="1006"/>
+<text class="muted" x="480.0" y="518" font-size="10" text-anchor="middle">20</text>
+<line class="grid" x1="540.0" y1="522" x2="540.0" y2="1006"/>
+<text class="muted" x="540.0" y="518" font-size="10" text-anchor="middle">30</text>
+<line class="grid" x1="600.0" y1="522" x2="600.0" y2="1006"/>
+<text class="muted" x="600.0" y="518" font-size="10" text-anchor="middle">40</text>
+<line class="grid" x1="660.0" y1="522" x2="660.0" y2="1006"/>
+<text class="muted" x="660.0" y="518" font-size="10" text-anchor="middle">50</text>
+<line class="grid" x1="720.0" y1="522" x2="720.0" y2="1006"/>
+<text class="muted" x="720.0" y="518" font-size="10" text-anchor="middle">60</text>
+<line class="grid" x1="780.0" y1="522" x2="780.0" y2="1006"/>
+<text class="muted" x="780.0" y="518" font-size="10" text-anchor="middle">70</text>
+<line class="grid" x1="840.0" y1="522" x2="840.0" y2="1006"/>
+<text class="muted" x="840.0" y="518" font-size="10" text-anchor="middle">80</text>
+<line class="grid" x1="900.0" y1="522" x2="900.0" y2="1006"/>
+<text class="muted" x="900.0" y="518" font-size="10" text-anchor="middle">90</text>
+<line class="grid" x1="960.0" y1="522" x2="960.0" y2="1006"/>
+<text class="muted" x="960.0" y="518" font-size="10" text-anchor="middle">100</text>
+<rect x="420.0" y="532.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="541.0" font-size="11">cross_completion_pct</text>
+<circle cx="360.0" cy="537.0" r="4" fill="#3465a4"/>
+<text x="972" y="541.0" font-size="11">0.0</text>
+<rect x="420.0" y="554.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="563.0" font-size="11">crosses</text>
+<circle cx="360.0" cy="559.0" r="4" fill="#3465a4"/>
+<text x="972" y="563.0" font-size="11">0.0</text>
+<rect x="420.0" y="576.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="585.0" font-size="11">cutbacks</text>
+<circle cx="360.0" cy="581.0" r="4" fill="#3465a4"/>
+<text x="972" y="585.0" font-size="11">0.0</text>
+<rect x="420.0" y="598.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="607.0" font-size="11">directness_for_shot_possessions_pct</text>
+<circle cx="876.7" cy="603.0" r="4" fill="#3465a4"/>
+<text x="972" y="607.0" font-size="11">86.1</text>
+<rect x="420.0" y="620.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="629.0" font-size="11">final_third_entries</text>
+<circle cx="426.7" cy="625.0" r="4" fill="#3465a4"/>
+<text x="972" y="629.0" font-size="11">11.1</text>
+<rect x="420.0" y="642.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="651.0" font-size="11">goal_assists</text>
+<circle cx="504.0" cy="647.0" r="4" fill="#3465a4"/>
+<text x="972" y="651.0" font-size="11">24.0</text>
+<rect x="420.0" y="664.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="673.0" font-size="11">goal_difference</text>
+<circle cx="676.7" cy="669.0" r="4" fill="#3465a4"/>
+<text x="972" y="673.0" font-size="11">52.8</text>
+<rect x="420.0" y="686.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="695.0" font-size="11">goals_for</text>
+<circle cx="560.0" cy="691.0" r="4" fill="#3465a4"/>
+<text x="972" y="695.0" font-size="11">33.3</text>
+<rect x="420.0" y="708.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="717.0" font-size="11">key_passes</text>
+<circle cx="576.7" cy="713.0" r="4" fill="#3465a4"/>
+<text x="972" y="717.0" font-size="11">36.1</text>
+<rect x="420.0" y="730.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="739.0" font-size="11">npxg_for</text>
+<circle cx="660.0" cy="735.0" r="4" fill="#3465a4"/>
+<text x="972" y="739.0" font-size="11">50.0</text>
+<rect x="420.0" y="752.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="761.0" font-size="11">npxg_per_shot</text>
+<circle cx="843.3" cy="757.0" r="4" fill="#3465a4"/>
+<text x="972" y="761.0" font-size="11">80.6</text>
+<rect x="420.0" y="774.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="783.0" font-size="11">one_on_one_shots_for</text>
+<circle cx="576.0" cy="779.0" r="4" fill="#3465a4"/>
+<text x="972" y="783.0" font-size="11">36.0</text>
+<rect x="420.0" y="796.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="805.0" font-size="11">open_play_shots_for</text>
+<circle cx="510.0" cy="801.0" r="4" fill="#3465a4"/>
+<text x="972" y="805.0" font-size="11">25.0</text>
+<rect x="420.0" y="818.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="827.0" font-size="11">open_play_xg_for</text>
+<circle cx="676.7" cy="823.0" r="4" fill="#3465a4"/>
+<text x="972" y="827.0" font-size="11">52.8</text>
+<rect x="420.0" y="840.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="849.0" font-size="11">passes_into_box</text>
+<circle cx="476.7" cy="845.0" r="4" fill="#3465a4"/>
+<text x="972" y="849.0" font-size="11">19.4</text>
+<rect x="420.0" y="862.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="871.0" font-size="11">possessions_with_shot_pct</text>
+<circle cx="643.3" cy="867.0" r="4" fill="#3465a4"/>
+<text x="972" y="871.0" font-size="11">47.2</text>
+<rect x="420.0" y="884.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="893.0" font-size="11">shot_angle_avg_for</text>
+<circle cx="826.7" cy="889.0" r="4" fill="#3465a4"/>
+<text x="972" y="893.0" font-size="11">77.8</text>
+<rect x="420.0" y="906.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="915.0" font-size="11">shot_assists</text>
+<circle cx="526.7" cy="911.0" r="4" fill="#3465a4"/>
+<text x="972" y="915.0" font-size="11">27.8</text>
+<rect x="420.0" y="928.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="937.0" font-size="11">shot_distance_avg_for</text>
+<circle cx="893.3" cy="933.0" r="4" fill="#3465a4"/>
+<text x="972" y="937.0" font-size="11">88.9</text>
+<rect x="420.0" y="950.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="959.0" font-size="11">shots_for</text>
+<circle cx="493.3" cy="955.0" r="4" fill="#3465a4"/>
+<text x="972" y="959.0" font-size="11">22.2</text>
+<rect x="420.0" y="972.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="981.0" font-size="11">successful_crosses</text>
+<circle cx="360.0" cy="977.0" r="4" fill="#3465a4"/>
+<text x="972" y="981.0" font-size="11">0.0</text>
+<rect x="420.0" y="994.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1003.0" font-size="11">through_balls</text>
+<circle cx="476.1" cy="999.0" r="4" fill="#3465a4"/>
+<text x="972" y="1003.0" font-size="11">19.4</text>
+<text x="24" y="1010" font-size="14" font-weight="bold">pressing and defending</text>
+<line class="grid" x1="360.0" y1="1030" x2="360.0" y2="1448"/>
+<text class="muted" x="360.0" y="1026" font-size="10" text-anchor="middle">0</text>
+<line class="grid" x1="420.0" y1="1030" x2="420.0" y2="1448"/>
+<text class="muted" x="420.0" y="1026" font-size="10" text-anchor="middle">10</text>
+<line class="grid" x1="480.0" y1="1030" x2="480.0" y2="1448"/>
+<text class="muted" x="480.0" y="1026" font-size="10" text-anchor="middle">20</text>
+<line class="grid" x1="540.0" y1="1030" x2="540.0" y2="1448"/>
+<text class="muted" x="540.0" y="1026" font-size="10" text-anchor="middle">30</text>
+<line class="grid" x1="600.0" y1="1030" x2="600.0" y2="1448"/>
+<text class="muted" x="600.0" y="1026" font-size="10" text-anchor="middle">40</text>
+<line class="grid" x1="660.0" y1="1030" x2="660.0" y2="1448"/>
+<text class="muted" x="660.0" y="1026" font-size="10" text-anchor="middle">50</text>
+<line class="grid" x1="720.0" y1="1030" x2="720.0" y2="1448"/>
+<text class="muted" x="720.0" y="1026" font-size="10" text-anchor="middle">60</text>
+<line class="grid" x1="780.0" y1="1030" x2="780.0" y2="1448"/>
+<text class="muted" x="780.0" y="1026" font-size="10" text-anchor="middle">70</text>
+<line class="grid" x1="840.0" y1="1030" x2="840.0" y2="1448"/>
+<text class="muted" x="840.0" y="1026" font-size="10" text-anchor="middle">80</text>
+<line class="grid" x1="900.0" y1="1030" x2="900.0" y2="1448"/>
+<text class="muted" x="900.0" y="1026" font-size="10" text-anchor="middle">90</text>
+<line class="grid" x1="960.0" y1="1030" x2="960.0" y2="1448"/>
+<text class="muted" x="960.0" y="1026" font-size="10" text-anchor="middle">100</text>
+<rect x="420.0" y="1040.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1049.0" font-size="11">clearance_aerial_wins</text>
+<circle cx="610.0" cy="1045.0" r="4" fill="#3465a4"/>
+<text x="972" y="1049.0" font-size="11">41.7</text>
+<rect x="420.0" y="1062.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1071.0" font-size="11">clearances</text>
+<circle cx="926.7" cy="1067.0" r="4" fill="#3465a4"/>
+<text x="972" y="1071.0" font-size="11">94.4</text>
+<rect x="420.0" y="1084.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1093.0" font-size="11">defensive_action_avg_x</text>
+<circle cx="360.0" cy="1089.0" r="4" fill="#3465a4"/>
+<text x="972" y="1093.0" font-size="11">0.0</text>
+<rect x="420.0" y="1106.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1115.0" font-size="11">goals_against</text>
+<circle cx="360.0" cy="1111.0" r="4" fill="#3465a4"/>
+<text x="972" y="1115.0" font-size="11">0.0</text>
+<rect x="420.0" y="1128.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1137.0" font-size="11">high_regains</text>
+<circle cx="360.0" cy="1133.0" r="4" fill="#3465a4"/>
+<text x="972" y="1137.0" font-size="11">0.0</text>
+<rect x="420.0" y="1150.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1159.0" font-size="11">interceptions</text>
+<circle cx="826.7" cy="1155.0" r="4" fill="#3465a4"/>
+<text x="972" y="1159.0" font-size="11">77.8</text>
+<rect x="420.0" y="1172.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1181.0" font-size="11">npxg_against</text>
+<circle cx="860.0" cy="1177.0" r="4" fill="#3465a4"/>
+<text x="972" y="1181.0" font-size="11">83.3</text>
+<rect x="420.0" y="1194.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1203.0" font-size="11">open_play_shots_against</text>
+<circle cx="943.3" cy="1199.0" r="4" fill="#3465a4"/>
+<text x="972" y="1203.0" font-size="11">97.2</text>
+<rect x="420.0" y="1216.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1225.0" font-size="11">open_play_xg_against</text>
+<circle cx="860.0" cy="1221.0" r="4" fill="#3465a4"/>
+<text x="972" y="1225.0" font-size="11">83.3</text>
+<rect x="420.0" y="1238.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1247.0" font-size="11">passes_against</text>
+<circle cx="926.7" cy="1243.0" r="4" fill="#3465a4"/>
+<text x="972" y="1247.0" font-size="11">94.4</text>
+<rect x="420.0" y="1260.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1269.0" font-size="11">pressures</text>
+<circle cx="360.0" cy="1265.0" r="4" fill="#3465a4"/>
+<text x="972" y="1269.0" font-size="11">0.0</text>
+<rect x="420.0" y="1282.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1291.0" font-size="11">pressures_in_opposition_half</text>
+<circle cx="360.0" cy="1287.0" r="4" fill="#3465a4"/>
+<text x="972" y="1291.0" font-size="11">0.0</text>
+<rect x="420.0" y="1304.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1313.0" font-size="11">pressures_in_opposition_half_pct</text>
+<circle cx="410.0" cy="1309.0" r="4" fill="#3465a4"/>
+<text x="972" y="1313.0" font-size="11">8.3</text>
+<rect x="420.0" y="1326.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1335.0" font-size="11">pressures_per_100_opposition_passes</text>
+<circle cx="360.0" cy="1331.0" r="4" fill="#3465a4"/>
+<text x="972" y="1335.0" font-size="11">0.0</text>
+<rect x="420.0" y="1348.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1357.0" font-size="11">shot_angle_avg_against</text>
+<circle cx="560.0" cy="1353.0" r="4" fill="#3465a4"/>
+<text x="972" y="1357.0" font-size="11">33.3</text>
+<rect x="420.0" y="1370.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1379.0" font-size="11">shot_distance_avg_against</text>
+<circle cx="476.7" cy="1375.0" r="4" fill="#3465a4"/>
+<text x="972" y="1379.0" font-size="11">19.4</text>
+<rect x="420.0" y="1392.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1401.0" font-size="11">shots_against</text>
+<circle cx="943.3" cy="1397.0" r="4" fill="#3465a4"/>
+<text x="972" y="1401.0" font-size="11">97.2</text>
+<rect x="420.0" y="1414.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1423.0" font-size="11">shots_under_pressure_pct</text>
+<circle cx="793.3" cy="1419.0" r="4" fill="#3465a4"/>
+<text x="972" y="1423.0" font-size="11">72.2</text>
+<rect x="420.0" y="1436.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1445.0" font-size="11">tackles</text>
+<circle cx="410.0" cy="1441.0" r="4" fill="#3465a4"/>
+<text x="972" y="1445.0" font-size="11">8.3</text>
+<text x="24" y="1452" font-size="14" font-weight="bold">transitions and set pieces</text>
+<line class="grid" x1="360.0" y1="1472" x2="360.0" y2="1758"/>
+<text class="muted" x="360.0" y="1468" font-size="10" text-anchor="middle">0</text>
+<line class="grid" x1="420.0" y1="1472" x2="420.0" y2="1758"/>
+<text class="muted" x="420.0" y="1468" font-size="10" text-anchor="middle">10</text>
+<line class="grid" x1="480.0" y1="1472" x2="480.0" y2="1758"/>
+<text class="muted" x="480.0" y="1468" font-size="10" text-anchor="middle">20</text>
+<line class="grid" x1="540.0" y1="1472" x2="540.0" y2="1758"/>
+<text class="muted" x="540.0" y="1468" font-size="10" text-anchor="middle">30</text>
+<line class="grid" x1="600.0" y1="1472" x2="600.0" y2="1758"/>
+<text class="muted" x="600.0" y="1468" font-size="10" text-anchor="middle">40</text>
+<line class="grid" x1="660.0" y1="1472" x2="660.0" y2="1758"/>
+<text class="muted" x="660.0" y="1468" font-size="10" text-anchor="middle">50</text>
+<line class="grid" x1="720.0" y1="1472" x2="720.0" y2="1758"/>
+<text class="muted" x="720.0" y="1468" font-size="10" text-anchor="middle">60</text>
+<line class="grid" x1="780.0" y1="1472" x2="780.0" y2="1758"/>
+<text class="muted" x="780.0" y="1468" font-size="10" text-anchor="middle">70</text>
+<line class="grid" x1="840.0" y1="1472" x2="840.0" y2="1758"/>
+<text class="muted" x="840.0" y="1468" font-size="10" text-anchor="middle">80</text>
+<line class="grid" x1="900.0" y1="1472" x2="900.0" y2="1758"/>
+<text class="muted" x="900.0" y="1468" font-size="10" text-anchor="middle">90</text>
+<line class="grid" x1="960.0" y1="1472" x2="960.0" y2="1758"/>
+<text class="muted" x="960.0" y="1468" font-size="10" text-anchor="middle">100</text>
+<rect x="420.0" y="1482.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1491.0" font-size="11">corners_for</text>
+<circle cx="493.3" cy="1487.0" r="4" fill="#3465a4"/>
+<text x="972" y="1491.0" font-size="11">22.2</text>
+<rect x="420.0" y="1504.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1513.0" font-size="11">counter_attack_shots_against</text>
+<circle cx="910.0" cy="1509.0" r="4" fill="#3465a4"/>
+<text x="972" y="1513.0" font-size="11">91.7</text>
+<rect x="420.0" y="1526.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1535.0" font-size="11">counter_attack_shots_for</text>
+<circle cx="360.0" cy="1531.0" r="4" fill="#3465a4"/>
+<text x="972" y="1535.0" font-size="11">0.0</text>
+<rect x="420.0" y="1548.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1557.0" font-size="11">counter_attack_xg_against</text>
+<circle cx="893.3" cy="1553.0" r="4" fill="#3465a4"/>
+<text x="972" y="1557.0" font-size="11">88.9</text>
+<rect x="420.0" y="1570.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1579.0" font-size="11">counter_attack_xg_for</text>
+<circle cx="360.0" cy="1575.0" r="4" fill="#3465a4"/>
+<text x="972" y="1579.0" font-size="11">0.0</text>
+<rect x="420.0" y="1592.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1601.0" font-size="11">counterpress_share_pct</text>
+<circle cx="760.0" cy="1597.0" r="4" fill="#3465a4"/>
+<text x="972" y="1601.0" font-size="11">66.7</text>
+<rect x="420.0" y="1614.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1623.0" font-size="11">counterpressures</text>
+<circle cx="360.0" cy="1619.0" r="4" fill="#3465a4"/>
+<text x="972" y="1623.0" font-size="11">0.0</text>
+<rect x="420.0" y="1636.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1645.0" font-size="11">free_kicks_for</text>
+<circle cx="510.0" cy="1641.0" r="4" fill="#3465a4"/>
+<text x="972" y="1645.0" font-size="11">25.0</text>
+<rect x="420.0" y="1658.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1667.0" font-size="11">set_piece_shots_against</text>
+<circle cx="776.7" cy="1663.0" r="4" fill="#3465a4"/>
+<text x="972" y="1667.0" font-size="11">69.4</text>
+<rect x="420.0" y="1680.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1689.0" font-size="11">set_piece_shots_for</text>
+<circle cx="360.0" cy="1685.0" r="4" fill="#3465a4"/>
+<text x="972" y="1689.0" font-size="11">0.0</text>
+<rect x="420.0" y="1702.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1711.0" font-size="11">set_piece_xg_against</text>
+<circle cx="893.3" cy="1707.0" r="4" fill="#3465a4"/>
+<text x="972" y="1711.0" font-size="11">88.9</text>
+<rect x="420.0" y="1724.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1733.0" font-size="11">set_piece_xg_for</text>
+<circle cx="360.0" cy="1729.0" r="4" fill="#3465a4"/>
+<text x="972" y="1733.0" font-size="11">0.0</text>
+<rect x="420.0" y="1746.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1755.0" font-size="11">throw_ins_for</text>
+<circle cx="393.3" cy="1751.0" r="4" fill="#3465a4"/>
+<text x="972" y="1755.0" font-size="11">5.6</text>
+<text x="24" y="1762" font-size="14" font-weight="bold">goalkeeper</text>
+<line class="grid" x1="360.0" y1="1782" x2="360.0" y2="1892"/>
+<text class="muted" x="360.0" y="1778" font-size="10" text-anchor="middle">0</text>
+<line class="grid" x1="420.0" y1="1782" x2="420.0" y2="1892"/>
+<text class="muted" x="420.0" y="1778" font-size="10" text-anchor="middle">10</text>
+<line class="grid" x1="480.0" y1="1782" x2="480.0" y2="1892"/>
+<text class="muted" x="480.0" y="1778" font-size="10" text-anchor="middle">20</text>
+<line class="grid" x1="540.0" y1="1782" x2="540.0" y2="1892"/>
+<text class="muted" x="540.0" y="1778" font-size="10" text-anchor="middle">30</text>
+<line class="grid" x1="600.0" y1="1782" x2="600.0" y2="1892"/>
+<text class="muted" x="600.0" y="1778" font-size="10" text-anchor="middle">40</text>
+<line class="grid" x1="660.0" y1="1782" x2="660.0" y2="1892"/>
+<text class="muted" x="660.0" y="1778" font-size="10" text-anchor="middle">50</text>
+<line class="grid" x1="720.0" y1="1782" x2="720.0" y2="1892"/>
+<text class="muted" x="720.0" y="1778" font-size="10" text-anchor="middle">60</text>
+<line class="grid" x1="780.0" y1="1782" x2="780.0" y2="1892"/>
+<text class="muted" x="780.0" y="1778" font-size="10" text-anchor="middle">70</text>
+<line class="grid" x1="840.0" y1="1782" x2="840.0" y2="1892"/>
+<text class="muted" x="840.0" y="1778" font-size="10" text-anchor="middle">80</text>
+<line class="grid" x1="900.0" y1="1782" x2="900.0" y2="1892"/>
+<text class="muted" x="900.0" y="1778" font-size="10" text-anchor="middle">90</text>
+<line class="grid" x1="960.0" y1="1782" x2="960.0" y2="1892"/>
+<text class="muted" x="960.0" y="1778" font-size="10" text-anchor="middle">100</text>
+<rect x="420.0" y="1792.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1801.0" font-size="11">goalkeeper_actions</text>
+<circle cx="893.3" cy="1797.0" r="4" fill="#3465a4"/>
+<text x="972" y="1801.0" font-size="11">88.9</text>
+<rect x="420.0" y="1814.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1823.0" font-size="11">goalkeeper_long_pass_rate_pct</text>
+<circle cx="910.0" cy="1819.0" r="4" fill="#3465a4"/>
+<text x="972" y="1823.0" font-size="11">91.7</text>
+<rect x="420.0" y="1836.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1845.0" font-size="11">goalkeeper_pass_completion_pct</text>
+<circle cx="410.0" cy="1841.0" r="4" fill="#3465a4"/>
+<text x="972" y="1845.0" font-size="11">8.3</text>
+<rect x="420.0" y="1858.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1867.0" font-size="11">goalkeeper_pass_length_avg</text>
+<circle cx="943.3" cy="1863.0" r="4" fill="#3465a4"/>
+<text x="972" y="1867.0" font-size="11">97.2</text>
+<rect x="420.0" y="1880.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1889.0" font-size="11">goalkeeper_passes</text>
+<circle cx="960.0" cy="1885.0" r="4" fill="#3465a4"/>
+<text x="972" y="1889.0" font-size="11">100.0</text>
+<text x="24" y="1896" font-size="14" font-weight="bold">network</text>
+<line class="grid" x1="360.0" y1="1916" x2="360.0" y2="2202"/>
+<text class="muted" x="360.0" y="1912" font-size="10" text-anchor="middle">0</text>
+<line class="grid" x1="420.0" y1="1916" x2="420.0" y2="2202"/>
+<text class="muted" x="420.0" y="1912" font-size="10" text-anchor="middle">10</text>
+<line class="grid" x1="480.0" y1="1916" x2="480.0" y2="2202"/>
+<text class="muted" x="480.0" y="1912" font-size="10" text-anchor="middle">20</text>
+<line class="grid" x1="540.0" y1="1916" x2="540.0" y2="2202"/>
+<text class="muted" x="540.0" y="1912" font-size="10" text-anchor="middle">30</text>
+<line class="grid" x1="600.0" y1="1916" x2="600.0" y2="2202"/>
+<text class="muted" x="600.0" y="1912" font-size="10" text-anchor="middle">40</text>
+<line class="grid" x1="660.0" y1="1916" x2="660.0" y2="2202"/>
+<text class="muted" x="660.0" y="1912" font-size="10" text-anchor="middle">50</text>
+<line class="grid" x1="720.0" y1="1916" x2="720.0" y2="2202"/>
+<text class="muted" x="720.0" y="1912" font-size="10" text-anchor="middle">60</text>
+<line class="grid" x1="780.0" y1="1916" x2="780.0" y2="2202"/>
+<text class="muted" x="780.0" y="1912" font-size="10" text-anchor="middle">70</text>
+<line class="grid" x1="840.0" y1="1916" x2="840.0" y2="2202"/>
+<text class="muted" x="840.0" y="1912" font-size="10" text-anchor="middle">80</text>
+<line class="grid" x1="900.0" y1="1916" x2="900.0" y2="2202"/>
+<text class="muted" x="900.0" y="1912" font-size="10" text-anchor="middle">90</text>
+<line class="grid" x1="960.0" y1="1916" x2="960.0" y2="2202"/>
+<text class="muted" x="960.0" y="1912" font-size="10" text-anchor="middle">100</text>
+<rect x="420.0" y="1926.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1935.0" font-size="11">network_average_undirected_clustering</text>
+<circle cx="660.0" cy="1931.0" r="4" fill="#3465a4"/>
+<text x="972" y="1935.0" font-size="11">50.0</text>
+<rect x="420.0" y="1948.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1957.0" font-size="11">network_community_count</text>
+<circle cx="360.0" cy="1953.0" r="4" fill="#3465a4"/>
+<text x="972" y="1957.0" font-size="11">0.0</text>
+<rect x="420.0" y="1970.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="1979.0" font-size="11">network_directed_degree_centralization</text>
+<circle cx="910.0" cy="1975.0" r="4" fill="#3465a4"/>
+<text x="972" y="1979.0" font-size="11">91.7</text>
+<rect x="420.0" y="1992.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="2001.0" font-size="11">network_directed_density</text>
+<circle cx="726.7" cy="1997.0" r="4" fill="#3465a4"/>
+<text x="972" y="2001.0" font-size="11">61.1</text>
+<rect x="420.0" y="2014.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="2023.0" font-size="11">network_directed_global_efficiency</text>
+<circle cx="776.7" cy="2019.0" r="4" fill="#3465a4"/>
+<text x="972" y="2023.0" font-size="11">69.4</text>
+<rect x="420.0" y="2036.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="2045.0" font-size="11">network_passes_per_cutoff_minute</text>
+<circle cx="510.0" cy="2041.0" r="4" fill="#3465a4"/>
+<text x="972" y="2045.0" font-size="11">25.0</text>
+<rect x="420.0" y="2058.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="2067.0" font-size="11">network_players</text>
+<circle cx="393.3" cy="2063.0" r="4" fill="#3465a4"/>
+<text x="972" y="2067.0" font-size="11">5.6</text>
+<rect x="420.0" y="2080.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="2089.0" font-size="11">network_successful_passes</text>
+<circle cx="793.3" cy="2085.0" r="4" fill="#3465a4"/>
+<text x="972" y="2089.0" font-size="11">72.2</text>
+<rect x="420.0" y="2102.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="2111.0" font-size="11">network_top_betweenness</text>
+<circle cx="910.0" cy="2107.0" r="4" fill="#3465a4"/>
+<text x="972" y="2111.0" font-size="11">91.7</text>
+<rect x="420.0" y="2124.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="2133.0" font-size="11">network_top_in_strength</text>
+<circle cx="743.3" cy="2129.0" r="4" fill="#3465a4"/>
+<text x="972" y="2133.0" font-size="11">63.9</text>
+<rect x="420.0" y="2146.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="2155.0" font-size="11">network_top_out_strength</text>
+<circle cx="793.3" cy="2151.0" r="4" fill="#3465a4"/>
+<text x="972" y="2155.0" font-size="11">72.2</text>
+<rect x="420.0" y="2168.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="2177.0" font-size="11">network_unique_directed_links</text>
+<circle cx="726.7" cy="2173.0" r="4" fill="#3465a4"/>
+<text x="972" y="2177.0" font-size="11">61.1</text>
+<rect x="420.0" y="2190.0" width="480.0" height="10" fill="#ececec"/>
+<text x="24" y="2199.0" font-size="11">network_weighted_modularity</text>
+<circle cx="760.0" cy="2195.0" r="4" fill="#3465a4"/>
+<text x="972" y="2199.0" font-size="11">66.7</text>
+<text x="660.0" y="2210" font-size="11" text-anchor="middle">Percent of baseline matches below win value</text>
+</svg>

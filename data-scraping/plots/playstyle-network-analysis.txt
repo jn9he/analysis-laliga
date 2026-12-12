@@ -1,0 +1,101 @@
+SINGLE-TEAM WIN-VS-SEASON ANALYSIS WORKFLOW
+Teams: Sevilla, Atletico Madrid, Villarreal (run once per team)
+Question: How unusual was this team's win vs. Real Madrid relative to its
+other 2015/16 matches?
+
+INPUTS (already available)
+- One row per match of match-level metrics (CSV per team)
+- One row per match of network-level metrics (density, average pass length,
+  verticality, centralization, channel shares, clustering, betweenness of
+  top node), computed from role- or zone-based passing networks
+- A flag identifying the win vs. Real Madrid (beat_rm = True for 1 row)
+- Optional context columns: venue (home/away), opponent table position,
+  score, xG for/against, first-goal minute
+
+STEP 1: PREPARE THE DATA
+1. Merge match-level and network-level metrics on match ID.
+2. Split into WIN (1 match) and BASELINE (all other matches, ~37).
+   Exclude the team's other match vs. Real Madrid (if any) from the baseline.
+3. Blank cells mean missing, not zero. Drop NaNs per metric; never impute 0.
+4. Skip any metric with fewer than ~15 valid baseline values, or a blank win value.
+5. Label each metric with a group: build-up, chance creation, pressing and
+   defending, transitions and set pieces, goalkeeper, network.
+
+STEP 2: CHECK DISTRIBUTION SHAPE (per metric)
+- Look at a histogram/KDE and QQ plot of the baseline.
+- Counts and xG (right-skewed): log1p transform.
+- Bounded rates and shares (0-1): logit transform, or use percentiles only.
+- Heavy skew or outliers you do not want to transform: use median/MAD (robust z).
+
+STEP 3: LOCATE THE WIN ON EACH DISTRIBUTION
+For each metric compute:
+- Percentile: share of baseline matches below the win value (main number,
+  assumption-free)
+- z-score: (win - baseline mean) / baseline sd
+- Robust z: (win - median) / (1.4826 * MAD)
+- Empirical two-sided p: 2 * (min(#baseline <= win, #baseline >= win) + 1) / (n + 1)
+- Optional prediction-interval t-test: t = (win - mean) / (sd * sqrt(1 + 1/n)),
+  n-1 df (assumes roughly normal data)
+Note: with ~37 baseline matches the smallest possible two-sided empirical p is
+about 0.05, so treat the output as a ranking of how unusual each metric was,
+not a formal test.
+
+STEP 4: CORRECT FOR MULTIPLE COMPARISONS
+- Apply Benjamini-Hochberg FDR across all metrics (match-level and network-level,
+  ideally reported separately and together).
+- Report both raw p and FDR-adjusted q.
+- Count how many metrics fall beyond the 90th/10th percentile. Expected by chance
+  is ~20%. Many more than that, especially clustered in one group, is real signal;
+  a few scattered ones is roughly chance.
+
+STEP 5: FAIRER BASELINES (robustness checks)
+Repeat Steps 3-4 using:
+a) Same-venue matches only
+b) Matches vs. top-half / top-4 opponents only
+c) Residuals from metric ~ opponent_strength + home (keep the model this simple)
+d) Pre-first-goal metrics only, if available (separates how they started from how
+   they defended a lead)
+A finding is more convincing if the win stays extreme under every baseline.
+
+STEP 6: HANDLE CORRELATED METRICS
+- Interpret by group, not metric by metric. Possession, passes per possession and
+  directness moving together count as one finding.
+- Optional: PCA on baseline metrics, then place the win in PC space and report its
+  Mahalanobis distance from the baseline cloud as a single "overall unusualness"
+  number.
+
+STEP 7: CONTEXT CHECKS
+- Score and xG: did the team outplay Madrid, or win with low xG?
+- Game state: scoring early then defending changes pressing, possession and
+  network shape. Note goal minutes.
+- Red cards and early substitutions affect network comparability.
+- Home/away.
+
+STEP 8: VISUALIZE
+1. Percentile dot plot: one row per metric, grouped by category, with the win's
+   percentile marked; shade the 10th-90th percentile band.
+2. Baseline distribution panels (histogram + KDE) for the top metrics with a red
+   line at the win value.
+3. Network metrics panel: same style as above, listed separately.
+4. Optional: passing network of the win vs. the team's average network (edges
+   colored by deviation), and heatmap z-maps for passes, pressures and
+   defensive actions.
+
+STEP 9: REPORT PER TEAM
+- Context row: score, venue, xG for/against, goal minutes, cards/subs
+- Table of metrics sorted by |z|: metric, group, win value, baseline mean/median,
+  z, robust z, percentile, p, q
+- Summary of which groups were extreme and in what direction
+- Robustness note: which results survived the alternative baselines
+
+STEP 10: CROSS-TEAM COMPARISON (after all three teams are done)
+- Put each team's z-scores side by side per metric.
+- Metrics where all three teams moved in the same direction are the most
+  interesting, but treat them as hypotheses (n = 3 matches).
+
+HOW TO WORD CONCLUSIONS
+- OK: "In this match, Sevilla's pressing height was at the 97th percentile of
+  their season (z = 2.1, q = 0.12)."
+- NOT OK: "Sevilla won because they pressed high." One match shows what happened,
+  not what caused the result.
+- State the number of metrics tested and the correction used.

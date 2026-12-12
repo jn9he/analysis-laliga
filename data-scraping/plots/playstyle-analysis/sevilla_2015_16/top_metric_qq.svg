@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="736" viewBox="0 0 980 736">
+<style>text{font-family:Arial,sans-serif;fill:#222}.muted{fill:#666}.axis{stroke:#888;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.baseline{fill:#729fcf}.kde{fill:none;stroke:#3465a4;stroke-width:2}.win{stroke:#cc0000;stroke-width:2}</style>
+<text x="24" y="30" font-size="20" font-weight="bold">Normal Q-Q plots of baseline values</text>
+<text x="28" y="72" font-size="13" font-weight="bold">open_play_shots_against</text>
+<text x="28" y="90" font-size="10" class="muted">baseline n=36</text>
+<line class="axis" x1="74" y1="317" x2="439" y2="317"/>
+<line class="axis" x1="74" y1="102" x2="74" y2="317"/>
+<line x1="74" y1="317" x2="439" y2="102" stroke="#777" stroke-dasharray="4 4"/>
+<circle cx="74.9" cy="317.0" r="2.5" fill="#3465a4"/>
+<circle cx="113.5" cy="283.9" r="2.5" fill="#3465a4"/>
+<circle cx="134.2" cy="283.9" r="2.5" fill="#3465a4"/>
+<circle cx="149.2" cy="267.4" r="2.5" fill="#3465a4"/>
+<circle cx="161.4" cy="267.4" r="2.5" fill="#3465a4"/>
+<circle cx="171.7" cy="267.4" r="2.5" fill="#3465a4"/>
+<circle cx="180.9" cy="259.1" r="2.5" fill="#3465a4"/>
+<circle cx="189.2" cy="242.6" r="2.5" fill="#3465a4"/>
+<circle cx="196.9" cy="234.3" r="2.5" fill="#3465a4"/>
+<circle cx="204.1" cy="226.0" r="2.5" fill="#3465a4"/>
+<circle cx="210.9" cy="226.0" r="2.5" fill="#3465a4"/>
+<circle cx="217.5" cy="226.0" r="2.5" fill="#3465a4"/>
+<circle cx="223.8" cy="226.0" r="2.5" fill="#3465a4"/>
+<circle cx="229.9" cy="217.8" r="2.5" fill="#3465a4"/>
+<circle cx="235.8" cy="217.8" r="2.5" fill="#3465a4"/>
+<circle cx="241.7" cy="217.8" r="2.5" fill="#3465a4"/>
+<circle cx="247.5" cy="209.5" r="2.5" fill="#3465a4"/>
+<circle cx="253.2" cy="209.5" r="2.5" fill="#3465a4"/>
+<circle cx="259.0" cy="209.5" r="2.5" fill="#3465a4"/>
+<circle cx="264.7" cy="201.2" r="2.5" fill="#3465a4"/>
+<circle cx="270.5" cy="201.2" r="2.5" fill="#3465a4"/>
+<circle cx="276.4" cy="201.2" r="2.5" fill="#3465a4"/>
+<circle cx="282.4" cy="201.2" r="2.5" fill="#3465a4"/>
+<circle cx="288.5" cy="201.2" r="2.5" fill="#3465a4"/>
+<circle cx="294.8" cy="201.2" r="2.5" fill="#3465a4"/>
+<circle cx="301.3" cy="201.2" r="2.5" fill="#3465a4"/>
+<circle cx="308.1" cy="201.2" r="2.5" fill="#3465a4"/>
+<circle cx="315.3" cy="201.2" r="2.5" fill="#3465a4"/>
+<circle cx="323.0" cy="184.7" r="2.5" fill="#3465a4"/>
+<circle cx="331.3" cy="176.4" r="2.5" fill="#3465a4"/>
+<circle cx="340.5" cy="151.6" r="2.5" fill="#3465a4"/>
+<circle cx="350.9" cy="151.6" r="2.5" fill="#3465a4"/>
+<circle cx="363.0" cy="135.1" r="2.5" fill="#3465a4"/>
+<circle cx="378.0" cy="118.5" r="2.5" fill="#3465a4"/>
+<circle cx="398.7" cy="110.3" r="2.5" fill="#3465a4"/>
+<circle cx="437.4" cy="102.0" r="2.5" fill="#3465a4"/>
+<text x="498" y="72" font-size="13" font-weight="bold">goal_assists</text>
+<text x="498" y="90" font-size="10" class="muted">baseline n=27</text>
+<line class="axis" x1="544" y1="317" x2="909" y2="317"/>
+<line class="axis" x1="544" y1="102" x2="544" y2="317"/>
+<line x1="544" y1="317" x2="909" y2="102" stroke="#777" stroke-dasharray="4 4"/>
+<circle cx="544.0" cy="288.7" r="2.5" fill="#3465a4"/>
+<circle cx="583.0" cy="288.7" r="2.5" fill="#3465a4"/>
+<circle cx="604.3" cy="288.7" r="2.5" fill="#3465a4"/>
+<circle cx="619.9" cy="288.7" r="2.5" fill="#3465a4"/>
+<circle cx="632.7" cy="288.7" r="2.5" fill="#3465a4"/>
+<circle cx="643.7" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="653.6" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="662.7" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="671.2" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="679.3" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="687.1" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="694.6" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="702.1" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="709.5" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="716.8" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="724.3" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="731.8" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="739.6" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="747.7" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="756.2" cy="226.5" r="2.5" fill="#3465a4"/>
+<circle cx="765.3" cy="164.2" r="2.5" fill="#3465a4"/>
+<circle cx="775.2" cy="164.2" r="2.5" fill="#3465a4"/>
+<circle cx="786.2" cy="164.2" r="2.5" fill="#3465a4"/>
+<circle cx="799.0" cy="164.2" r="2.5" fill="#3465a4"/>
+<circle cx="814.6" cy="164.2" r="2.5" fill="#3465a4"/>
+<circle cx="835.9" cy="164.2" r="2.5" fill="#3465a4"/>
+<circle cx="874.9" cy="102.0" r="2.5" fill="#3465a4"/>
+<text x="28" y="412" font-size="13" font-weight="bold">shots_against</text>
+<text x="28" y="430" font-size="10" class="muted">baseline n=36</text>
+<line class="axis" x1="74" y1="657" x2="439" y2="657"/>
+<line class="axis" x1="74" y1="442" x2="74" y2="657"/>
+<line x1="74" y1="657" x2="439" y2="442" stroke="#777" stroke-dasharray="4 4"/>
+<circle cx="77.9" cy="657.0" r="2.5" fill="#3465a4"/>
+<circle cx="116.1" cy="625.1" r="2.5" fill="#3465a4"/>
+<circle cx="136.6" cy="617.2" r="2.5" fill="#3465a4"/>
+<circle cx="151.5" cy="609.2" r="2.5" fill="#3465a4"/>
+<circle cx="163.5" cy="593.3" r="2.5" fill="#3465a4"/>
+<circle cx="173.7" cy="593.3" r="2.5" fill="#3465a4"/>
+<circle cx="182.8" cy="593.3" r="2.5" fill="#3465a4"/>
+<circle cx="191.0" cy="585.3" r="2.5" fill="#3465a4"/>
+<circle cx="198.6" cy="577.4" r="2.5" fill="#3465a4"/>
+<circle cx="205.8" cy="569.4" r="2.5" fill="#3465a4"/>
+<circle cx="212.5" cy="561.4" r="2.5" fill="#3465a4"/>
+<circle cx="219.0" cy="561.4" r="2.5" fill="#3465a4"/>
+<circle cx="225.2" cy="561.4" r="2.5" fill="#3465a4"/>
+<circle cx="231.3" cy="561.4" r="2.5" fill="#3465a4"/>
+<circle cx="237.2" cy="561.4" r="2.5" fill="#3465a4"/>
+<circle cx="243.0" cy="561.4" r="2.5" fill="#3465a4"/>
+<circle cx="248.7" cy="553.5" r="2.5" fill="#3465a4"/>
+<circle cx="254.4" cy="553.5" r="2.5" fill="#3465a4"/>
+<circle cx="260.1" cy="545.5" r="2.5" fill="#3465a4"/>
+<circle cx="265.8" cy="545.5" r="2.5" fill="#3465a4"/>
+<circle cx="271.5" cy="545.5" r="2.5" fill="#3465a4"/>
+<circle cx="277.3" cy="545.5" r="2.5" fill="#3465a4"/>
+<circle cx="283.2" cy="545.5" r="2.5" fill="#3465a4"/>
+<circle cx="289.3" cy="545.5" r="2.5" fill="#3465a4"/>
+<circle cx="295.5" cy="545.5" r="2.5" fill="#3465a4"/>
+<circle cx="302.0" cy="545.5" r="2.5" fill="#3465a4"/>
+<circle cx="308.7" cy="537.6" r="2.5" fill="#3465a4"/>
+<circle cx="315.9" cy="537.6" r="2.5" fill="#3465a4"/>
+<circle cx="323.5" cy="521.6" r="2.5" fill="#3465a4"/>
+<circle cx="331.7" cy="513.7" r="2.5" fill="#3465a4"/>
+<circle cx="340.8" cy="489.8" r="2.5" fill="#3465a4"/>
+<circle cx="351.0" cy="481.8" r="2.5" fill="#3465a4"/>
+<circle cx="363.0" cy="473.9" r="2.5" fill="#3465a4"/>
+<circle cx="377.9" cy="457.9" r="2.5" fill="#3465a4"/>
+<circle cx="398.4" cy="450.0" r="2.5" fill="#3465a4"/>
+<circle cx="436.6" cy="442.0" r="2.5" fill="#3465a4"/>
+<text x="498" y="412" font-size="13" font-weight="bold">goalkeeper_actions</text>
+<text x="498" y="430" font-size="10" class="muted">baseline n=36</text>
+<line class="axis" x1="544" y1="657" x2="909" y2="657"/>
+<line class="axis" x1="544" y1="442" x2="544" y2="657"/>
+<line x1="544" y1="657" x2="909" y2="442" stroke="#777" stroke-dasharray="4 4"/>
+<circle cx="556.2" cy="657.0" r="2.5" fill="#3465a4"/>
+<circle cx="589.6" cy="627.1" r="2.5" fill="#3465a4"/>
+<circle cx="607.6" cy="609.2" r="2.5" fill="#3465a4"/>
+<circle cx="620.6" cy="609.2" r="2.5" fill="#3465a4"/>
+<circle cx="631.1" cy="597.3" r="2.5" fill="#3465a4"/>
+<circle cx="640.1" cy="591.3" r="2.5" fill="#3465a4"/>
+<circle cx="648.1" cy="591.3" r="2.5" fill="#3465a4"/>
+<circle cx="655.3" cy="591.3" r="2.5" fill="#3465a4"/>
+<circle cx="661.9" cy="585.3" r="2.5" fill="#3465a4"/>
+<circle cx="668.2" cy="585.3" r="2.5" fill="#3465a4"/>
+<circle cx="674.1" cy="585.3" r="2.5" fill="#3465a4"/>
+<circle cx="679.8" cy="567.4" r="2.5" fill="#3465a4"/>
+<circle cx="685.2" cy="567.4" r="2.5" fill="#3465a4"/>
+<circle cx="690.5" cy="567.4" r="2.5" fill="#3465a4"/>
+<circle cx="695.7" cy="561.4" r="2.5" fill="#3465a4"/>
+<circle cx="700.8" cy="561.4" r="2.5" fill="#3465a4"/>
+<circle cx="705.8" cy="561.4" r="2.5" fill="#3465a4"/>
+<circle cx="710.8" cy="561.4" r="2.5" fill="#3465a4"/>
+<circle cx="715.7" cy="561.4" r="2.5" fill="#3465a4"/>
+<circle cx="720.7" cy="555.5" r="2.5" fill="#3465a4"/>
+<circle cx="725.8" cy="549.5" r="2.5" fill="#3465a4"/>
+<circle cx="730.8" cy="549.5" r="2.5" fill="#3465a4"/>
+<circle cx="736.0" cy="549.5" r="2.5" fill="#3465a4"/>
+<circle cx="741.3" cy="549.5" r="2.5" fill="#3465a4"/>
+<circle cx="746.8" cy="543.5" r="2.5" fill="#3465a4"/>
+<circle cx="752.4" cy="543.5" r="2.5" fill="#3465a4"/>
+<circle cx="758.3" cy="543.5" r="2.5" fill="#3465a4"/>
+<circle cx="764.6" cy="543.5" r="2.5" fill="#3465a4"/>
+<circle cx="771.3" cy="531.6" r="2.5" fill="#3465a4"/>
+<circle cx="778.5" cy="531.6" r="2.5" fill="#3465a4"/>
+<circle cx="786.4" cy="519.6" r="2.5" fill="#3465a4"/>
+<circle cx="795.4" cy="501.7" r="2.5" fill="#3465a4"/>
+<circle cx="805.9" cy="495.8" r="2.5" fill="#3465a4"/>
+<circle cx="818.9" cy="489.8" r="2.5" fill="#3465a4"/>
+<circle cx="836.9" cy="483.8" r="2.5" fill="#3465a4"/>
+<circle cx="870.4" cy="442.0" r="2.5" fill="#3465a4"/>
+</svg>
